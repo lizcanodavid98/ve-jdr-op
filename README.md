@@ -1,17 +1,20 @@
-# Quartz v4
+# VE One Piece — Referencia para Jugadores
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Sitio web de referencia para el juego de rol **Vieja Escuela** (VE), ambientado en el universo de **One Piece**.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+🌐 **https://lizcanodavid98.github.io/ve-jdr-op/**
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## Contenido
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+- Reglas del juego
+- Clases, razas y talentos
+- Herramientas interactivas (combate naval, ficha de personaje)
 
-## Sponsors
+## Desarrollo
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+El contenido se gestiona desde una vault de Obsidian y se publica automáticamente.
+
+```bash
+npm i
+npx quartz build --serve  # Preview local en http://localhost:8080
+```
