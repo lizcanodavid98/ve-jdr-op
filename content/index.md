@@ -20,7 +20,7 @@ Bienvenido a la referencia del juego de rol **Vieja Escuela** (VE), ambientado e
 
 ## 🛠️ Herramientas
 
-- [Combate Naval (interactivo)](Herramientas/combate-naval.html)
-- [Cheat Sheet Naval](Herramientas/cheatsheet-naval.html)
-- [Ficha de Personaje (interactiva)](Herramientas/ficha-personaje.html)
-- [Ficha de Personaje (PDF)](Herramientas/Ficha%20de%20Personaje.pdf)
+- <a href="https://lizcanodavid98.github.io/ve-jdr-op/static/herramientas/combate-naval.html" target="_blank">Combate Naval (interactivo)</a>
+- <a href="https://lizcanodavid98.github.io/ve-jdr-op/static/herramientas/cheatsheet-naval.html" target="_blank">Cheat Sheet Naval</a>
+- <a href="https://lizcanodavid98.github.io/ve-jdr-op/static/herramientas/ficha-personaje.html" target="_blank">Ficha de Personaje (interactiva)</a>
+- [Ficha de Personaje (PDF)](/Herramientas/Ficha-de-Personaje.pdf)
