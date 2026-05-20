@@ -31,7 +31,11 @@ talentos_de: Combate, Físico
 
 ## Maniobras de combate
 
-Tras **impactar** con un ataque, el Luchador puede intentar una maniobra como acción adicional. Tira **1d20 + Atq** contra una dificultad fijada por el DJ (según la fuerza/habilidad del objetivo):
+Los Luchadores pueden realizar maniobras especiales en combate. Hay tres tipos:
+
+### Maniobras de acción (en vez de atacar)
+
+Sustituyen tu ataque. Tira **1d20 + Atq** contra una dificultad fijada por el DJ (según la fuerza/habilidad del objetivo). No hacen daño.
 
 | Maniobra | Efecto |
 |----------|--------|
@@ -39,8 +43,15 @@ Tras **impactar** con un ataque, el Luchador puede intentar una maniobra como ac
 | Derribar | El objetivo cae al suelo |
 | Desarmar | El objetivo suelta su arma |
 | Agarrar | El objetivo no puede moverse hasta que se libere |
+| Proteger | Renuncias a atacar. Ataques contra un aliado adyacente tienen desventaja 1 asalto |
+
+### Maniobras de impacto (tras impactar con un ataque)
+
+Se aplican automáticamente cuando tu ataque impacta, sin tirada extra. Haces daño normal + el efecto.
+
+| Maniobra | Efecto |
+|----------|--------|
 | Provocar | El objetivo solo puede atacarte a ti durante 1 asalto |
 | Intimidar | Un enemigo cercano huye 1 asalto |
-| Proteger | Ataques contra un aliado adyacente tienen desventaja 1 asalto |
 
-> La maniobra es **adicional** al daño del ataque. Si falla la tirada de maniobra, el daño se aplica igualmente.
+> **Crítico (20 natural):** el Luchador hace daño normal + una maniobra de acción automática (sin tirada, sin renunciar al daño).
