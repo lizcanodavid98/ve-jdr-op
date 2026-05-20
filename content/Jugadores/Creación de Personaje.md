@@ -6,7 +6,7 @@
 
 ## Paso 1: Atributos
 
-Tirar **3d6 siete veces**. Elegir **6 resultados** y asignarlos libremente a los atributos:
+Repartir **72 puntos** entre los 6 atributos. Cada atributo debe estar entre **6** (mínimo) y **18** (máximo). Los 72 puntos deben gastarse todos.
 
 | Atributo | Representa | Uso principal |
 |----------|-----------|---------------|
@@ -146,7 +146,7 @@ El trasfondo da **+2** (o ventaja si es muy relevante) cuando se aplica a una ac
 ## ⚡ Resumen Rápido
 
 ```
-1. Tirar 3d6 × 7 → asignar 6 a atributos
+1. Repartir 72 puntos entre 6 atributos (mín 6, máx 18)
 2. Elegir raza → [[Razas]] (2 talentos + movimiento)
 3. Elegir clase y subclase → [[Clases]] (DA + 2 talentos)
 4. Repartir 4 puntos en habilidades (máx 1 cada una)
