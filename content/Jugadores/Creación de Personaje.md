@@ -86,6 +86,8 @@ Empiezas con **4 puntos** para repartir entre 6 habilidades (máximo 1 punto por
 ### Puntos de Vida (PV)
 = Máximo del Dado de Aguante + mod. CON
 
+> ⚠️ **El mod. CON solo se suma a nivel 1.** Al subir de nivel se tira el DA sin sumar CON.
+
 | Clase | PV a nivel 1 |
 |-------|:---:|
 | Luchador | 10 + mod. CON |
