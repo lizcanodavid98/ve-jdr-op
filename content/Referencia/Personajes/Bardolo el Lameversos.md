@@ -41,11 +41,11 @@ ataques:
 
 ## Ataques
 
-| Nombre | Bonus | Daño | Usos |
-|--------|:-----:|:----:|:----:|
-| Cañón Sónico (guitarra) | +2 | 1d6+1 | 1 carga/combate |
-| Daga | +1 | 1d4 | ∞ |
-| Daga (lanzada) | +2 | 1d4+1 | ∞ |
+| Nombre                  | Bonus | Daño  |    Usos     |
+| ----------------------- | :---: | :---: | :---------: |
+| Cañón Sónico (guitarra) |  +2   | 1d6+1 | 1 uso/carga |
+| Daga                    |  +1   |  1d4  |      ∞      |
+| Daga (lanzada)          |  +2   | 1d4+1 |      ∞      |
 
 ## Talentos
 
