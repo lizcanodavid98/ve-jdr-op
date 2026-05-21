@@ -20,9 +20,10 @@ Bienvenido a la referencia del juego de rol **Vieja Escuela** (VE), ambientado e
 
 ## 🏴‍☠️ Personajes
 
-- [[Muisu D Ao]] — David
 - [[Bardolo el Lameversos]] — Benito
 - [[Chancho el Tontatta Peruano]] — Mario
+- [[Flora]] — Maria S.
+- [[Muisu D Ao]] — David
 
 ## 🛠️ Herramientas
 
