@@ -74,7 +74,7 @@ ataques:
 
 ## Trasfondo
 
-Leñador en una isla Tontatta que se subió a un barco mercante y ahora no sabe volver a casa.
+Leñador en Green Bit que se subió a un barco mercante y ahora no sabe volver a casa.
 
 ## Bounty
 
