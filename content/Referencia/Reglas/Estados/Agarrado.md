@@ -9,3 +9,11 @@ duracion: salvacion
 momento: inicio
 atrib: FUE
 ---
+
+# 🪢 Agarrado
+
+El objetivo está sujeto por un enemigo, liana, red, etc. Puede actuar pero no moverse.
+
+- **No puede moverse** de su posición
+- Puede atacar, usar poderes y actuar normalmente
+- Al inicio de su turno: tira **FUE 11+** como acción libre. Éxito = se libera
