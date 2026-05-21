@@ -18,6 +18,12 @@ Bienvenido a la referencia del juego de rol **Vieja Escuela** (VE), ambientado e
 - [[Razas]] — Humano, Gyojin, Mink, Oni...
 - [[Talentos]] — Combate, Físico, Oficio, Raza, Fruta, Haki
 
+## 🏴‍☠️ Personajes
+
+- [[Muisu D Ao]] — David
+- [[Bardolo el Lameversos]] — Benito
+- [[Chancho el Tontatta Peruano]] — Mario
+
 ## 🛠️ Herramientas
 
 - <a href="https://lizcanodavid98.github.io/ve-jdr-op/static/herramientas/combate-naval.html" target="_blank">Combate Naval (interactivo)</a>

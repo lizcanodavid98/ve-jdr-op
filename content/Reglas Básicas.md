@@ -2,10 +2,13 @@
 
 > Guía rápida para el Director de Juego (DJ). Todo lo esencial para dirigir una partida.
 
+🌐 **Web de referencia para jugadores:** https://lizcanodavid98.github.io/ve-jdr-op/
+
 ## 📂 Secciones
 
 - [[Creación de Personaje]]
 - [[Mecánicas de Juego]]
+- [[Personajes]]
 
 ## 🎲 ¿Qué es Vieja Escuela?
 
