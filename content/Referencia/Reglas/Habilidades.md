@@ -78,6 +78,7 @@ Sobrevivir en la naturaleza. Seguir rastros, orientarse, forrajear, pescar, pred
 
 - **Nivel 1**: 4 puntos para repartir (máx 1 por habilidad)
 - **Al subir de nivel**: +2 puntos (máx 1 por habilidad por nivel, ninguna puede superar 10)
+- **Especialista**: +1 punto extra cada 2 niveles de Especialista. Máximo por habilidad: **12** (ver [[Especialista]])
 
 ---
 

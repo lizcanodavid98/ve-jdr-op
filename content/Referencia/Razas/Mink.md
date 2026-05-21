@@ -25,5 +25,5 @@ punto_débil: Sulong es arriesgado
 
 | Talento | Efecto |
 |---------|--------|
-| **[[Electro]]** | Puedes cargar tus ataques con electricidad: +1d4 de daño eléctrico una vez por combate (se recupera tras descanso) |
-| **[[Forma Sulong]]** | Bajo la luna llena, puedes activar Sulong: +2 Atq, +2 daño, Mov +6 durante el combate. Al terminar, pierdes 1d6 PV por agotamiento. Si no puedes controlarlo (prueba de SAB 14+), atacas aliados y enemigos indiscriminadamente |
+| **[[Electro]]** | Puedes cargar tus ataques con electricidad: +1d4 de daño eléctrico. Tienes 4 usos por descanso largo |
+| **[[Forma Sulong]]** | Bajo la luna llena, puedes activar Sulong: +2 Atq, +2 daño, Mov +6 durante el combate. Al terminar, pierdes 1d6 PV por agotamiento. Si no puedes controlarlo (prueba de SAB 14+), quedas [[Confuso]] mientras dure Sulong (puedes repetir SAB 14+ al inicio de cada turno para recuperar el control) |

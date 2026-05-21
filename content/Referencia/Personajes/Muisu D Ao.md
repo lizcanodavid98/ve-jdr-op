@@ -7,10 +7,10 @@ clase: Luchador/Usuario de Fruta
 nivel: 3
 fue: 15
 des: 16
-con: 9
+con: 10
 int: 18
 sab: 7
-car: 7
+car: 6
 pvMax: 20
 pvActual: 20
 defensa: 11
@@ -37,7 +37,7 @@ ataques:
 
 | FUE | DES | CON | INT | SAB | CAR |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 15 (+1) | 16 (+1) | 9 (0) | 18 (+2) | 7 (0) | 7 (0) |
+| 15 (+1) | 16 (+1) | 10 (0) | 18 (+2) | 7 (0) | 6 (-1) |
 
 | PV | DEF | Mov | DA | Pod |
 |:--:|:---:|:---:|:--:|:---:|
