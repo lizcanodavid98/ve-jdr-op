@@ -85,7 +85,7 @@ nombre: Talentos
 | [[Medicina]] | Vendas 1d6, trata venenos/enfermedades |
 | [[Cocina]] | Comidas dan +1 atributo temporal |
 | [[Carpintero Naval]] | Repara barcos 1d6/turno, improvisa herramientas |
-| [[Música]] | +1 aliados 1/combate, ventaja Comunicación |
+| [[Música]] | Inspiraciones (CAR+1)/día: +1d6 a tirada de aliado. Ventaja Comunicación |
 | [[Arqueología]] | Ventaja textos antiguos, lee idioma antiguo |
 | [[Navegación]] | Pilotar usa Manipulación, +Manipulación Mov en persecuciones |
 | [[Dedos Ágiles]] | Ventaja Manipulación precisión |
