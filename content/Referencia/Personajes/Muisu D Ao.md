@@ -83,12 +83,12 @@ Huérfano de Sabaody que aprendió a vivir solo en las calles. Tiene las habilid
 
 ## Técnicas de Fruta (Soku Soku no Mi)
 
-| Técnica | Coste | Efecto |
-|---------|:-----:|--------|
-| Acelerar | 1 Pod | Libre. Tú o aliado tocado: +6 Mov, +1 mod DES hasta el principio de su siguiente turno |
-| Golpe Acelerado | 1 Pod | +1d6 daño a un ataque CaC |
-| Freno | 1 Pod | Impactas: [[Frenado]] (-1 Atq, -1 DEF, -1 daño, ½ Mov, 1 asalto) |
-| Congelar | 2 Pod | Impactas. Ins DES (10+niv UdF): falla → [[Inmovilizado]]. Supera → [[Frenado]] |
+| Técnica         | Coste | Efecto                                                                                 |
+| --------------- | :---: | -------------------------------------------------------------------------------------- |
+| Acelerar        | 1 Pod | Libre. Tú o aliado tocado: +6 Mov, +1 mod DES hasta el principio de su siguiente turno |
+| Golpe Acelerado | 1 Pod | +1d6 daño a un ataque CaC                                                              |
+| Freno           | 1 Pod | Al impactar, aplica [[Frenado]] (-1 Atq, -1 DEF, -1 daño, ½ Mov, 1 asalto)             |
+| Congelar        | 2 Pod | Al impactar, Ins DES (10+niv UdF): falla → [[Inmovilizado]]. Supera → [[Frenado]]      |
 
 ## Bounty
 
