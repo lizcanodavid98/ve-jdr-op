@@ -1,14 +1,13 @@
 ---
 tipo: talento
 nombre: Voz de la Naturaleza
-categoría: Raza
-raza: Humano
+categoría: Físico
 efecto: "Ventaja en Supervivencia y Alerta en entornos con vegetación. +1 mod. DES en vegetación. Comunicarse con plantas"
 ---
 
 # Voz de la Naturaleza
 
-**Categoría:** Raza (Humano — vía [[Polivalente]])
+**Categoría:** Físico (vía [[Polivalente]])
 
 Tienes una conexión empática con el mundo vegetal.
 
