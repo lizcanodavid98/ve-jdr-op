@@ -8,6 +8,7 @@ defMod: 0
 duracion: salvacion
 momento: inicio
 atrib: FUE
+dificultad: 11
 ---
 
 # 🪢 Agarrado

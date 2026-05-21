@@ -8,6 +8,7 @@ defMod: -1
 duracion: salvacion
 momento: fin
 atrib: CAR
+dificultad: 11
 ---
 
 # 😢 Deprimido

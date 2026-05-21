@@ -9,6 +9,7 @@ random: true
 duracion: salvacion
 momento: fin
 atrib: SAB
+dificultad: 11
 ---
 
 # 🌀 Confuso
