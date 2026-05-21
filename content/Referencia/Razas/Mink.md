@@ -19,6 +19,8 @@ punto_débil: Sulong es arriesgado
 |:---:|----------|
 | 12 | [[Electro]], [[Forma Sulong]] |
 
+> ⚠️ **Subtipos alados** (búho, murciélago, halcón): Mov 12 (vuelo) / Mov 9 (tierra). No pueden volar con alas mojadas (lluvia intensa, inmersión) hasta que se sequen (~1 turno al sol/viento).
+
 ## Talentos
 
 | Talento | Efecto |
