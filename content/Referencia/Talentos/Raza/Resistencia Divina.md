@@ -14,7 +14,7 @@ Alternas entre dos modos. Cambiar de modo cuesta 1 asalto.
 
 | Modo | Bonus | Penalización |
 |------|-------|-------------|
-| **Resistencia** (llama encendida) | +2 DEF, puede volar (Mov 9) | -1 Atq y -1 daño |
+| **Resistencia** (llama encendida) | +2 DEF, puede volar (Mov 12) | -1 Atq y -1 daño |
 | **Velocidad** (llama apagada) | +6 Mov, +1 Atq | -1 DEF |
 
 > ⚠️ No puedes tener ambos modos a la vez.
