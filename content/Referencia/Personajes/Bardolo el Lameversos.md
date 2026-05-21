@@ -85,8 +85,28 @@ Canciones incendiarias contra el Gobierno Mundial difundidas a todo volumen con 
 
 - **Objetivo**: Que todo el mundo escuche su música — especialmente los que no quieren oírla
 - **Cuerpo Modificado**: +1 DEF natural (ya incluido). Arma integrada (cañón sónico: 1d6, 20m, 1 carga/combate). Herramientas integradas (ventaja Manipulación, puede reparar)
-- **Dependencia de Combustible**: 3 cargas. Recargar = 1 turno + combustible
+- **Dependencia de Combustible**: 3 cargas. Recargar = 1 turno + alcohol (ver tabla abajo)
 - **Música**: 3 inspiraciones/descanso largo (CAR +2, +1). Acción libre: un aliado gana +1d6 a una tirada. Ventaja Comunicación al entretener
 - **Voluntad de Hierro**: Ventaja vs efectos mentales, miedo e intimidación
 - **Ins**: +2 (Especialista 3)
 - **Atq**: +1 (Especialista 3)
+
+## Combustible: Alcohol
+
+Recargar = 1 turno (10 min) o 1 asalto en combate (gasta turno entero). Capacidad: 3 cargas.
+
+**Sake/ron** = funcionamiento normal, sin efecto extra.
+
+**Combustibles alternativos**: recargan 3 cargas igualmente, pero el siguiente disparo del cañón sónico tiene un efecto secundario:
+
+| Bebida          | Efecto del cañón sónico                                                                                 |
+| --------------- | ------------------------------------------------------------------------------------------------------- |
+| Sake/ron        | Normal (sin efecto extra)                                                                               |
+| Piña colada     | Voz dulce de niña. Todos a 10m (aliados incluidos): Aletargados (-1 Atq y -1 daño durante 1 asalto)     |
+| Cerveza barata  | Eructo amplificado. +1d4 daño pero Bardolo queda aturdido 1 asalto                                      |
+| Vino tinto      | Tono melancólico. Objetivo: Deprimido (-2 Atq durante 2 asaltos)                                        |
+| Absenta         | Distorsión psicodélica. Todos a 6m (aliados incluidos) Ins SAB 11+ o Confusos (atacan al azar 1 asalto) |
+| Perfume/colonia | Chillido agudo. 1d4 daño en área 6m (aliados incluidos), sin tirada                                     |
+| Vinagre         | El cañón se atasca. No funciona este combate. Manipulación 11+ para arreglar                            |
+
+> El efecto alternativo dura solo 1 disparo. Bardolo no sabe qué efecto tendrá un alcohol nuevo hasta que lo prueba. Una vez descubierto, puede elegir usarlo a propósito.
