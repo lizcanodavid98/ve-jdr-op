@@ -99,16 +99,6 @@ Recargar = 1 turno (10 min) o 1 asalto en combate (gasta turno entero). Capacida
 
 **Sake/ron** = funcionamiento normal, sin efecto extra.
 
-**Combustibles alternativos**: recargan 3 cargas igualmente, pero el siguiente disparo del cañón sónico tiene un efecto secundario:
+**Otros alcoholes**: Cualquier cosa que lleve alcohol sirve como combustible y recargan 3 cargas igualmente, pero el siguiente disparo del cañón sónico tiene un efecto secundario impredecible. Bardolo no sabe qué efecto tendrá un alcohol nuevo hasta que lo prueba. Una vez descubierto, puede elegir usarlo a propósito.
 
-| Bebida          | Efecto del cañón sónico                                                                                 |
-| --------------- | ------------------------------------------------------------------------------------------------------- |
-| Sake/ron        | Normal (sin efecto extra)                                                                               |
-| Piña colada     | Voz dulce de niña. Todos a 10m (aliados incluidos): [[Aletargado]] 1 asalto                             |
-| Cerveza barata  | Eructo amplificado. +1d4 daño pero Bardolo queda [[Aturdido]] 1 asalto                                  |
-| Vino tinto      | Tono melancólico. Objetivo: [[Deprimido]]                                                               |
-| Absenta         | Distorsión psicodélica. Todos a 6m (aliados incluidos): Ins SAB 11+ o [[Confuso]]                       |
-| Perfume/colonia | Chillido agudo. 1d4 daño en área 6m (aliados incluidos), sin tirada de ataque                           |
-| Vinagre         | El cañón se atasca. No funciona este combate. Manipulación 11+ para arreglar                            |
-
-> El efecto alternativo dura solo 1 disparo. Bardolo no sabe qué efecto tendrá un alcohol nuevo hasta que lo prueba. Una vez descubierto, puede elegir usarlo a propósito.
+> ⚠️ Tabla de efectos: ver notas del DJ.
