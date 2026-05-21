@@ -1,5 +1,4 @@
 .DS_Store
-.gitignore
 node_modules
 public
 prof
@@ -11,3 +10,9 @@ private/
 replit.nix
 sync-and-deploy.sh
 sync.log
+
+# Syncthing artifacts
+*.sync-conflict-*
+.stfolder/
+.stversions/
+.stignore
