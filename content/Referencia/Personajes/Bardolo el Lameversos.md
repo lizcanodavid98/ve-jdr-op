@@ -104,7 +104,7 @@ Recargar = 1 turno (10 min) o 1 asalto en combate (gasta turno entero). Capacida
 | Sake/ron        | Normal (sin efecto extra)                                                                               |
 | Piña colada     | Voz dulce de niña. Todos a 10m (aliados incluidos): Aletargados (-1 Atq y -1 daño durante 1 asalto)     |
 | Cerveza barata  | Eructo amplificado. +1d4 daño pero Bardolo queda aturdido 1 asalto                                      |
-| Vino tinto      | Tono melancólico. Objetivo: Deprimido (-2 Atq durante 2 asaltos)                                        |
+| Vino tinto      | Tono melancólico. Objetivo: Deprimido (-1 Atq, -1 DEF)                                                  |
 | Absenta         | Distorsión psicodélica. Todos a 6m (aliados incluidos) Ins SAB 11+ o Confusos (atacan al azar 1 asalto) |
 | Perfume/colonia | Chillido agudo. 1d4 daño en área 6m (aliados incluidos), sin tirada                                     |
 | Vinagre         | El cañón se atasca. No funciona este combate. Manipulación 11+ para arreglar                            |
