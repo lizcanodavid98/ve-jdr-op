@@ -9,3 +9,10 @@ duracion: salvacion
 momento: fin
 atrib: CAR
 ---
+
+# 😢 Deprimido
+
+El objetivo siente tristeza, desesperanza o apatía. Baja la guardia y pierde motivación.
+
+- **-1 Atq** y **-1 DEF**
+- Al final de su turno: tira **1d20 + Ins + mod. CAR ≥ 11** para recuperarse

@@ -10,3 +10,10 @@ duracion: salvacion
 momento: fin
 atrib: SAB
 ---
+
+# 🌀 Confuso
+
+El objetivo no distingue aliados de enemigos. Alucinaciones, desorientación extrema.
+
+- Ataca a un **objetivo aleatorio** dentro de su alcance (tirar dado para determinar)
+- Al final de su turno: tira **1d20 + Ins + mod. SAB ≥ 11** para recuperarse
