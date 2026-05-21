@@ -14,6 +14,7 @@ nombre: Mecánicas de Juego
 - [[Pruebas]] — Resolver acciones, dificultades, ventaja/desventaja
 - [[Habilidades]] — Las 6 habilidades, ejemplos de uso, progresión
 - [[Combate]] — Iniciativa, sorpresa, ataques, maniobras, críticos, moral
+- [[Estados]] — Problemas de estado: aletargado, aturdido, confuso, etc.
 - [[Combate Naval]] — Barcos, persecuciones, cañones, abordaje
 - [[Armas]] — Tablas de armas CaC y proyectiles, competencia
 - [[Equipo]] — Tabla de equipo general, precios, carga
