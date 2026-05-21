@@ -9,6 +9,7 @@ skip: true
 duracion: salvacion
 momento: inicio
 atrib: CON
+dificultad: 11
 maxAsaltos: 3
 ---
 

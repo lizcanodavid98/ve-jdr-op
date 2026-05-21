@@ -8,6 +8,7 @@ defMod: 0
 duracion: salvacion
 momento: fin
 atrib: SAB
+dificultad: 11
 ---
 
 # 😱 Asustado

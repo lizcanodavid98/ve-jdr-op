@@ -8,6 +8,7 @@ defMod: 0
 duracion: salvacion
 momento: fin
 atrib: CON
+dificultad: 11
 ---
 
 # ☠️ Envenenado
