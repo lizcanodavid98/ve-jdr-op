@@ -33,7 +33,7 @@ ataques:
 
 | FUE | DES | CON | INT | SAB | CAR |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 7 | 15 | 15 | 8 | 9 | 18 |
+| 7 (0) | 15 (+1) | 15 (+1) | 8 (0) | 9 (0) | 18 (+2) |
 
 | PV | DEF | Mov | DA |
 |:--:|:---:|:---:|:--:|
@@ -69,7 +69,9 @@ ataques:
 - Vendas ×4
 - Cuerda (15m)
 - Yesca y pedernal
-- 8.250 ฿
+- Botella de sake ×2
+- Botella de ron ×1
+- 7.650 ฿
 
 ## Trasfondo
 
@@ -102,11 +104,11 @@ Recargar = 1 turno (10 min) o 1 asalto en combate (gasta turno entero). Capacida
 | Bebida          | Efecto del cañón sónico                                                                                 |
 | --------------- | ------------------------------------------------------------------------------------------------------- |
 | Sake/ron        | Normal (sin efecto extra)                                                                               |
-| Piña colada     | Voz dulce de niña. Todos a 10m (aliados incluidos): Aletargados (-1 Atq y -1 daño durante 1 asalto)     |
-| Cerveza barata  | Eructo amplificado. +1d4 daño pero Bardolo queda aturdido 1 asalto                                      |
-| Vino tinto      | Tono melancólico. Objetivo: Deprimido (-1 Atq, -1 DEF)                                                  |
-| Absenta         | Distorsión psicodélica. Todos a 6m (aliados incluidos) Ins SAB 11+ o Confusos (atacan al azar 1 asalto) |
-| Perfume/colonia | Chillido agudo. 1d4 daño en área 6m (aliados incluidos), sin tirada                                     |
+| Piña colada     | Voz dulce de niña. Todos a 10m (aliados incluidos): [[Aletargado]] 1 asalto                             |
+| Cerveza barata  | Eructo amplificado. +1d4 daño pero Bardolo queda [[Aturdido]] 1 asalto                                  |
+| Vino tinto      | Tono melancólico. Objetivo: [[Deprimido]]                                                               |
+| Absenta         | Distorsión psicodélica. Todos a 6m (aliados incluidos): Ins SAB 11+ o [[Confuso]]                       |
+| Perfume/colonia | Chillido agudo. 1d4 daño en área 6m (aliados incluidos), sin tirada de ataque                           |
 | Vinagre         | El cañón se atasca. No funciona este combate. Manipulación 11+ para arreglar                            |
 
 > El efecto alternativo dura solo 1 disparo. Bardolo no sabe qué efecto tendrá un alcohol nuevo hasta que lo prueba. Una vez descubierto, puede elegir usarlo a propósito.
