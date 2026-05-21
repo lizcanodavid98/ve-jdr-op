@@ -27,3 +27,19 @@ talentos_de: Oficio, Físico, Combate
 | **[[Estafador]]** | [[Emboscar]] + [[Velocidad Extrema]] | Nami (pre-timeskip), Buggy |
 
 > 💡 **Subclase personalizada**: si ninguna encaja, elige **2 talentos** de las categorías Oficio, Físico o Combate (ver [[Talentos]]).
+
+---
+
+## Pericia
+
+El Especialista es el maestro de las habilidades. Cada **2 niveles de Especialista** (2, 4, 6, 8, 10...) gana **+1 punto de habilidad extra** (además de los +2 normales por subir de nivel). Este punto extra no está sujeto a la restricción de "máx 1 por habilidad por nivel" — puede asignarse libremente a cualquier habilidad.
+
+Además, el máximo por habilidad para un Especialista es **12** (en vez de 10 para las demás clases).
+
+| Nivel Esp | Puntos extra acumulados |
+|:---------:|:-----------------------:|
+| 2 | +1 |
+| 4 | +2 |
+| 6 | +3 |
+| 8 | +4 |
+| 10 | +5 |
