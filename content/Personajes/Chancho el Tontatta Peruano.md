@@ -1,0 +1,91 @@
+---
+tipo: personaje
+nombre: Chancho el Tontatta Peruano
+jugador: Mario
+raza: Tontatta
+clase: Luchador
+nivel: 3
+fue: 18
+des: 15
+con: 15
+int: 6
+sab: 8
+car: 10
+pvMax: 26
+pvActual: 26
+defensa: 11
+movimiento: 15
+ataques:
+  - nombre: Hacha de Batalla (2 manos)
+    bonus: 4
+    daño: 1d8+3
+  - nombre: Daga
+    bonus: 3
+    daño: 1d4+2
+  - nombre: Daga (lanzada)
+    bonus: 2
+    daño: 1d4+1
+---
+
+# 🏴‍☠️ Chancho el Tontatta Peruano
+
+> **Jugador:** Mario — **Tontatta** Luchador (Demoledor) 3 — Niv total 3
+
+| FUE | DES | CON | INT | SAB | CAR |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 18 | 15 | 15 | 6 | 8 | 10 |
+
+| PV | DEF | Mov | DA |
+|:--:|:---:|:---:|:--:|
+| 26 | 11 | 15 | d10 |
+
+## Ataques
+
+| Nombre | Bonus | Daño | Usos |
+|--------|:-----:|:----:|:----:|
+| Hacha de Batalla (2 manos) | +4 | 1d8+3 | ∞ |
+| Daga | +3 | 1d4+2 | ∞ |
+| Daga (lanzada) | +2 | 1d4+1 | ∞ |
+
+## Talentos
+
+- [[Tamaño Diminuto]]
+- [[Fuerza Insólita]]
+- [[Lucha a Dos Manos]]
+- [[Ataques Múltiples]]
+
+## Habilidades
+
+| Alerta | Comunicación | Manipulación | Erudición | Subterfugio | Supervivencia |
+|:------:|:------------:|:------------:|:---------:|:-----------:|:-------------:|
+| 2 | 1 | 0 | 0 | 3 | 2 |
+
+## Equipo
+
+- Hacha de Batalla
+- Daga ×2
+- Flauta (horrible)
+- Mochila
+- Raciones de viaje ×7
+- Vendas ×4
+- Cuerda (15m)
+- Yesca y pedernal
+- 11.700 ฿
+
+## Trasfondo
+
+Leñador en una isla Tontatta que se subió a un barco mercante y ahora no sabe volver a casa.
+
+## Bounty
+
+**฿8.000.000**
+
+Destrucción de propiedad pública reiterada. Resistencia a la autoridad (sin intención aparente). Peligrosidad física desproporcionada a su tamaño.
+
+## Notas
+
+- **Objetivo**: Volver a casa (no recuerda el nombre de la isla, solo sabrá que es su casa cuando llegue)
+- Ataques Múltiples: al abatir un enemigo, ataque extra inmediato (máx extras/asalto = nivel)
+- Tamaño Diminuto: ventaja Subterfugio, desventaja enemiga a distancia, no puede usar armas grandes ni armaduras pesadas
+- Fuerza Insólita: ventaja en FUE si sorprende (primera vez por enemigo)
+- La flauta suena como un gato pisado. Chancho cree que toca bien.
