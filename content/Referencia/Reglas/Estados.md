@@ -23,6 +23,8 @@ categoría: Mecánicas
 | **[[Envenenado]]** | 1d4 daño al inicio de su turno | CON 11+ fin de turno | Hasta salvación |
 | **[[Asustado]]** | -1 Atq, debe alejarse | SAB 11+ fin de turno | Hasta salvación |
 | **[[Cegado]]** | Desventaja en ataques | No | X asaltos (fijo) |
+| **[[Frenado]]** | -1 Atq, -1 DEF, -1 daño, ½ Mov | No | Fin del siguiente turno |
+| **[[Inmovilizado]]** | Pierde su turno | No | Fin del siguiente turno |
 
 ---
 
