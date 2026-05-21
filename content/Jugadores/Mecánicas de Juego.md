@@ -25,7 +25,9 @@ nombre: Mecánicas de Juego
 - [[Multiclase]] — Cómo tener niveles en más de una clase
 - [[Tabla de Avance]] — Atq, Pod, Ins y DEF por nivel y clase
 - [[Exploración]] — Tiempo, movimiento, luz
+- [[Clima]] — Tablas de clima por zona, interacción con talentos
 - [[Poderes de Fruta]] — Técnicas, coste en Pod, despertar, debilidades
+- [[Bounty]] — Recompensa, cómo sube, consecuencias narrativas
 
 ---
 
