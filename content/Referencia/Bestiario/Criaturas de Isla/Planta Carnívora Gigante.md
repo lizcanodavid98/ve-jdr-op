@@ -24,6 +24,9 @@ acciones:
         salvacion: "CON 12+"
         duracion: "1d4"
         desc: "Pierde turno, -4 DEF. Se despierta con daño"
+talentos:
+  - nombre: "Inmune a moral"
+    desc: "Planta, no huye"
 ---
 
 # Planta Carnívora Gigante

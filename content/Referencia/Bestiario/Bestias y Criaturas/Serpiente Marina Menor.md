@@ -16,6 +16,7 @@ acciones:
       - estado: "envenenado"
         salvacion: "CON 11+"
         desc: "1d4 daño/turno, CON 11+ fin de turno para purgar"
+talentos: []
 ---
 
 # Serpiente Marina Menor
