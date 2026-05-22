@@ -5,7 +5,8 @@ nombre: Bestiario
 
 # 🐉 Bestiario
 
-> Enemigos y criaturas del mundo de One Piece. Cada entrada tiene su nota individual con estadísticas completas. Recuerda: **Nivel = bonus Atq = bonus Ins = d8s de PV** (salvo que se indique lo contrario).
+> Enemigos y criaturas del mundo de One Piece. Cada entrada tiene su nota individual con estadísticas completas. Recuerda: 
+> **Nivel = bonus de Atq = bonus de Ins = numero de d8s de PV** (salvo que se indique lo contrario).
 
 ---
 

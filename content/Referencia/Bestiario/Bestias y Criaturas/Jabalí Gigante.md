@@ -15,7 +15,7 @@ acciones:
 talentos:
   - nombre: "Carga"
     desc: "Si se mueve 6m+ en línea recta: +1d6 al daño"
-    dmgMod: 3
+    dmgMod: "1d6"
     condicion: "carga 6m+"
 ---
 
