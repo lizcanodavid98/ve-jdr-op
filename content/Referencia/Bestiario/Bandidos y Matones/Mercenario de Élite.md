@@ -18,6 +18,7 @@ acciones:
 talentos:
   - nombre: "2 ataques por asalto"
     desc: "Uno CaC + uno a distancia, o dos CaC"
+    numAtaques: 2
   - nombre: "Armadura ligera"
     desc: "+1 DEF"
     defMod: 1
