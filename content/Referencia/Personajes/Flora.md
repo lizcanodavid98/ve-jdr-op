@@ -97,7 +97,3 @@ Colaboración con los eruditos de Ohara. Posesión de conocimiento prohibido sob
 - **Ins**: +2 (UdF 3) + 1 (Adaptable) = +3
 - **Atq**: +0 (UdF 3)
 - **Conexión Ohara**: Los eruditos la contactaron por sus conocimientos sobre especies vegetales antiguas que aparecen en los Poneglyphs
-
-### TODO — Estados por crear
-- [ ] **[[Enredado]]**: Como Agarrado pero con 1d4 daño/turno (espinas). FUE 10+nivel UdF para liberarse
-- [ ] **[[Terreno Difícil]]**: ½ Mov, -1 DEF. Se quita al salir del área
