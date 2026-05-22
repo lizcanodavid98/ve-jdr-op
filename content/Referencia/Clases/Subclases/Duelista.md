@@ -12,9 +12,9 @@ inspiración: Killer, Cavendish
 
 **Clase:** [[Luchador]]
 
-| Talento                 | Efecto                                                               |
-| ----------------------- | -------------------------------------------------------------------- |
-| [[Lucha con Dos Armas]] | +1 Atq y +1 daño con dos armas                                       |
-| [[Acróbata]]            | Ventaja DES esquivar/saltar/trepar, terreno difícil sin penalización |
+| Talento                 | Efecto                                                                   |
+| ----------------------- | ------------------------------------------------------------------------ |
+| [[Lucha con Dos Armas]] | +1 Atq y +1 daño con dos armas                                           |
+| [[Acróbata]]            | Ventaja DES esquivar/saltar/trepar, [[terreno difícil]] sin penalización |
 
 **Inspiración:** Killer, Cavendish
