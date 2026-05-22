@@ -13,25 +13,25 @@ nombre: Talentos
 
 > Se obtienen automáticamente al elegir raza. Ver [[Razas]] para detalles completos.
 
-| Talento | Raza | Efecto resumido |
-|---------|------|----------------|
-| [[Polivalente]] | Humano | 1 talento adicional de cualquier categoría |
-| [[Adaptable]] | Humano | +1 Instintos |
-| [[Anfibio]] | Gyojin, Tritón | Respirar bajo el agua, Mov acuático |
-| [[Fuerza Abisal]] | Gyojin | Ventaja FUE en agua, +1 daño CaC bajo agua |
-| [[Voz del Mar]] | Tritón | Comunicarse con criaturas marinas |
-| [[Electro]] | Mink | +1d4 eléctrico, 1 vez por combate |
-| [[Forma Sulong]] | Mink | Transformación bajo luna llena |
-| [[Tamaño Diminuto]] | Tontatta | Ventaja Subterfugio, desventaja enemiga a distancia |
-| [[Fuerza Insólita]] | Tontatta | FUE normal pese al tamaño |
-| [[Llama Ancestral]] | Lunarian | +1d4 fuego 1/combate, volar con llama |
-| [[Resistencia Divina]] | Lunarian | Modo resistencia o modo velocidad |
-| [[Cuerpo Modificado]] | Cyborg | 2 modificaciones + 1 DEF natural |
-| [[Dependencia de Combustible]] | Cyborg | 3 cargas para modificaciones |
-| [[Constitución Demoníaca]] | Oni | +2 PV/nivel, ventaja vs veneno |
-| [[Cuernos]] | Oni | Embestida 1d6/1d8 |
-| [[Fuerza Legendaria]] | Buccaneer | Mod. FUE ×2 al daño CaC |
-| [[Herencia Olvidada]] | Buccaneer | Ventaja Erudición historia antigua |
+| Talento                        | Raza           | Efecto resumido                                     |
+| ------------------------------ | -------------- | --------------------------------------------------- |
+| [[Polivalente]]                | Humano         | 1 talento adicional de cualquier categoría          |
+| [[Adaptable]]                  | Humano         | +1 Instintos                                        |
+| [[Anfibio]]                    | Gyojin, Tritón | Respirar bajo el agua, Mov acuático                 |
+| [[Fuerza Abisal]]              | Gyojin         | Ventaja FUE en agua, +1 daño CaC bajo agua          |
+| [[Voz del Mar]]                | Tritón         | Comunicarse con criaturas marinas                   |
+| [[Electro]]                    | Mink           | +1d4 eléctrico, 3 usos por descanso largo           |
+| [[Forma Sulong]]               | Mink           | Transformación bajo luna llena                      |
+| [[Tamaño Diminuto]]            | Tontatta       | Ventaja Subterfugio, desventaja enemiga a distancia |
+| [[Fuerza Insólita]]            | Tontatta       | FUE normal pese al tamaño                           |
+| [[Llama Ancestral]]            | Lunarian       | +1d4 fuego 1/combate, volar con llama               |
+| [[Resistencia Divina]]         | Lunarian       | Modo resistencia o modo velocidad                   |
+| [[Cuerpo Modificado]]          | Cyborg         | 2 modificaciones + 1 DEF natural                    |
+| [[Dependencia de Combustible]] | Cyborg         | 3 cargas para modificaciones                        |
+| [[Constitución Demoníaca]]     | Oni            | +2 PV/nivel, ventaja vs veneno                      |
+| [[Cuernos]]                    | Oni            | Embestida 1d6/1d8                                   |
+| [[Fuerza Legendaria]]          | Buccaneer      | Mod. FUE ×2 al daño CaC                             |
+| [[Herencia Olvidada]]          | Buccaneer      | Ventaja Erudición historia antigua                  |
 
 ---
 

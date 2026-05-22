@@ -79,7 +79,7 @@ Cayó de Zou de cachorro al intentar volar por primera vez. Lo recogió un barco
 - **Visión nocturna**: Sin penalización en oscuridad (vía [[Sentidos Agudos]] + mink búho)
 - **Sentidos Agudos**: Ventaja en Alerta (vista/oído)
 - **Cartografía**: Orientación y clima usan Supervivencia. Como Vigía: +Supervivencia a persecución. Barco inmune a tormentas/arrecifes
-- **Electro**: +1d4 eléctrico, 4/descanso largo
+- **Electro**: +1d4 eléctrico, 3/descanso largo
 - **Estilo de Piernas**: Patadas 1d8, no usa manos para atacar
 - **Ins**: +1 (Esp 2) + 1 (Luch 1) = +2
 - **Atq**: +0 (Esp 2) + 0 (Luch 1) = +0. Estilo de Piernas no da bonus a Atq
