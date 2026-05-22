@@ -9,17 +9,23 @@ defensa: 14
 moral: 7
 movimiento: 12
 acciones:
+  - nombre: "arma variada"
+    tipo: ataque
+    daño: "1d8+1"
   - nombre: "red/boleadoras"
     tipo: ataque
     efectos:
       - estado: "atrapado"
         salvacion: "DES 12+"
         desc: "No se mueve. DES 12+ inicio turno para liberarse"
+talentos:
+  - nombre: "Rastrear"
+    desc: "Ventaja Supervivencia para seguir un objetivo"
 ---
 
 # Cazarrecompensas
 
-**Niv** 4; **PV** 4d8; **Atq** arma variada (1d8+1); **DEF** 14; **Ins** +4; **Moral** 7; **Mov** 12
+**Niv** 4; **PV** 4d8; **DEF** 14; **Ins** +4; **Moral** 7; **Mov** 12
 
 | Ataque | Daño | Efecto |
 |--------|:----:|--------|
