@@ -30,6 +30,8 @@ talentos:
     desc: "Como Luchador (empujar, derribar, desarmar)"
   - nombre: "Técnica especial"
     desc: "1 poder temático (definir según PNJ)"
+inmunidades:
+  - "sobresaltado por chancho"
 ---
 
 # Capitán Pirata (Grand Line)

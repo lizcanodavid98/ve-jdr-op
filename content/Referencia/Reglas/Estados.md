@@ -29,6 +29,7 @@ categoría: Mecánicas
 | **[[Atrapado]]** | No puede moverse (puede actuar) | DES 12+ inicio de turno | Hasta liberarse |
 | **[[Inconsciente]]** | Pierde su turno, -4 DEF | No | X asaltos (fijo) |
 | **[[Alentado]]** | +2 Moral | No (mientras la fuente viva) | Especial |
+| **[[Sobresaltado por Chancho]]** | Desventaja DES | Alerta vs Subterfugio | 1 asalto (fijo) |
 
 ---
 

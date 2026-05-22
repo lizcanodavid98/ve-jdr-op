@@ -38,6 +38,8 @@ talentos:
     desc: "Como Luchador (empujar, derribar, desarmar)"
   - nombre: "Fruta del Diablo"
     desc: "Si aplica (definir según PNJ)"
+inmunidades:
+  - "sobresaltado por chancho"
 ---
 
 # Emperador (Yonko)

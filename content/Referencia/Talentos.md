@@ -106,6 +106,16 @@ nombre: Talentos
 
 ---
 
+## ⭐ Talentos Únicos
+
+> Talentos personales que no encajan en ninguna categoría estándar. Otorgados por el DJ según la historia del personaje.
+
+| Talento | Personaje | Efecto |
+|---------|-----------|--------|
+| [[Flauta Terrorífica]] | [[Chancho el Tontatta Peruano\|Chancho]] | Oculto + flauta: todos en 10m (aliados incluidos) que no superen Alerta vs Subterfugio → [[Sobresaltado por Chancho]] (desventaja DES, 1 asalto). Revela posición |
+
+---
+
 ## 📊 Resumen: ¿Cuántos talentos tiene un personaje?
 
 | Fuente | Cantidad |
