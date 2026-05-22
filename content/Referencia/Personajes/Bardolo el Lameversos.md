@@ -12,19 +12,19 @@ int: 8
 sab: 9
 car: 18
 pvMax: 18
-pvActual: 18
+pvActual: 13
 defensa: 12
 movimiento: 12
 ataques:
-  - nombre: "Cañón Sónico"
+  - nombre: Cañón Sónico
     bonus: 2
-    daño: "1d6+1"
-  - nombre: "Daga"
+    daño: 1d6+1
+  - nombre: Daga
     bonus: 1
-    daño: "1d4"
-  - nombre: "Daga (lanzada)"
+    daño: 1d4
+  - nombre: Daga (lanzada)
     bonus: 2
-    daño: "1d4+1"
+    daño: 1d4+1
 ---
 
 # 🏴‍☠️ Bardolo el Lameversos
