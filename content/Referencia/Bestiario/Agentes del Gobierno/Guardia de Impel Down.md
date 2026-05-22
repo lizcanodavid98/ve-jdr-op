@@ -24,6 +24,9 @@ acciones:
 
 **Niv** 2; **PV** 2d8; **Atq** lanza (1d6) o red de Kairoseki (atrapa); **DEF** 13; **Ins** +2; **Moral** 8; **Mov** 12
 
-**Talentos**: red de Kairoseki (ataque especial, alcance 4m: si impacta, aplica [[Atrapado]] DC DES 12+. Si el objetivo es un Usuario de Fruta, la DC sube a 18+ y no puede usar poderes mientras esté atrapado).
+| Ataque | Daño | Alcance | Efecto |
+|--------|:----:|:-------:|--------|
+| Lanza | 1d6 | CaC | — |
+| Red de Kairoseki | — | 4m | [[Atrapado]] (DES 12+). UdF: DC 18+, no puede usar poderes |
 
 > Patrullan en parejas. Llevan equipo anti-fruta.

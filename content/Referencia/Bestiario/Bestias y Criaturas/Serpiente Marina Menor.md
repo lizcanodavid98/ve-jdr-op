@@ -22,6 +22,8 @@ acciones:
 
 **Niv** 2; **PV** 2d8; **Atq** mordisco (1d6 + veneno); **DEF** 11; **Ins** +2; **Moral** 6; **Mov** 12 (nado)
 
-**Talentos**: veneno (si impacta: Instintos CON 11+ o [[Envenenado]]).
+| Ataque | Daño | Efecto |
+|--------|:----:|--------|
+| Mordisco | 1d6 | [[Envenenado]] (Ins CON 11+) |
 
 > Habita aguas costeras. Puede aparecer durante la pesca o al nadar.

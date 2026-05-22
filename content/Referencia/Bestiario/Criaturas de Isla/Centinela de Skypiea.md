@@ -14,6 +14,9 @@ movimiento: 12
 
 **Niv** 3; **PV** 3d8; **Atq** lanza con Dial (1d6 + 1d6 impacto); **DEF** 13; **Ins** +3; **Moral** 10; **Mov** 12
 
-**Talentos**: Dial de Impacto (1/combate, añade 1d6 de daño a un ataque), Mantra básico (no puede ser sorprendido).
+| Talento | Efecto |
+|---------|--------|
+| Dial de Impacto | 1/combate, añade 1d6 de daño a un ataque |
+| Mantra básico | No puede ser sorprendido |
 
 > Guerrero de las islas del cielo. Fanático en defensa de su territorio.

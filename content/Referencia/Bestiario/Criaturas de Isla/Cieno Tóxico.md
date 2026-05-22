@@ -14,6 +14,11 @@ movimiento: 6
 
 **Niv** 3; **PV** 3d8; **Atq** golpe (2d6); **DEF** 11; **Ins** +3; **Moral** —; **Mov** 6
 
-**Talentos**: inmune a moral, inmune a daño cortante/perforante, secreciones tóxicas (cualquiera que le ataque CaC recibe 1d4 daño), vulnerable al fuego (daño doble).
+| Talento | Efecto |
+|---------|--------|
+| Inmune a moral | — |
+| Inmune a cortante/perforante | — |
+| Secreciones tóxicas | Quien le ataque CaC recibe 1d4 daño |
+| Vulnerable al fuego | Daño doble |
 
 > Habita zonas contaminadas o laboratorios abandonados. Adaptación del Cieno Gris al mundo de One Piece.

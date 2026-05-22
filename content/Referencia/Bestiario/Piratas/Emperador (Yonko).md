@@ -23,6 +23,15 @@ acciones:
 
 **Niv** 14; **PV** 14d8; **Atq** arma/puño (4d8); **DEF** 19; **Ins** +14; **Moral** —; **Mov** 12
 
-**Talentos**: inmune a moral, Haki del Conquistador (al inicio del combate, todos los enemigos con nivel < 5 tiran Instintos SAB 17+ o [[Inconsciente]] 1d4 asaltos), Haki de Armamento avanzado, 2 ataques por asalto, Fruta del Diablo (si aplica).
+| Acción | Usos | Efecto |
+|--------|:----:|--------|
+| Haki del Conquistador | 1/combate | Enemigos nivel < 5: Ins SAB 17+ o [[Inconsciente]] 1d4 asaltos |
+
+| Talento | Efecto |
+|---------|--------|
+| Inmune a moral | No huye |
+| Haki de Armamento avanzado | Ignora resistencias |
+| 2 ataques por asalto | — |
+| Fruta del Diablo | Si aplica (definir según PNJ) |
 
 > Como el Almirante: fuerza narrativa, no encuentro de combate justo. Objetivo de final de campaña.
