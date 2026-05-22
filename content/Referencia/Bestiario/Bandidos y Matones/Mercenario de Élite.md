@@ -14,6 +14,9 @@ movimiento: 12
 
 **Niv** 5; **PV** 5d8; **Atq** espada (1d8+1) y pistola (1d6+1); **DEF** 14; **Ins** +5; **Moral** 8; **Mov** 12
 
-**Talentos**: dos ataques por asalto (uno CaC + uno a distancia, o dos CaC), armadura ligera (+1 DEF ya incluido).
+| Talento | Efecto |
+|---------|--------|
+| 2 ataques por asalto | Uno CaC + uno a distancia, o dos CaC |
+| Armadura ligera | +1 DEF (ya incluido) |
 
 > Soldado profesional al servicio del mejor postor. Aparece en grupos de 1d4 o como guardaespaldas.

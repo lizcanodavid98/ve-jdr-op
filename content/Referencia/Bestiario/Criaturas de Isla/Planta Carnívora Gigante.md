@@ -28,8 +28,18 @@ acciones:
 
 # Planta Carnívora Gigante
 
-**Niv** 3; **PV** 3d8; **Atq** mordisco (1d6, alcance 6m); **DEF** 11; **Ins** +3; **Moral** —; **Mov** 0
+**Niv** 3; **PV** 3d8; **DEF** 11; **Ins** +3; **Moral** —; **Mov** 0
 
-**Talentos**: inmune a moral (planta), mordisco con agarre (si impacta, aplica [[Enredado]] DC FUE 12+; atrae al objetivo 3m por asalto), esporas somníferas (1/combate, todos a 6m tiran Instintos CON 12+ o [[Dormido]] 1d4 asaltos).
+| Ataque | Daño | Alcance | Efecto |
+|--------|:----:|:-------:|--------|
+| Mordisco | 1d6 | 6m | [[Enredado]] (FUE 12+). Atrae 3m/asalto |
+
+| Acción | Usos | Efecto |
+|--------|:----:|--------|
+| Esporas somníferas | 1/combate | Todos a 6m: Ins CON 12+ o [[Dormido]] 1d4 asaltos |
+
+| Talento | Efecto |
+|---------|--------|
+| Inmune a moral | Planta, no huye |
 
 > No se mueve. Embosca a quien pasa cerca. Común en islas de vegetación densa.

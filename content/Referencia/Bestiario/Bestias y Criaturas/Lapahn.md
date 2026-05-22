@@ -14,6 +14,9 @@ movimiento: 12
 
 **Niv** 3; **PV** 3d8; **Atq** zarpazo (1d8); **DEF** 13; **Ins** +3; **Moral** 8; **Mov** 12
 
-**Talentos**: salto poderoso (puede saltar hasta 10m, ignora terreno difícil), pelaje grueso (+1 DEF ya incluido).
+| Talento | Efecto |
+|---------|--------|
+| Salto poderoso | Salta hasta 10m, ignora terreno difícil |
+| Pelaje grueso | +1 DEF (ya incluido) |
 
 > Agresivos y territoriales. Aparecen en grupos de 1d4+1 en islas invernales.

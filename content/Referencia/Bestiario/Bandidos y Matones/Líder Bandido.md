@@ -28,6 +28,13 @@ acciones:
 
 **Niv** 3; **PV** 3d8; **Atq** espada pesada (1d8+1); **DEF** 13; **Ins** +3; **Moral** 8; **Mov** 12
 
-**Talentos**: alentar (acción libre: aliados a 10m ganan +2 Moral), intimidar (1/combate, un enemigo a 10m tira Instintos SAB 12+ o [[Asustado]]), emboscada.
+| Acción | Usos | Efecto |
+|--------|:----:|--------|
+| Intimidar | 1/combate | Un enemigo a 10m: Ins SAB 12+ o [[Asustado]] |
+| Alentar | Libre | Aliados a 10m: +2 Moral mientras siga en pie |
+
+| Talento | Efecto |
+|---------|--------|
+| Emboscada | +2 Atq en el primer asalto si sorprende |
 
 > Jefe de una banda de 10-20 bandidos. Bounty 2-8 millones.

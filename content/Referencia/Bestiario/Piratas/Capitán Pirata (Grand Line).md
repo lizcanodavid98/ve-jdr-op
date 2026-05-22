@@ -14,6 +14,12 @@ movimiento: 12
 
 **Niv** 6; **PV** 6d8; **Atq** 2 ataques — arma (2d6); **DEF** 15; **Ins** +6; **Moral** 11; **Mov** 12
 
-**Talentos**: 2 ataques por asalto, alentar (acción libre: aliados a 10m ganan +2 Moral), Haki de Observación (no puede ser sorprendido), maniobra de combate, técnica especial (1 poder temático: 2d6 daño en área, o buff de +2 Atq 3 asaltos, etc. — definir según el PNJ).
+| Talento | Efecto |
+|---------|--------|
+| 2 ataques por asalto | — |
+| Alentar | Acción libre: aliados a 10m ganan +2 Moral |
+| Haki de Observación | No puede ser sorprendido |
+| Maniobra de combate | — |
+| Técnica especial | 1 poder temático (definir según PNJ) |
 
 > Supernova o capitán experimentado. Bounty 50-300 millones. Encuentro desafiante para grupo nivel 3-5.

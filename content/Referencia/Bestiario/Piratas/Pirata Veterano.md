@@ -14,6 +14,8 @@ movimiento: 12
 
 **Niv** 3; **PV** 3d8; **Atq** espada (1d8) o pistola (1d6+1); **DEF** 13; **Ins** +3; **Moral** 8; **Mov** 12
 
-**Talentos**: cicatrices de guerra (1/combate, al recibir daño que le dejaría a 0 PV, queda a 1 PV en su lugar).
+| Talento | Efecto |
+|---------|--------|
+| Cicatrices de guerra | 1/combate, al caer a 0 PV queda a 1 PV |
 
 > Segundo de a bordo o veterano curtido. Aparece en grupos de 1d4 o como escolta del capitán.

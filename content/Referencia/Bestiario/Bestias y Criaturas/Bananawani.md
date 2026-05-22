@@ -22,6 +22,12 @@ acciones:
 
 **Niv** 4; **PV** 4d8; **Atq** mordisco (2d6); **DEF** 14; **Ins** +4; **Moral** 8; **Mov** 9/12 (nado)
 
-**Talentos**: presa mortal (si impacta, aplica [[Agarrado]] DC FUE 14+).
+| Ataque | Daño | Efecto |
+|--------|:----:|--------|
+| Mordisco | 2d6 | [[Agarrado]] (FUE 14+) |
+
+| Talento | Efecto |
+|---------|--------|
+| Presa mortal | Si impacta, aplica [[Agarrado]] DC FUE 14+ |
 
 > Habita ríos y lagos de islas tropicales. Solitario o en parejas.

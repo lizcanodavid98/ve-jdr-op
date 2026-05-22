@@ -26,6 +26,13 @@ acciones:
 
 **Niv** 2; **PV** 2d8; **Atq** mordisco (1d6 + veneno); **DEF** 12; **Ins** +2; **Moral** 7; **Mov** 12
 
-**Talentos**: veneno paralizante (si impacta: Instintos CON 11+ o [[Envenenado]] + [[Inmovilizado]] 1d4 asaltos), trepar paredes.
+| Ataque | Daño | Efecto |
+|--------|:----:|--------|
+| Mordisco | 1d6 | [[Envenenado]] + [[Inmovilizado]] (Ins CON 11+) |
+
+| Talento | Efecto |
+|---------|--------|
+| Veneno paralizante | Si impacta: Ins CON 11+ o [[Envenenado]] + [[Inmovilizado]] 1d4 asaltos |
+| Trepar paredes | Se mueve por superficies verticales |
 
 > Habita cuevas y ruinas. Aparece en parejas o solitario.
