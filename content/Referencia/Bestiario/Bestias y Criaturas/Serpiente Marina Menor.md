@@ -14,6 +14,6 @@ movimiento: 12
 
 **Niv** 2; **PV** 2d8; **Atq** mordisco (1d6 + veneno); **DEF** 11; **Ins** +2; **Moral** 6; **Mov** 12 (nado)
 
-**Talentos**: veneno (Instintos CON 11+ o 1d6 daño adicional al inicio del siguiente turno).
+**Talentos**: veneno (si impacta: Instintos CON 11+ o [[Envenenado]]).
 
 > Habita aguas costeras. Puede aparecer durante la pesca o al nadar.

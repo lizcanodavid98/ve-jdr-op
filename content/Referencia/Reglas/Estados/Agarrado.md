@@ -5,6 +5,7 @@ label: "🪢 Agarrado (no se mueve)"
 atkMod: 0
 dmgMod: 0
 defMod: 0
+disadvantage: true
 duracion: salvacion
 momento: inicio
 atrib: FUE
@@ -16,5 +17,5 @@ dificultad: 11
 El objetivo está sujeto por un enemigo, liana, red, etc. Puede actuar pero no moverse.
 
 - **No puede moverse** de su posición
-- Puede atacar, usar poderes y actuar normalmente
+- Puede atacar con **desventaja**
 - Al inicio de su turno: tira **FUE 11+** como acción libre. Éxito = se libera
