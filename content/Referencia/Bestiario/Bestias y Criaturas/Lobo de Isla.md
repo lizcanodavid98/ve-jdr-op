@@ -16,7 +16,8 @@ talentos:
   - nombre: "Caza en manada"
     desc: "+1 Atq por cada aliado adyacente al objetivo (máx +3)"
     atkMod: 1
-    condicion: "por aliado adyacente (máx +3)"
+    stacks: 3
+    condicion: "por aliado adyacente"
 ---
 
 # Lobo de Isla

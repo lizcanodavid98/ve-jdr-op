@@ -20,10 +20,11 @@ talentos:
   - nombre: "Secreciones tóxicas"
     desc: "Quien le ataque CaC recibe 1d4 daño"
     dmgMod: "1d4"
-    condicion: "reflejo CaC (al atacante)"
+    target: "attacker"
   - nombre: "Vulnerable al fuego"
     desc: "Recibe daño doble de fuego"
     dmgMult: 2
+    target: "incoming"
     condicion: "daño de fuego"
 ---
 
