@@ -28,9 +28,9 @@ talentos:
 |--------|:----:|--------|
 | Zarpazo | 1d8 | — |
 
-| Talento | Efecto |
-|---------|--------|
-| Salto poderoso | Salta hasta 10m, ignora terreno difícil |
-| Pelaje grueso | +1 DEF (ya incluido) |
+| Talento        | Efecto                                      |
+| -------------- | ------------------------------------------- |
+| Salto poderoso | Salta hasta 10m, ignora [[terreno difícil]] |
+| Pelaje grueso  | +1 DEF (ya incluido)                        |
 
 > Agresivos y territoriales. Aparecen en grupos de 1d4+1 en islas invernales.

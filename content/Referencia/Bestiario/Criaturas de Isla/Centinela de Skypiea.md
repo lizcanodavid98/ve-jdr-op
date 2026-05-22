@@ -8,11 +8,30 @@ ataque: lanza (1d6) o dial de impacto (1d6)
 defensa: 13
 moral: 10
 movimiento: 12
+acciones:
+  - nombre: "lanza"
+    tipo: ataque
+    daño: "1d6"
+  - nombre: "dial de impacto"
+    tipo: ataque
+    daño: "1d6"
+talentos:
+  - nombre: "Dial de Impacto"
+    desc: "1/combate, añade 1d6 de daño a un ataque"
+    dmgMod: "1d6"
+    condicion: "dial de impacto (1/combate)"
+  - nombre: "Mantra básico"
+    desc: "No puede ser sorprendido"
 ---
 
 # Centinela de Skypiea
 
-**Niv** 3; **PV** 3d8; **Atq** lanza con Dial (1d6 + 1d6 impacto); **DEF** 13; **Ins** +3; **Moral** 10; **Mov** 12
+**Niv** 3; **PV** 3d8; **DEF** 13; **Ins** +3; **Moral** 10; **Mov** 12
+
+| Ataque | Daño | Efecto |
+|--------|:----:|--------|
+| Lanza | 1d6 | — |
+| Dial de impacto | 1d6 | — |
 
 | Talento | Efecto |
 |---------|--------|
