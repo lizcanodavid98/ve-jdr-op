@@ -12,18 +12,25 @@ acciones:
   - nombre: "puño de piedra"
     tipo: ataque
     daño: "1d10"
+inmunidades:
+  - "envenenado"
+  - "dormido"
+  - "confuso"
+  - "asustado"
+  - "deprimido"
 talentos:
   - nombre: "Inmune a moral"
     desc: "Constructo, no huye"
-  - nombre: "Inmunidades"
-    desc: "Veneno, enfermedad, efectos mentales"
+  - nombre: "Inmune a cortante/perforante"
+    desc: "No recibe daño de armas cortantes o perforantes"
   - nombre: "Resistencia al daño"
     desc: "-1 a todo daño recibido (mín 1)"
     dmgMod: -1
-    condicion: "siempre (al recibir daño)"
+    target: "incoming"
   - nombre: "Vulnerable a contundente"
     desc: "Recibe +2 daño de mazas/martillos"
     dmgMod: 2
+    target: "incoming"
     condicion: "daño contundente"
 ---
 
@@ -38,7 +45,7 @@ talentos:
 | Talento | Efecto |
 |---------|--------|
 | Inmune a moral | Constructo, no huye |
-| Inmunidades | Veneno, enfermedad, efectos mentales |
+| Inmune a cortante/perforante | No recibe daño de armas cortantes o perforantes |
 | Resistencia al daño | -1 a todo daño recibido (mín 1) |
 | Vulnerable a contundente | Recibe +2 daño de mazas/martillos |
 
