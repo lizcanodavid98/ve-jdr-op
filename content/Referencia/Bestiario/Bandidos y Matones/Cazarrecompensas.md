@@ -14,6 +14,6 @@ movimiento: 12
 
 **Niv** 4; **PV** 4d8; **Atq** arma variada (1d8+1); **DEF** 14; **Ins** +4; **Moral** 7; **Mov** 12
 
-**Talentos**: rastrear (ventaja en pruebas de Supervivencia para seguir un objetivo), red/boleadoras (ataque especial: si impacta, el objetivo no puede moverse hasta que se libere con prueba de DES 12+).
+**Talentos**: rastrear (ventaja en pruebas de Supervivencia para seguir un objetivo), red/boleadoras (ataque especial: si impacta, aplica [[Atrapado]] DC DES 12+).
 
 > Trabaja solo. Persigue piratas con bounty. Puede ser aliado o enemigo según la situación.

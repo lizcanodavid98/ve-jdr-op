@@ -11,7 +11,7 @@ duracion: fija
 
 # 🧊 Inmovilizado
 
-El objetivo está congelado en el tiempo. No puede moverse ni actuar.
+El objetivo está paralizado, congelado o inmovilizado por completo. No puede moverse ni actuar.
 
 - **Pierde su turno** (no puede moverse ni atacar)
 - Sin salvación: se disipa al acabar el siguiente turno del objetivo
