@@ -20,6 +20,11 @@ acciones:
         salvacion: "CON 11+"
         duracion: "1d4"
         desc: "Paralizado. DES 11+ inicio turno para liberarse (máx 1d4 asaltos)"
+talentos:
+  - nombre: "Veneno paralizante"
+    desc: "Si impacta: Ins CON 11+ o Envenenado + Inmovilizado 1d4 asaltos"
+  - nombre: "Trepar paredes"
+    desc: "Se mueve por superficies verticales"
 ---
 
 # Ciempiés Venenoso Gigante

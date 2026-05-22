@@ -16,6 +16,9 @@ acciones:
       - estado: "agarrado"
         salvacion: "FUE 14+"
         desc: "No se mueve, desventaja ataques. FUE 14+ inicio turno para liberarse"
+talentos:
+  - nombre: "Presa mortal"
+    desc: "Si impacta, aplica [[Agarrado]] DC FUE 14+"
 ---
 
 # Bananawani
