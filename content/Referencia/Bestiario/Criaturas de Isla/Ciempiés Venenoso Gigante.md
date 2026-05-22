@@ -8,6 +8,18 @@ ataque: mordisco (1d6+veneno)
 defensa: 12
 moral: 7
 movimiento: 12
+acciones:
+  - nombre: "mordisco"
+    tipo: ataque
+    daño: "1d6"
+    efectos:
+      - estado: "envenenado"
+        salvacion: "CON 11+"
+        desc: "1d4 daño/turno, CON 11+ fin de turno para purgar"
+      - estado: "inmovilizado"
+        salvacion: "CON 11+"
+        duracion: 1
+        desc: "Paralizado 1 asalto"
 ---
 
 # Ciempiés Venenoso Gigante

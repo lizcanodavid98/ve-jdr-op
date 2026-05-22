@@ -8,6 +8,14 @@ ataque: mordisco (1d6+veneno)
 defensa: 11
 moral: 6
 movimiento: 12
+acciones:
+  - nombre: "mordisco"
+    tipo: ataque
+    daño: "1d6"
+    efectos:
+      - estado: "envenenado"
+        salvacion: "CON 11+"
+        desc: "1d4 daño/turno, CON 11+ fin de turno para purgar"
 ---
 
 # Serpiente Marina Menor

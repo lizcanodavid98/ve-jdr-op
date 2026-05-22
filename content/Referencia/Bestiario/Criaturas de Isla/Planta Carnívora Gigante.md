@@ -8,6 +8,22 @@ ataque: mordisco (1d6)
 defensa: 11
 moral: —
 movimiento: 0
+acciones:
+  - nombre: "mordisco"
+    tipo: ataque
+    daño: "1d6"
+    efectos:
+      - estado: "enredado"
+        salvacion: "FUE 12+"
+        desc: "No se mueve, 1d4 dmg/turno, desventaja. FUE 12+ inicio turno"
+  - nombre: "esporas somníferas"
+    tipo: accion
+    usos: 1
+    efectos:
+      - estado: "dormido"
+        salvacion: "CON 12+"
+        duracion: "1d4"
+        desc: "Pierde turno, -4 DEF. Se despierta con daño"
 ---
 
 # Planta Carnívora Gigante

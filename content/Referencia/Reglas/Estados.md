@@ -24,7 +24,7 @@ categoría: Mecánicas
 | **[[Asustado]]** | -1 Atq, debe alejarse | SAB 11+ fin de turno | Hasta salvación |
 | **[[Cegado]]** | Desventaja en ataques | No | X asaltos (fijo) |
 | **[[Frenado]]** | -1 Atq, -1 DEF, -1 daño, ½ Mov | No | Fin del siguiente turno |
-| **[[Inmovilizado]]** | Pierde su turno | No | Fin del siguiente turno |
+| **[[Inmovilizado]]** | Pierde su turno | DES 11+ inicio de turno | Hasta salvación (máx fuente) |
 | **[[Enredado]]** | No se mueve, 1d4 dmg/turno | FUE (DC fuente) inicio de turno | Hasta liberarse |
 | **[[Atrapado]]** | No puede moverse (puede actuar) | DES 12+ inicio de turno | Hasta liberarse |
 | **[[Inconsciente]]** | Pierde su turno, -4 DEF | No | X asaltos (fijo) |
