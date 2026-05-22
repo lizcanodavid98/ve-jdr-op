@@ -18,6 +18,7 @@ acciones:
 talentos:
   - nombre: "2 ataques por asalto"
     desc: "Mordisco + coletazo"
+    numAtaques: 2
   - nombre: "Tamaño colosal"
     desc: "Inmune a Empujar/Derribar de criaturas menores"
   - nombre: "Tragar entero"
