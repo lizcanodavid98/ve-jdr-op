@@ -39,3 +39,8 @@ categoría: Mecánicas
 - Las salvaciones usan **Instintos + mod. del atributo indicado** salvo que se diga lo contrario
 - La dificultad estándar es **11+**, pero la fuente del efecto puede indicar otra
 - Los estados con `maxAsaltos` se disipan automáticamente al llegar al límite aunque no se supere la salvación
+
+### Momento de la salvación
+
+- **Inicio de turno**: estados que **impiden actuar o restringen movimiento**. La salvación determina si puedes hacer algo este turno. Si fallas, pierdes el turno o sigues restringido.
+- **Fin de turno**: estados que **te dejan actuar pero penalizado**. Actúas con la penalización y luego intentas sacudírtelo.
