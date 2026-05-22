@@ -8,6 +8,14 @@ ataque: mordisco (2d6)
 defensa: 14
 moral: 8
 movimiento: 9
+acciones:
+  - nombre: "mordisco"
+    tipo: ataque
+    daño: "2d6"
+    efectos:
+      - estado: "agarrado"
+        salvacion: "FUE 14+"
+        desc: "No se mueve, desventaja ataques. FUE 14+ inicio turno para liberarse"
 ---
 
 # Bananawani

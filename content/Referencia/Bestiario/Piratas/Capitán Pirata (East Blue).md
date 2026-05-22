@@ -8,6 +8,20 @@ ataque: arma (1d8+1)
 defensa: 14
 moral: 8
 movimiento: 12
+acciones:
+  - nombre: "intimidar"
+    tipo: accion
+    usos: 1
+    efectos:
+      - estado: "asustado"
+        salvacion: "SAB 12+"
+        desc: "-1 Atq, debe huir. SAB 11+ fin de turno"
+  - nombre: "alentar"
+    tipo: accion
+    efectos:
+      - estado: "alentado"
+        objetivo: "aliados"
+        desc: "Aliados a 10m: +2 Moral mientras siga en pie"
 ---
 
 # Capitán Pirata (East Blue)

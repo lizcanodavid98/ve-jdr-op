@@ -8,6 +8,15 @@ ataque: arma/puño (4d8)
 defensa: 19
 moral: —
 movimiento: 12
+acciones:
+  - nombre: "Haki del Conquistador"
+    tipo: accion
+    usos: 1
+    efectos:
+      - estado: "inconsciente"
+        salvacion: "SAB 17+"
+        duracion: "1d4"
+        desc: "Nivel < 5: pierde turno, -4 DEF, 1d4 asaltos"
 ---
 
 # Emperador (Yonko)

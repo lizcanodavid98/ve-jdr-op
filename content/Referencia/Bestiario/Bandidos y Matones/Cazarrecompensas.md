@@ -8,6 +8,13 @@ ataque: arma variada (1d8+1)
 defensa: 14
 moral: 7
 movimiento: 12
+acciones:
+  - nombre: "red/boleadoras"
+    tipo: ataque
+    efectos:
+      - estado: "atrapado"
+        salvacion: "DES 12+"
+        desc: "No se mueve. DES 12+ inicio turno para liberarse"
 ---
 
 # Cazarrecompensas
