@@ -32,6 +32,8 @@ talentos:
     desc: "No puede ser sorprendido"
   - nombre: "Esquiva Haki"
     desc: "1/combate: esquiva un ataque automáticamente"
+  - nombre: "Maniobra de combate"
+    desc: "Como Luchador (empujar, derribar, desarmar)"
   - nombre: "Fruta del Diablo"
     desc: "Poder devastador (definir según PNJ)"
 ---
@@ -55,6 +57,7 @@ talentos:
 | Haki de Armamento avanzado | +2 daño, +1 DEF. Ignora resistencias |
 | Haki de Observación | No puede ser sorprendido |
 | Esquiva Haki | 1/combate: esquiva un ataque automáticamente |
+| Maniobra de combate | Como Luchador (empujar, derribar, desarmar) |
 | Fruta del Diablo | Poder devastador (definir según PNJ) |
 
 > No es un enemigo para combatir directamente a niveles bajos. Es una fuerza de la naturaleza narrativa. Úsalo como amenaza que obliga a huir.

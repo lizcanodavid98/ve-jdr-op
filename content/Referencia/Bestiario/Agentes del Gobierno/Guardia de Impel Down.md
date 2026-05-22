@@ -18,11 +18,12 @@ acciones:
       - estado: "atrapado"
         salvacion: "DES 12+"
         desc: "No se mueve. DES 12+ inicio turno. UdF: DC 18+, no puede usar poderes"
+talentos: []
 ---
 
 # Guardia de Impel Down
 
-**Niv** 2; **PV** 2d8; **Atq** lanza (1d6) o red de Kairoseki (atrapa); **DEF** 13; **Ins** +2; **Moral** 8; **Mov** 12
+**Niv** 2; **PV** 2d8; **DEF** 13; **Ins** +2; **Moral** 8; **Mov** 12
 
 | Ataque | Daño | Alcance | Efecto |
 |--------|:----:|:-------:|--------|
