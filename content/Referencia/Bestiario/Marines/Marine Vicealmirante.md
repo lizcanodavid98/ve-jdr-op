@@ -31,6 +31,8 @@ talentos:
     desc: "No puede ser sorprendido"
   - nombre: "Esquiva Haki"
     desc: "1/combate: esquiva un ataque automáticamente"
+  - nombre: "Maniobra de combate"
+    desc: "Como Luchador (empujar, derribar, desarmar)"
   - nombre: "Soru"
     desc: "Moverse 20m como acción libre 1/asalto"
 ---
@@ -53,6 +55,7 @@ talentos:
 | Haki de Armamento | +2 daño, +1 DEF. Ignora intangibilidad Logia |
 | Haki de Observación | No puede ser sorprendido |
 | Esquiva Haki | 1/combate: esquiva un ataque automáticamente |
+| Maniobra de combate | Como Luchador (empujar, derribar, desarmar) |
 | Soru | Moverse 20m como acción libre 1/asalto |
 
 > Amenaza seria. Un grupo de nivel 3-5 necesitará estrategia para vencerle. Aparece solo o con escolta de capitanes.

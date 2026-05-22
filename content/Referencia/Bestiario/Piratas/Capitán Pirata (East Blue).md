@@ -9,6 +9,9 @@ defensa: 14
 moral: 8
 movimiento: 12
 acciones:
+  - nombre: "arma"
+    tipo: ataque
+    daño: "1d8+1"
   - nombre: "intimidar"
     tipo: accion
     usos: 1
@@ -22,11 +25,18 @@ acciones:
       - estado: "alentado"
         objetivo: "aliados"
         desc: "Aliados a 10m: +2 Moral mientras siga en pie"
+talentos:
+  - nombre: "Maniobra de combate"
+    desc: "Como Luchador (empujar, derribar, desarmar)"
 ---
 
 # Capitán Pirata (East Blue)
 
-**Niv** 4; **PV** 4d8; **Atq** arma (1d8+1); **DEF** 14; **Ins** +4; **Moral** 8; **Mov** 12
+**Niv** 4; **PV** 4d8; **DEF** 14; **Ins** +4; **Moral** 8; **Mov** 12
+
+| Ataque | Daño | Efecto |
+|--------|:----:|--------|
+| Arma | 1d8+1 | — |
 
 | Acción | Usos | Efecto |
 |--------|:----:|--------|
