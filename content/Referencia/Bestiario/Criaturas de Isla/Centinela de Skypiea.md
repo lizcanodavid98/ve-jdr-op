@@ -22,6 +22,8 @@ talentos:
     condicion: "dial de impacto (1/combate)"
   - nombre: "Mantra básico"
     desc: "No puede ser sorprendido"
+inmunidades:
+  - "sobresaltado por chancho"
 ---
 
 # Centinela de Skypiea

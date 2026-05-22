@@ -35,6 +35,8 @@ talentos:
     desc: "Como Luchador (empujar, derribar, desarmar)"
   - nombre: "Soru"
     desc: "Moverse 20m como acción libre 1/asalto"
+inmunidades:
+  - "sobresaltado por chancho"
 ---
 
 # Marine Vicealmirante

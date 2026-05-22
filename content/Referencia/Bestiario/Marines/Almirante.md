@@ -36,6 +36,8 @@ talentos:
     desc: "Como Luchador (empujar, derribar, desarmar)"
   - nombre: "Fruta del Diablo"
     desc: "Poder devastador (definir según PNJ)"
+inmunidades:
+  - "sobresaltado por chancho"
 ---
 
 # Almirante
