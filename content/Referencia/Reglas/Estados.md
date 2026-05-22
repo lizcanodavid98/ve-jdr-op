@@ -19,13 +19,13 @@ categoría: Mecánicas
 | **[[Aturdido]]** | Pierde su turno | CON 11+ inicio de turno | Hasta salvación (máx 3) |
 | **[[Confuso]]** | Ataca a un objetivo aleatorio | SAB 11+ fin de turno | Hasta salvación |
 | **[[Dormido]]** | Pierde su turno, -4 DEF | Se despierta con daño o ruido | Hasta despertarse |
-| **[[Agarrado]]** | No puede moverse (puede actuar) | FUE 11+ inicio de turno | Hasta liberarse |
+| **[[Agarrado]]** | No puede moverse, desventaja ataques | FUE 11+ inicio de turno | Hasta liberarse |
 | **[[Envenenado]]** | 1d4 daño al inicio de su turno | CON 11+ fin de turno | Hasta salvación |
 | **[[Asustado]]** | -1 Atq, debe alejarse | SAB 11+ fin de turno | Hasta salvación |
 | **[[Cegado]]** | Desventaja en ataques | No | X asaltos (fijo) |
 | **[[Frenado]]** | -1 Atq, -1 DEF, -1 daño, ½ Mov | No | Fin del siguiente turno |
-| **[[Inmovilizado]]** | Pierde su turno | DES 11+ inicio de turno | Hasta salvación (máx fuente) |
-| **[[Enredado]]** | No se mueve, 1d4 dmg/turno | FUE (DC fuente) inicio de turno | Hasta liberarse |
+| **[[Inmovilizado]]** | Pierde su turno, -1 DEF | DES 11+ inicio de turno | Hasta salvación (máx fuente) |
+| **[[Enredado]]** | No se mueve, desventaja, 1d4 dmg/turno | FUE (DC fuente) inicio de turno | Hasta liberarse |
 | **[[Atrapado]]** | No puede moverse (puede actuar) | DES 12+ inicio de turno | Hasta liberarse |
 | **[[Inconsciente]]** | Pierde su turno, -4 DEF | No | X asaltos (fijo) |
 | **[[Alentado]]** | +2 Moral | No (mientras la fuente viva) | Especial |
