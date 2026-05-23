@@ -31,13 +31,15 @@ ataques:
 
 > **Jugador:** Mario — **Tontatta** Luchador (Demoledor) 3 — Niv total 3
 
+## Atributos
+
 | FUE | DES | CON | INT | SAB | CAR |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 18 (+2) | 15 (+1) | 15 (+1) | 6 (-1) | 8 (0) | 10 (0) |
 
-| PV | DEF | Mov | DA |
-|:--:|:---:|:---:|:--:|
-| 26 | 11 | 15 | d10 |
+| PV | DEF | Mov | DA | Atq | Ins |
+|:--:|:---:|:---:|:--:|:---:|:---:|
+| 26 | 11 | 15 | d10 | +1 | +3 |
 
 ## Ataques
 
@@ -49,11 +51,12 @@ ataques:
 
 ## Talentos
 
-- [[Tamaño Diminuto]]
-- [[Fuerza Insólita]]
-- [[Lucha a Dos Manos]]
-- [[Ataques Múltiples]]
-- [[Flauta Terrorífica]] (úsalo sabiamente)
+- [[Tamaño Diminuto]] — Ventaja Subterfugio para ocultarse. Desventaja enemiga a distancia. No puede usar armas grandes ni armaduras pesadas
+- [[Fuerza Insólita]] — FUE normal pese al tamaño. Ventaja FUE si sorprende (1ª vez por enemigo)
+- [[Lucha a Dos Manos]] — +1 Atq y +1 daño con armas a dos manos
+- [[Ataques Múltiples]] — Al abatir un enemigo, ataque extra inmediato (máx extras/asalto = nivel)
+- [[Flauta Terrorífica]] — Requiere estar oculto (Subterfugio exitoso). Todos en 10m (aliados incluidos) que no superen Alerta vs Subterfugio de Chancho → [[Sobresaltado por Chancho]] (desventaja DES, 1 asalto). Revela su posición al usarla. Usos ilimitados. Inmunes: criaturas que no pueden ser sorprendidas.
+	- *"Un gran poder conlleva una gran responsabilidad"* - *Tío Ben*
 
 ## Habilidades
 
@@ -87,5 +90,3 @@ Destrucción de propiedad pública reiterada. Resistencia a la autoridad (sin in
 
 - **Objetivo**: Volver a casa (no recuerda el nombre de la isla, solo sabrá que es su casa cuando llegue)
 - La flauta suena como un gato pisado. Chancho cree que toca bien.
-- **Flauta Terrorífica**: Requiere estar oculto (Subterfugio exitoso). Todos en 10m (aliados incluidos) que no superen Alerta vs Subterfugio de Chancho → [[Sobresaltado por Chancho]] (desventaja DES, 1 asalto). Revela su posición al usarla. Usos ilimitados. Inmunes: criaturas que no pueden ser sorprendidas.
-	- *"Un gran poder conlleva una gran responsabilidad"* - *Tío Ben*
