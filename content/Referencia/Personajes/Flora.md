@@ -66,7 +66,7 @@ ataques:
 | Esporas Somníferas  | 2 Pod | Área 6m. Ins CON 10+nivel UdF o [[Dormido]]. Si supera: [[Aletargado]] 1 asalto salvo Ins CON 15+nivel UdF |
 | Escudo de Corteza   | 1 Pod | Reacción: reduce daño a un aliado adyacente en 1d6                                                         |
 | Crecimiento Salvaje | 2 Pod | Crea [[Terreno Difícil]] en área 6m, o muro/puente de vegetación (estructuras en general)                  |
-| Enchantix           | 3 Pod | Acción libre. Le crecen alas de hada: volar (Mov 9), +2 DEF, +1 a todas las tiradas. Dura 3 asaltos       |
+| Enchantix           | 3 Pod | Acción libre. Le crecen alas de hada: volar (Mov 9), +2 DEF, +1 a todas las tiradas, +5 PV temp. Dura 3 asaltos |
 
 ## Equipo
 
