@@ -2,7 +2,7 @@
 tipo: talento
 nombre: Cocina
 categoría: Oficio
-efecto: "Comidas dan +1 a un atributo durante la siguiente escena/combate"
+efecto: Comidas/brebajes dan +1 a un atributo durante la siguiente escena/combate
 ---
 
 # Cocina
