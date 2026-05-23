@@ -45,13 +45,13 @@ ataques:
 
 | Nombre                  | Bonus | Daño  |    Usos     |
 | ----------------------- | :---: | :---: | :---------: |
-| Cañón Sónico (guitarra) |  +2   | 1d6+1 | 1 uso/carga |
+| Cañón Sónico (guitarra) |  +2   | 1d6+1 | 2 uso/carga |
 | Daga                    |  +1   |  1d4  |      ∞      |
 | Daga (lanzada)          |  +2   | 1d4+1 |      ∞      |
 
 ## Talentos
 
-- [[Cuerpo Modificado]] — +1 DEF natural (ya incluido). Arma integrada (cañón sónico: 1d6, 20m, 1 carga/combate). Herramientas integradas (ventaja Manipulación, puede reparar)
+- [[Cuerpo Modificado]] — +1 DEF natural (ya incluido). Arma integrada (cañón sónico: 1d6, 20m, 2 usos/carga). Herramientas integradas (ventaja Manipulación, puede reparar)
 - [[Dependencia de Combustible]] — 3 cargas. Recargar = 1 turno + alcohol
 - [[Música]] — 3 inspiraciones/descanso largo (CAR +2, +1). Acción libre: un aliado gana +1d6 a una tirada. Ventaja Comunicación al entretener
 - [[Voluntad de Hierro]] — Ventaja vs efectos mentales, miedo e intimidación
