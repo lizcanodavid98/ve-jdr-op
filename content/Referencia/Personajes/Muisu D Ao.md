@@ -35,13 +35,15 @@ ataques:
 
 > **Jugador:** David — **Humano** Luchador 1 / Usuario de Fruta 2 — Niv total 3
 
+## Atributos
+
 | FUE | DES | CON | INT | SAB | CAR |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 15 (+1) | 16 (+1) | 10 (0) | 18 (+2) | 7 (0) | 6 (-1) |
 
-| PV | DEF | Mov | DA | Pod |
-|:--:|:---:|:---:|:--:|:---:|
-| 20 | 11 | 12 | d10/d6 | 4 |
+| PV | DEF | Mov | DA | Pod | Atq | Ins |
+|:--:|:---:|:---:|:--:|:---:|:---:|:---:|
+| 20 | 11 | 12 | d10/d6 | 4 | +0 | +3 |
 
 ## Ataques
 
@@ -54,10 +56,10 @@ ataques:
 
 ## Talentos
 
-- [[Polivalente]] → [[Acróbata]]
-- [[Adaptable]]
-- [[Artes Marciales]]
-- [[Emboscar]]
+- [[Polivalente]] → [[Acróbata]] — Ventaja DES esquivar/saltar/trepar, terreno difícil sin penalización
+- [[Adaptable]] — +1 Instintos (ya incluido)
+- [[Artes Marciales]] — Sin arma 1d6, +1 Atq sin arma
+- [[Emboscar]] — Ventaja Subterfugio, +1d6 daño a desprevenidos
 - [[Fruta Paramecia]] (Soku Soku no Mi - Fruta de la Velocidad)
 
 ## Habilidades
@@ -100,8 +102,3 @@ Robo a un Dragón Celestial en Sabaody + fuga con agresión a marines + fechorí
 
 - **Objetivo**: Ser tan rápido que nadie pueda atraparlo nunca más
 - **Multiclase**: Luchador 1 / Usuario de Fruta 2
-- **Pod**: 2 (tabla UdF niv 2) + mod INT +2 = 4
-- **Ins**: +1 (Luchador 1) + 1 (UdF 2) + 1 (Adaptable) = +3
-- **Atq**: +0 (Luchador 1) + 0 (UdF 2) = +0. Artes Marciales da +1 sin arma
-- A desprevenidos: ventaja en ataque + 1d6 daño extra (Emboscar)
-- Acróbata: ventaja DES para esquivar/saltar/trepar

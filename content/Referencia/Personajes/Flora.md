@@ -29,13 +29,15 @@ ataques:
 
 > **Jugadora:** Maria S. — **Humana** Usuario de Fruta (Paramecia) 3 — Niv total 3
 
+## Atributos
+
 | FUE | DES | CON | INT | SAB | CAR |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 6 (-1) | 15 (+1) | 9 (0) | 18 (+2) | 9 (0) | 15 (+1) |
 
-| PV | DEF | Mov | DA | Pod |
-|:--:|:---:|:---:|:--:|:---:|
-| 15 | 11 | 12 | d6 | 6 |
+| PV | DEF | Mov | DA | Pod | Atq | Ins |
+|:--:|:---:|:---:|:--:|:---:|:---:|:---:|
+| 15 | 11 | 12 | d6 | 6 | +0 | +3 |
 
 ## Ataques
 
@@ -46,10 +48,10 @@ ataques:
 
 ## Talentos
 
-- [[Polivalente]] → [[Voz de la Naturaleza]]
-- [[Adaptable]]
+- [[Polivalente]] → [[Voz de la Naturaleza]] — Ventaja Supervivencia/Alerta en vegetación. +1 mod. DES en vegetación. Comunicarse con plantas
+- [[Adaptable]] — +1 Instintos (ya incluido)
 - [[Fruta Paramecia]] (Shoku Shoku no Mi — Fruta de la Vegetación)
-- [[Medicina]]
+- [[Medicina]] — Vendas curan 1d6. Puede curar en combate (gasta turno, 1/aliado/combate)
 
 ## Habilidades
 
@@ -92,8 +94,4 @@ Colaboración con los eruditos de Ohara. Posesión de conocimiento prohibido sob
 ## Notas
 
 - **Objetivo**: Catalogar todas las especies de plantas del mundo entero
-- **Voz de la Naturaleza**: Ventaja en Supervivencia y Alerta en entornos con vegetación. +1 mod. DES efectivo en entornos con vegetación (DEF 12, iniciativa 16). Puede comunicarse con plantas
-- **Medicina**: Cura 1d6 con plantas medicinales (no necesita vendas, narrativamente hace crecer hojas curativas). Puede curar en combate (gasta turno, 1/aliado/combate)
-- **Ins**: +2 (UdF 3) + 1 (Adaptable) = +3
-- **Atq**: +0 (UdF 3)
 - **Conexión Ohara**: Los eruditos la contactaron por sus conocimientos sobre especies vegetales antiguas que aparecen en los Poneglyphs

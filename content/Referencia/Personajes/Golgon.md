@@ -32,13 +32,15 @@ ataques:
 
 > **Jugador:** Espar — **Tontatta** Usuario de Fruta (Zoan Mítica) 3 — Niv total 3
 
+## Atributos
+
 | FUE | DES | CON | INT | SAB | CAR |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 15 (+1) | 9 (0) | 15 (+1) | 18 (+2) | 8 (0) | 7 (0) |
 
-| PV | DEF | Mov | DA | Pod |
-|:--:|:---:|:---:|:--:|:---:|
-| 15 | 10 | 15 | d6 | 6 |
+| PV | DEF | Mov | DA | Pod | Atq | Ins |
+|:--:|:---:|:---:|:--:|:---:|:---:|:---:|
+| 15 | 10 | 15 | d6 | 6 | +0 | +2 |
 
 ## Ataques
 
@@ -52,10 +54,10 @@ ataques:
 
 ## Talentos
 
-- [[Tamaño Diminuto]]
-- [[Fuerza Insólita]]
+- [[Tamaño Diminuto]] — Ventaja Subterfugio, desventaja enemiga a distancia. No puede usar armas grandes
+- [[Fuerza Insólita]] — FUE normal pese al tamaño. Ventaja FUE si sorprende (1ª vez por enemigo)
 - [[Fruta Zoan Mítica]] (Ryu Ryu no Mi — Modelo Fafnir)
-- [[Cocina]]
+- [[Cocina]] — Prepara brebajes/cócteles flambeados que dan +1 a un atributo (1 turno de preparación)
 
 ## Habilidades
 
@@ -107,6 +109,7 @@ Leyenda pirata de una era olvidada, mantenido vivo por su fruta.
 
 - **Objetivo**: Probar todos los brebajes del mundo y encontrar gente interesante con quien compartirlos
 - **Concepto**: Dragón gordo retirado que escupe whisky ardiendo. En forma híbrida es un dracónido rechoncho del tamaño de un niño. En forma completa, un dragón del tamaño de un humano grande.
+- **Cocina**: Combea con Bardolo (proveedor de alcohol).
 - **Cocina**: Prepara brebajes y cócteles flambeados que dan +1 a un atributo (1 turno de preparación). Combea con Bardolo (proveedor de alcohol).
 - **Tamaño Diminuto**: Ventaja Subterfugio, desventaja enemiga a distancia. No puede usar armas grandes.
 - **Fuerza Insólita**: FUE normal pese al tamaño. Ventaja FUE si sorprende (1ª vez por enemigo).
