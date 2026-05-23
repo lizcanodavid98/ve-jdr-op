@@ -86,9 +86,6 @@ Destrucción de propiedad pública reiterada. Resistencia a la autoridad (sin in
 ## Notas
 
 - **Objetivo**: Volver a casa (no recuerda el nombre de la isla, solo sabrá que es su casa cuando llegue)
-- Ataques Múltiples: al abatir un enemigo, ataque extra inmediato (máx extras/asalto = nivel)
-- Tamaño Diminuto: ventaja Subterfugio, desventaja enemiga a distancia, no puede usar armas grandes ni armaduras pesadas
-- Fuerza Insólita: ventaja en FUE si sorprende (primera vez por enemigo)
 - La flauta suena como un gato pisado. Chancho cree que toca bien.
 - **Flauta Terrorífica**: Requiere estar oculto (Subterfugio exitoso). Todos en 10m (aliados incluidos) que no superen Alerta vs Subterfugio de Chancho → [[Sobresaltado por Chancho]] (desventaja DES, 1 asalto). Revela su posición al usarla. Usos ilimitados. Inmunes: criaturas que no pueden ser sorprendidas.
 	- *"Un gran poder conlleva una gran responsabilidad"* - *Tío Ben*
