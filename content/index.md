@@ -23,6 +23,7 @@ Bienvenido a la referencia del juego de rol **Vieja Escuela** (VE), ambientado e
 - [[Bardolo el Lameversos]] — Benito
 - [[Chancho el Tontatta Peruano]] — Mario
 - [[Flora]] — Maria S.
+- [[Golgon]] — Espar
 - [[Horu el Búho]] — (pendiente)
 - [[Muisu D Ao]] — David
 
