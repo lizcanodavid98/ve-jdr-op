@@ -25,7 +25,6 @@ Bienvenido a la referencia del juego de rol **Vieja Escuela** (VE), ambientado e
 - [[Flora]] — Maria S.
 - [[Golgon]] — Espar
 - [[Horu el Búho]] — (pendiente)
-- [[Horu el Búho]] — (pendiente)
 - [[Muisu D Ao]] — David
 
 ## 🛠️ Herramientas

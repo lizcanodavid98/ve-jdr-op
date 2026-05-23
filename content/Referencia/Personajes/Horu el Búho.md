@@ -28,13 +28,15 @@ ataques:
 
 > **Jugador:** (pendiente) — **Mink (búho)** Especialista 2 / Luchador 1 — Niv total 3
 
+## Atributos
+
 | FUE | DES | CON | INT | SAB | CAR |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 15 (+1) | 15 (+1) | 10 (0) | 8 (0) | 15 (+1) | 9 (0) |
 
-| PV | DEF | Mov | DA |
-|:--:|:---:|:---:|:--:|
-| 20 | 11 | 12 (vuelo) / 9 (tierra) | d8/d10 |
+| PV | DEF | Mov | DA | Atq | Ins |
+|:--:|:---:|:---:|:--:|:---:|:---:|
+| 20 | 11 | 12 (vuelo) / 9 (tierra) | d8/d10 | +0 | +2 |
 
 ## Ataques
 
@@ -45,11 +47,11 @@ ataques:
 
 ## Talentos
 
-- [[Electro]]
-- [[Forma Sulong]]
-- [[Cartografía]]
-- [[Sentidos Agudos]]
-- [[Estilo de Piernas]]
+- [[Electro]] — +1d4 eléctrico, 3 usos/descanso largo
+- [[Forma Sulong]] — Bajo luna llena: +2 Atq, +2 daño, +6 Mov. SAB 14+ para controlar
+- [[Cartografía]] — Orientación/clima usa Supervivencia. Vigía: +Supervivencia a persecución. Barco inmune a tormentas/arrecifes
+- [[Sentidos Agudos]] — Ventaja Alerta (vista/oído). Visión nocturna (mink búho)
+- [[Estilo de Piernas]] — Patadas 1d8, no usa manos para atacar
 
 ## Habilidades
 
@@ -76,10 +78,3 @@ Cayó de Zou de cachorro al intentar volar por primera vez. Lo recogió un barco
 
 - **Objetivo**: Encontrar Zou — su hogar que se mueve
 - **Vuelo**: Mov 12 (vuelo) / Mov 9 (tierra). No puede volar con alas mojadas (~1 turno para secarse)
-- **Visión nocturna**: Sin penalización en oscuridad (vía [[Sentidos Agudos]] + mink búho)
-- **Sentidos Agudos**: Ventaja en Alerta (vista/oído)
-- **Cartografía**: Orientación y clima usan Supervivencia. Como Vigía: +Supervivencia a persecución. Barco inmune a tormentas/arrecifes
-- **Electro**: +1d4 eléctrico, 3/descanso largo
-- **Estilo de Piernas**: Patadas 1d8, no usa manos para atacar
-- **Ins**: +1 (Esp 2) + 1 (Luch 1) = +2
-- **Atq**: +0 (Esp 2) + 0 (Luch 1) = +0. Estilo de Piernas no da bonus a Atq
