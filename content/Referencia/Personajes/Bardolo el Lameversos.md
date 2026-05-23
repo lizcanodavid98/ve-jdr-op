@@ -96,6 +96,6 @@ Recargar = 1 turno (10 min) o 1 asalto en combate (gasta turno entero). Capacida
 
 **Sake/ron** = funcionamiento normal, sin efecto extra.
 
-**Otros alcoholes**: Cualquier cosa que lleve alcohol sirve como combustible y recargan 3 cargas igualmente, pero el siguiente disparo del cañón sónico tiene un efecto secundario impredecible. Bardolo no sabe qué efecto tendrá un alcohol nuevo hasta que lo prueba. Una vez descubierto, puede elegir usarlo a propósito.
+**Otros alcoholes**: Cualquier cosa que lleve alcohol sirve como combustible y recargan 3 cargas igualmente, pero el siguiente disparo del cañón sónico tiene un efecto secundario impredecible (solo la primera vez tras recargar). Bardolo no sabe qué efecto tendrá un alcohol nuevo hasta que lo prueba. Una vez descubierto, puede elegir usarlo a propósito.
 
 > ⚠️ Tabla de efectos: a merced del DJ.
