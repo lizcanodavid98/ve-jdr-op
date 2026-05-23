@@ -31,13 +31,15 @@ ataques:
 
 > **Jugador:** Benito — **Cyborg** Especialista (Músico) 3 — Niv total 3
 
+## Atributos
+
 | FUE | DES | CON | INT | SAB | CAR |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 7 (0) | 15 (+1) | 15 (+1) | 8 (0) | 9 (0) | 18 (+2) |
 
-| PV | DEF | Mov | DA |
-|:--:|:---:|:---:|:--:|
-| 18 | 12 | 12 | d8 |
+| PV | DEF | Mov | DA | Atq | Ins |
+|:--:|:---:|:---:|:--:|:---:|:---:|
+| 18 | 12 | 12 | d8 | +1 | +2 |
 
 ## Ataques
 
@@ -49,10 +51,10 @@ ataques:
 
 ## Talentos
 
-- [[Cuerpo Modificado]] (Arma integrada: cañón sónico + Herramientas integradas)
-- [[Dependencia de Combustible]]
-- [[Música]]
-- [[Voluntad de Hierro]]
+- [[Cuerpo Modificado]] — +1 DEF natural (ya incluido). Arma integrada (cañón sónico: 1d6, 20m, 1 carga/combate). Herramientas integradas (ventaja Manipulación, puede reparar)
+- [[Dependencia de Combustible]] — 3 cargas. Recargar = 1 turno + alcohol
+- [[Música]] — 3 inspiraciones/descanso largo (CAR +2, +1). Acción libre: un aliado gana +1d6 a una tirada. Ventaja Comunicación al entretener
+- [[Voluntad de Hierro]] — Ventaja vs efectos mentales, miedo e intimidación
 
 ## Habilidades
 
@@ -86,12 +88,7 @@ Canciones incendiarias contra el Gobierno Mundial difundidas a todo volumen con 
 ## Notas
 
 - **Objetivo**: Que todo el mundo escuche su música — especialmente los que no quieren oírla
-- **Cuerpo Modificado**: +1 DEF natural (ya incluido). Arma integrada (cañón sónico: 1d6, 20m, 1 carga/combate). Herramientas integradas (ventaja Manipulación, puede reparar)
-- **Dependencia de Combustible**: 3 cargas. Recargar = 1 turno + alcohol (ver tabla abajo)
-- **Música**: 3 inspiraciones/descanso largo (CAR +2, +1). Acción libre: un aliado gana +1d6 a una tirada. Ventaja Comunicación al entretener
-- **Voluntad de Hierro**: Ventaja vs efectos mentales, miedo e intimidación
-- **Ins**: +2 (Especialista 3)
-- **Atq**: +1 (Especialista 3)
+- **Concepto**: Estrella del rock cyborg con altavoz integrado. Provoca al Gobierno Mundial con canciones incendiarias. Su guitarra ES su arma.
 
 ## Combustible: Alcohol
 
