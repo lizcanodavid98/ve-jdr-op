@@ -89,6 +89,7 @@ Canciones incendiarias contra el Gobierno Mundial difundidas a todo volumen con 
 
 - **Objetivo**: Que todo el mundo escuche su música — especialmente los que no quieren oírla
 - **Concepto**: Estrella del rock cyborg con altavoz integrado. Provoca al Gobierno Mundial con canciones incendiarias. Su guitarra ES su arma.
+- Habla gritando. Siempre. No sabe bajar el volumen.
 
 ## Combustible: Alcohol
 
