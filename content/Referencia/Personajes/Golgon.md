@@ -16,16 +16,16 @@ pvActual: 15
 defensa: 10
 movimiento: 15
 ataques:
-  - nombre: "Chupitazo Ardiente"
+  - nombre: Chupitazo Ardiente
     bonus: 0
-    daño: "1d4"
+    daño: 1d4
     usos: 6
-  - nombre: "Garras (híbrida)"
+  - nombre: Garras (híbrida)
     bonus: 0
-    daño: "1d6+3"
-  - nombre: "Daga"
+    daño: 1d6+3
+  - nombre: Daga
     bonus: 0
-    daño: "1d4+1"
+    daño: 1d4+1
 ---
 
 # 🏴‍☠️ Golgon
