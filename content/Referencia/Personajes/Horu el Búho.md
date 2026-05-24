@@ -6,14 +6,14 @@ raza: Mink
 clase: Especialista/Luchador
 nivel: 3
 fue: 15
-des: 15
-con: 10
-int: 8
+des: 18
+con: 9
+int: 7
 sab: 15
-car: 9
+car: 8
 pvMax: 20
 pvActual: 20
-defensa: 11
+defensa: 12
 movimiento: 12
 ataques:
   - nombre: Patada (picado)
@@ -32,11 +32,11 @@ ataques:
 
 | FUE | DES | CON | INT | SAB | CAR |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 15 (+1) | 15 (+1) | 10 (0) | 8 (0) | 15 (+1) | 9 (0) |
+| 15 (+1) | 18 (+2) | 9 (0) | 7 (0) | 15 (+1) | 8 (0) |
 
 | PV | DEF | Mov | DA | Atq | Ins |
 |:--:|:---:|:---:|:--:|:---:|:---:|
-| 20 | 11 | 12 (vuelo) / 9 (tierra) | d8/d10 | +0 | +2 |
+| 20 | 12 | 12 (vuelo) / 9 (tierra) | d8/d10 | +0 | +2 |
 
 ## Ataques
 

@@ -16,13 +16,13 @@ pvActual: 15
 defensa: 11
 movimiento: 12
 ataques:
-  - nombre: Latigazo de Liana
+  - nombre: "Latigazo de Liana"
     bonus: 0
-    daño: 1d6+1
+    daño: "1d6+1"
     usos: 6
-  - nombre: Bastón
+  - nombre: "Bastón"
     bonus: 0
-    daño: 1d6
+    daño: "1d6"
 ---
 
 # 🏴‍☠️ Flora "El Hada de la Naturaleza"
