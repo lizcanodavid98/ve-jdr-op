@@ -16,16 +16,16 @@ pvActual: 15
 defensa: 10
 movimiento: 15
 ataques:
-  - nombre: Chupitazo Ardiente
+  - nombre: "Chupitazo Ardiente"
     bonus: 0
-    daño: 1d4
+    daño: "1d4"
     usos: 6
-  - nombre: Garras (híbrida)
+  - nombre: "Garras (híbrida)"
     bonus: 0
-    daño: 1d6+3
-  - nombre: Daga
+    daño: "1d6+3"
+  - nombre: "Daga"
     bonus: 0
-    daño: 1d4+1
+    daño: "1d4+1"
 ---
 
 # 🏴‍☠️ Golgon
@@ -103,17 +103,10 @@ Leyenda pirata de una era olvidada, mantenido vivo por su fruta.
 
 **฿???**
 
-(Pendiente — probablemente tuvo una bounty enorme en su época, pero nadie lo recuerda ya.)
+(probablemente tuvo una bounty enorme en su época, pero nadie lo recuerda ya.)
 
 ## Notas
 
 - **Objetivo**: Probar todos los brebajes del mundo y encontrar gente interesante con quien compartirlos
 - **Concepto**: Dragón gordo retirado que escupe whisky ardiendo. En forma híbrida es un dracónido rechoncho del tamaño de un niño. En forma completa, un dragón del tamaño de un humano grande.
 - **Cocina**: Combea con Bardolo (proveedor de alcohol).
-- **Cocina**: Prepara brebajes y cócteles flambeados que dan +1 a un atributo (1 turno de preparación). Combea con Bardolo (proveedor de alcohol).
-- **Tamaño Diminuto**: Ventaja Subterfugio, desventaja enemiga a distancia. No puede usar armas grandes.
-- **Fuerza Insólita**: FUE normal pese al tamaño. Ventaja FUE si sorprende (1ª vez por enemigo).
-- **Ins**: +2 (UdF 3)
-- **Atq**: +0 (UdF 3)
-- **Forma híbrida stats**: FUE 17 (+1→+2), DEF 11, PV 20, garras 1d6+3
-- **Forma completa stats**: FUE 19 (+3), DEF 12, PV 25, mordisco 1d8+3, carga 1d6+3 + empuje 3m, vuelo Mov 12

@@ -12,7 +12,7 @@ int: 8
 sab: 9
 car: 18
 pvMax: 18
-pvActual: 5
+pvActual: 18
 defensa: 12
 movimiento: 12
 ataques:
@@ -59,8 +59,8 @@ ataques:
 ## Habilidades
 
 | Alerta | Comunicación | Manipulación | Erudición | Subterfugio | Supervivencia |
-|:------:|:------------:|:------------:|:---------:|:-----------:|:-------------:|
-| 1 | 3 | 2 | 1 | 1 | 0 |
+| :----: | :----------: | :----------: | :-------: | :---------: | :-----------: |
+|   0    |      3       |      3       |     1     |      1      |       0       |
 
 ## Equipo
 
@@ -89,7 +89,6 @@ Canciones incendiarias contra el Gobierno Mundial difundidas a todo volumen con 
 
 - **Objetivo**: Que todo el mundo escuche su música — especialmente los que no quieren oírla
 - **Concepto**: Estrella del rock cyborg con altavoz integrado. Provoca al Gobierno Mundial con canciones incendiarias. Su guitarra ES su arma.
-- Habla gritando. Siempre. No sabe bajar el volumen.
 
 ## Combustible: Alcohol
 

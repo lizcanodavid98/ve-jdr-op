@@ -81,7 +81,7 @@ ataques:
 
 ## Trasfondo
 
-Huérfano de Sabaody que aprendió a vivir solo en las calles. Tiene las habilidades sociales de un perro sarnoso. Robó la fruta a un Tenryubito y ahora es buscado por la marina.
+Huérfano de Sabaody que aprendió a vivir solo en las calles. Robó la fruta a un Tenryubito y ahora es buscado por la marina.
 
 ## Técnicas de Fruta (Soku Soku no Mi)
 
@@ -102,3 +102,4 @@ Robo a un Dragón Celestial en Sabaody + fuga con agresión a marines + fechorí
 
 - **Objetivo**: Ser tan rápido que nadie pueda atraparlo nunca más
 - **Multiclase**: Luchador 1 / Usuario de Fruta 2
+- Tiene las habilidades sociales de un perro sarnoso. 
