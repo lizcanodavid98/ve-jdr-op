@@ -5,29 +5,29 @@ jugador: David
 raza: Humano
 clase: Luchador/Usuario de Fruta
 nivel: 3
-fue: 15
-des: 16
+fue: 13
+des: 18
 con: 10
 int: 18
 sab: 7
 car: 6
 pvMax: 20
 pvActual: 20
-defensa: 11
+defensa: 12
 movimiento: 12
 ataques:
   - nombre: "Puñetazo"
-    bonus: 2
-    daño: "1d6+1"
+    bonus: 3
+    daño: "1d6+2"
   - nombre: "Daga"
-    bonus: 1
-    daño: "1d4+1"
-  - nombre: "Daga (lanzada)"
-    bonus: 1
-    daño: "1d4+1"
-  - nombre: "Golpe Acelerado"
     bonus: 2
-    daño: "2d6+1"
+    daño: "1d4+2"
+  - nombre: "Daga (lanzada)"
+    bonus: 2
+    daño: "1d4+2"
+  - nombre: "Golpe Acelerado"
+    bonus: 3
+    daño: "2d6+2"
     usos: 4
 ---
 
@@ -49,8 +49,8 @@ ataques:
 
 |         | Atributo | mod. |
 | :-----: | :------: | :--: |
-| **FUE** |    15    |  +1  |
-| **DES** |    16    |  +1  |
+| **FUE** |    13    |  0   |
+| **DES** |    18    |  +2  |
 | **CON** |    10    |  0   |
 | **INT** |    18    |  +2  |
 | **SAB** |    7     |  0   |

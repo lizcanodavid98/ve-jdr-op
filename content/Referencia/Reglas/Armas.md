@@ -15,21 +15,24 @@ Cada personaje es competente con las armas de su estilo (talento "Lucha con X") 
 
 ## Cuerpo a cuerpo
 
-| Arma | Daño | Coste | Tipo | Bultos |
-|------|:----:|:-----:|:----:|:------:|
-| Ataque sin arma | 1d4 | — | ⚬ | — |
-| Ataque sin arma ([[Artes Marciales]]) | 1d6 | — | ◆ | — |
-| Patada ([[Estilo de Piernas]]) | 1d8 | — | ◆ | — |
-| Porra | 1d4 | 0 ฿ | ⚬ | 1 |
-| Daga | 1d4 | 200 ฿ | ⚬ | ½ |
-| Martillo de Guerra | 1d4+1 | 100 ฿ | ⚬ | 1 |
-| Espada Corta | 1d6 | 800 ฿ | ◆ | 1 |
-| Maza Pesada | 1d6 | 1.000 ฿ | ◆ | 2 |
-| Lanza | 1d6 | 100 ฿ | ⚬ | 1 |
-| Bastón (dos manos) | 1d6 | 0 ฿ | ⚬ | 1 |
-| Hacha de Batalla | 1d8 | 500 ฿ | ◆ | 2 |
-| Espada Larga / Katana | 1d8 | 1.500 ฿ | ◆ | 1 |
-| Espada a dos manos | 1d10 | 3.000 ฿ | ◆ | 2 |
+> **Finesse** (🏹): puede usar mod. FUE o mod. DES al ataque y al daño.
+
+| Arma | Daño | Coste | Tipo | Bultos | Finesse |
+|------|:----:|:-----:|:----:|:------:|:-------:|
+| Ataque sin arma | 1d4 | — | ⚬ | — | — |
+| Ataque sin arma ([[Artes Marciales]]) | 1d6 | — | ◆ | — | 🏹 |
+| Patada ([[Estilo de Piernas]]) | 1d8 | — | ◆ | — | 🏹 |
+| Porra | 1d4 | 0 ฿ | ⚬ | 1 | — |
+| Daga | 1d4 | 200 ฿ | ⚬ | ½ | 🏹 |
+| Martillo de Guerra | 1d4+1 | 100 ฿ | ⚬ | 1 | — |
+| Espada Corta | 1d6 | 800 ฿ | ◆ | 1 | 🏹 |
+| Maza Pesada | 1d6 | 1.000 ฿ | ◆ | 2 | — |
+| Lanza | 1d6 | 100 ฿ | ⚬ | 1 | — |
+| Bastón (dos manos) | 1d6 | 0 ฿ | ⚬ | 1 | — |
+| Hacha de Batalla | 1d8 | 500 ฿ | ◆ | 2 | — |
+| Espada Larga | 1d8 | 1.500 ฿ | ◆ | 1 | — |
+| Katana (dos manos) | 1d8 | 1.500 ฿ | ◆ | 1 | 🏹 |
+| Espada a dos manos | 1d10 | 3.000 ฿ | ◆ | 2 | — |
 
 ## Proyectiles
 
