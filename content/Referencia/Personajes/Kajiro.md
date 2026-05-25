@@ -87,7 +87,7 @@ ataques:
 
 ## Talentos
 
-- [[Electro]] — +1d4 eléctrico, 3 usos/descanso largo
+- [[Electro]] — +1d4 eléctrico, 2 usos/combate
 - [[Forma Sulong]] — Bajo luna llena: +2 Atq, +2 daño, +6 Mov. SAB 14+ para controlar
 - [[Lucha a Dos Manos]] — +1 Atq y +1 daño con armas a dos manos
 - [[Sentidos Agudos]] — Ventaja Alerta (vista/oído)

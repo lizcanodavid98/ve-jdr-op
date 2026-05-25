@@ -3,11 +3,11 @@ tipo: talento
 nombre: Electro
 categoría: Raza
 raza: Mink
-efecto: +1d4 daño eléctrico, 3 veces por descanso largo
+efecto: +1d4 daño eléctrico, 2 usos por combate
 ---
 
 # Electro
 
 **Categoría:** Raza (Mink)
 
-Puedes cargar tus ataques con electricidad: +1d4 de daño eléctrico. Tienes **3 usos** por descanso largo.
+Puedes cargar tus ataques con electricidad: +1d4 de daño eléctrico. Tienes **2 usos** por combate.

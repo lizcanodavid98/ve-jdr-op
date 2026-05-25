@@ -20,7 +20,7 @@ nombre: Talentos
 | [[Anfibio]]                    | Gyojin, Tritón | Respirar bajo el agua, Mov acuático                 |
 | [[Fuerza Abisal]]              | Gyojin         | Ventaja FUE en agua, +1 daño CaC bajo agua          |
 | [[Voz del Mar]]                | Tritón         | Comunicarse con criaturas marinas                   |
-| [[Electro]]                    | Mink           | +1d4 eléctrico, 3 usos por descanso largo           |
+| [[Electro]]                    | Mink           | +1d4 eléctrico, 2 usos por combate                  |
 | [[Forma Sulong]]               | Mink           | Transformación bajo luna llena                      |
 | [[Tamaño Diminuto]]            | Tontatta       | Ventaja Subterfugio, desventaja enemiga a distancia |
 | [[Fuerza Insólita]]            | Tontatta       | FUE normal pese al tamaño                           |
