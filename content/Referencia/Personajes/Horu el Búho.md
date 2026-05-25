@@ -27,6 +27,7 @@ ataques:
 # 🏴‍☠️ Horu el Búho
 
 > **Jugador:** (pendiente)
+> **Rol:** Navegante / luchador CaC aéreo
 
 ## Ficha de Personaje
 
