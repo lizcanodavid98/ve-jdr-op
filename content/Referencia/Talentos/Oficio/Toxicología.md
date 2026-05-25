@@ -21,3 +21,5 @@ Experta en la preparación y uso de venenos. Puedes extraer toxinas del entorno 
 | **Efecto base** | Ins CON ≥ DC o [[Envenenado]] (1d4 dmg/turno, CON ≥ DC fin de turno para purgar) |
 | **Venenos especiales** | Con ingredientes raros (comprados o encontrados narrativamente), puedes preparar venenos con otros efectos: [[Frenado]], [[Aletargado]], [[Inmovilizado]]. El DJ decide la disponibilidad |
 | **Identificar venenos** | Ventaja en Erudición para identificar venenos, antídotos y sustancias tóxicas |
+
+> Para la lista completa de tipos de veneno, formatos, ingredientes y precios, ver [[Venenos]].
