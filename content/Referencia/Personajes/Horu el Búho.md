@@ -5,23 +5,23 @@ jugador: (pendiente)
 raza: Mink
 clase: Especialista/Luchador
 nivel: 3
-fue: 15
+fue: 11
 des: 18
 con: 9
-int: 7
-sab: 15
-car: 8
+int: 9
+sab: 18
+car: 7
 pvMax: 20
 pvActual: 20
 defensa: 12
 movimiento: 12
 ataques:
   - nombre: Patada (picado)
-    bonus: 1
-    daño: 1d8+1
+    bonus: 2
+    daño: 1d8+2
   - nombre: Picotazo
-    bonus: 1
-    daño: 1d4+1
+    bonus: 2
+    daño: 1d4+2
 ---
 
 # 🏴‍☠️ Horu el Búho
@@ -42,12 +42,12 @@ ataques:
 
 |         | Atributo | mod. |
 | :-----: | :------: | :--: |
-| **FUE** |    15    |  +1  |
+| **FUE** |    11    |  0   |
 | **DES** |    18    |  +2  |
 | **CON** |    9     |  0   |
-| **INT** |    7     |  0   |
-| **SAB** |    15    |  +1  |
-| **CAR** |    8     |  0   |
+| **INT** |    9     |  0   |
+| **SAB** |    18    |  +2  |
+| **CAR** |    7     |  0   |
 
 ## Combate
 
@@ -59,8 +59,8 @@ ataques:
 > - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
 > - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
 
-|         | Combate              |
-| ------- | :------------------: |
+|         | Valor | Descripción |
+| ------- | :---: | ----------- |
 | **PV** | 20 | Puntos de Vida. A 0 caes incapacitado |
 | **DEF** | 12 | Lo que tienen que sacar para golpearte |
 | **Mov** | 12 (vuelo) / 9 (tierra) | Metros que te mueves por asalto |
@@ -97,8 +97,8 @@ ataques:
 
 | Nombre          | Bonus | Daño   | Usos |
 | --------------- | :---: | :----: | :--: |
-| Patada (picado) |  +1   | 1d8+1  |  ∞   |
-| Picotazo        |  +1   | 1d4+1  |  ∞   |
+| Patada (picado) |  +2   | 1d8+2  |  ∞   |
+| Picotazo        |  +2   | 1d4+2  |  ∞   |
 
 ## Equipo
 

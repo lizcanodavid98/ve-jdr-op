@@ -26,6 +26,7 @@ Cada personaje es competente con las armas de su estilo (talento "Lucha con X") 
 | Daga | 1d4 | 200 ฿ | ⚬ | ½ | 🏹 |
 | Martillo de Guerra | 1d4+1 | 100 ฿ | ⚬ | 1 | — |
 | Espada Corta | 1d6 | 800 ฿ | ◆ | 1 | 🏹 |
+| Espada Aguijón | 1d6 | 2.000 ฿ | ◆ | 1 | 🏹 |
 | Maza Pesada | 1d6 | 1.000 ฿ | ◆ | 2 | — |
 | Lanza | 1d6 | 100 ฿ | ⚬ | 1 | — |
 | Bastón (dos manos) | 1d6 | 0 ฿ | ⚬ | 1 | — |

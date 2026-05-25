@@ -90,6 +90,7 @@ nombre: Talentos
 | [[Navegación]] | Pilotar usa Manipulación, +Manipulación Mov en persecuciones |
 | [[Dedos Ágiles]] | Ventaja Manipulación precisión |
 | [[Inventor]] | Crea artilugios improvisados (INT 11+/14+/17+), 1 uso o 1 escena |
+| [[Toxicología]] | Prepara venenos (2 dosis/descanso corto, máx 4). DC 10+niv Esp. Ventaja Erudición venenos |
 
 ---
 
