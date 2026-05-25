@@ -27,6 +27,7 @@ Bienvenido a la referencia del juego de rol **Vieja Escuela** (VE), ambientado e
 - [[Horu el Búho]] — (pendiente)
 - [[Kajiro]] — Madri
 - [[Muisu D Ao]] — David
+- [[Nereïda]] — Laura
 
 ## 🛠️ Herramientas
 

@@ -33,26 +33,56 @@ ataques:
 
 # 🏴‍☠️ Muisu D Ao
 
-> **Jugador:** David — **Humano** Luchador 1 / Usuario de Fruta 2 — Niv total 3
+> **Jugador:** David
+
+## Ficha de Personaje
+
+| Nombre     |    Raza    |                    Clase                     | Nivel |
+| :--------: | :--------: | :------------------------------------------: | :---: |
+| Muisu D Ao | [[Humano]] | [[Luchador]] 1 / [[Usuario de Fruta]] (UdF) 2 | 3     |
 
 ## Atributos
 
-| FUE | DES | CON | INT | SAB | CAR |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 15 (+1) | 16 (+1) | 10 (0) | 18 (+2) | 7 (0) | 6 (-1) |
+|         | Atributo | mod. |
+| :-----: | :------: | :--: |
+| **FUE** |    15    |  +1  |
+| **DES** |    16    |  +1  |
+| **CON** |    10    |  0   |
+| **INT** |    18    |  +2  |
+| **SAB** |    7     |  0   |
+| **CAR** |    6     |  -1  |
 
-| PV | DEF | Mov | DA | Pod | Atq | Ins |
-|:--:|:---:|:---:|:--:|:---:|:---:|:---:|
-| 20 | 11 | 12 | d10/d6 | 4 | +0 | +3 |
+> [!NOTE] Atributos y modificadores
+> Cada atributo tiene un **modificador** que se usa en las tiradas. El modificador depende del valor: 6 o menos = -1, 7-14 = 0, 15-17 = +1, 18 = +2. Cuando el DJ pide una "prueba de FUERZA" o "prueba de DESTREZA", tiras **1d20 + el modificador del atributo** y tienes que igualar o superar la dificultad que te diga el DJ.
 
-## Ataques
+## Combate
 
-| Nombre | Bonus | Daño | Usos |
-|--------|:-----:|:----:|:----:|
-| Puñetazo | +2 | 1d6+1 | ∞ |
-| Daga | +1 | 1d4+1 | ∞ |
-| Daga (lanzada) | +1 | 1d4+1 | ∞ |
-| Golpe Acelerado | +2 | 2d6+1 | 4 |
+|         | Combate |
+| ------- | :-----: |
+| **PV**  |   20    |
+| **DEF** |   11    |
+| **Mov** |   12    |
+| **Pod** |    4    |
+| **Atq** |   +0    |
+| **Ins** |   +3    |
+| **DA**  | d10/d6  |
+
+> [!NOTE] Tiradas de Instintos (salvaciones)
+> Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
+
+## Habilidades
+
+|                   | Habilidades |
+| ----------------- | :---------: |
+| **Alerta**        |      2      |
+| **Comunicación**  |      0      |
+| **Manipulación**  |      1      |
+| **Erudición**     |      0      |
+| **Subterfugio**   |      3      |
+| **Supervivencia** |      2      |
+
+> [!NOTE] Pruebas de habilidad
+> Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
 ## Talentos
 
@@ -62,35 +92,43 @@ ataques:
 - [[Emboscar]] — Ventaja Subterfugio, +1d6 daño a desprevenidos
 - [[Fruta Paramecia]] (Soku Soku no Mi - Fruta de la Velocidad)
 
-## Habilidades
+## Ataques
 
-| Alerta | Comunicación | Manipulación | Erudición | Subterfugio | Supervivencia |
-|:------:|:------------:|:------------:|:---------:|:-----------:|:-------------:|
-| 2 | 0 | 1 | 0 | 3 | 2 |
+| Nombre          | Bonus | Daño   | Usos |
+| --------------- | :---: | :----: | :--: |
+| Puñetazo        |  +2   | 1d6+1  |  ∞   |
+| Daga            |  +1   | 1d4+1  |  ∞   |
+| Daga (lanzada)  |  +1   | 1d4+1  |  ∞   |
+| Golpe Acelerado |  +2   | 2d6+1  |  4   |
+
+> [!NOTE] Tiradas de ataque
+> Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
+
+## Técnicas de Fruta (Soku Soku no Mi)
+
+| Técnica             | Coste | Daño | Efecto                                                                                              |                                     Aclaración                                      |
+| ------------------- | :---: | :--: | --------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------: |
+| **Acelerar**        | 1 Pod |  -   | Libre. Tú o aliado tocado: [[Acelerado]] (+6 Mov, +1 mod. DES hasta el final de su siguiente turno) |                                          -                                          |
+| **Golpe Acelerado** | 1 Pod | +1d6 | +1d6 daño a un ataque CaC                                                                           |                                          -                                          |
+| **Freno**           | 1 Pod |  -   | Al impactar, aplica [[Frenado]] (-1 Atq, -1 DEF, -1 daño, ½ Mov, 1 asalto)                          |             Automático al impactar, sin tirada de salvación del enemigo             |
+| **Congelar**        | 2 Pod |  -   | Al impactar, Ins DES 12+ o [[Inmovilizado]]. Si supera → [[Frenado]]                                | Enemigo tiene que superar prueba de DESTREZA 12+ o queda [[Inmovilizado]]. Si la supera, queda [[Frenado]] igualmente |
 
 ## Equipo
 
-- Daga ×2
-- Mochila
-- Raciones de viaje ×7
-- Vendas ×4
-- Cuerda (15m)
-- Antorcha ×3
-- Yesca y pedernal
-- 9.247 ฿
+| Equipo              | Bultos |
+| ------------------- | :----: |
+| Daga ×2             |   1    |
+| Mochila             |   0    |
+| Raciones de viaje ×7 |  3.5  |
+| Vendas ×4           |   2    |
+| Cuerda (15m)        |   1    |
+| Antorcha ×3         |  1.5   |
+| Yesca y pedernal    |  0.5   |
+| 9.247 ฿             |   0    |
 
 ## Trasfondo
 
 Huérfano de Sabaody que aprendió a vivir solo en las calles. Robó la fruta a un Tenryubito y ahora es buscado por la marina.
-
-## Técnicas de Fruta (Soku Soku no Mi)
-
-| Técnica         | Coste | Efecto                                                                                 |
-| --------------- | :---: | -------------------------------------------------------------------------------------- |
-| Acelerar        | 1 Pod | Libre. Tú o aliado tocado: +6 Mov, +1 mod DES hasta el principio de su siguiente turno |
-| Golpe Acelerado | 1 Pod | +1d6 daño a un ataque CaC                                                              |
-| Freno           | 1 Pod | Al impactar, aplica [[Frenado]] (-1 Atq, -1 DEF, -1 daño, ½ Mov, 1 asalto)             |
-| Congelar        | 2 Pod | Al impactar, Ins DES (10+niv UdF): falla → [[Inmovilizado]]. Supera → [[Frenado]]      |
 
 ## Bounty
 

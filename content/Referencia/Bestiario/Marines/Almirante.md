@@ -38,6 +38,8 @@ talentos:
     desc: "Poder devastador (definir según PNJ)"
 inmunidades:
   - "sobresaltado por chancho"
+  - "hipnotizado"
+  - "enloquecido"
 ---
 
 # Almirante

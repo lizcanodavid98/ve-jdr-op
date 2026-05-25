@@ -18,6 +18,8 @@ inmunidades:
   - "confuso"
   - "asustado"
   - "deprimido"
+  - "hipnotizado"
+  - "enloquecido"
 talentos:
   - nombre: "Inmune a moral"
     desc: "Constructo, no huye"

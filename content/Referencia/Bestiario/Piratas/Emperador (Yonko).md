@@ -40,6 +40,8 @@ talentos:
     desc: "Si aplica (definir según PNJ)"
 inmunidades:
   - "sobresaltado por chancho"
+  - "hipnotizado"
+  - "enloquecido"
 ---
 
 # Emperador (Yonko)
