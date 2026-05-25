@@ -11,4 +11,4 @@ efecto: "+1 Atq y +1 daño con espadas (una o dos manos)"
 
 +1 Atq y +1 daño con espadas (una o dos manos).
 
-**Competencia:** Espada Corta, Espada Larga / Katana, Espada a dos manos.
+**Competencia:** Espada Corta, Espada Larga, Katana, Espada a dos manos.
