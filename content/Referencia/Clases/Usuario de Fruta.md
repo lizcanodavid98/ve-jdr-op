@@ -35,7 +35,7 @@ talentos_de: Fruta + 1 libre
 
 En One Piece muchos personajes combinan combate físico con una fruta (Luffy, Kaido, Lucci). Para representar esto hay dos opciones:
 
-1. **Usuario de Fruta con talento de Combate**: eres d4 (frágil) pero tienes un talento de combate. Representas a alguien que depende de su fruta pero sabe pelear (Law, Kid).
+1. **Usuario de Fruta con talento de Combate**: eres d6 (frágil) pero tienes un talento de combate. Representas a alguien que depende de su fruta pero sabe pelear (Law, Kid).
 2. **Luchador que encuentra una fruta durante la partida**: empiezas como Luchador d8 y si narrativamente comes una fruta, el DJ puede otorgártela como recompensa (pierdes un talento de clase a cambio). Representas a alguien que era fuerte ANTES de la fruta (Luffy, Kaido).
 
 > El DJ decide cuál de las dos opciones permite según la historia.

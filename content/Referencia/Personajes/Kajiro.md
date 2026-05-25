@@ -66,6 +66,12 @@ ataques:
 > [!NOTE] Tiradas de Instintos (salvaciones)
 > Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
 
+> [!NOTE] Curación
+> - **Vendas** (fuera de combate): recuperas 1d4 PV. Máximo 1 vez entre combates.
+> - **Vendas con [[Medicina]]** (Flora): curan 1d6 PV y puede aplicarlas **en combate** (gasta su turno, 1 vez por aliado por combate).
+> - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
+> - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
+
 ## Habilidades
 
 |                   | Habilidades |
