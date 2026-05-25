@@ -14,7 +14,7 @@ inspiración: Sanji (rol de apoyo)
 
 | Talento | Efecto |
 |---------|--------|
-| [[Cocina]] | Comidas dan +1 atributo temporal |
+| [[Cocina]] | Comidas permiten recuperar 1d4 Pod en descanso corto |
 | [[Superviviente]] | Ventaja Supervivencia, encuentra comida |
 
 **Inspiración:** Sanji (rol de apoyo)

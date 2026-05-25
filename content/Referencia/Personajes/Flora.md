@@ -38,6 +38,9 @@ ataques:
 
 ## Atributos
 
+> [!NOTE] Atributos y modificadores
+> Cada atributo tiene un **modificador** que se usa en las tiradas. El modificador depende del valor: 6 o menos = -1, 7-14 = 0, 15-17 = +1, 18 = +2. Cuando el DJ pide una "prueba de FUERZA" o "prueba de DESTREZA", tiras **1d20 + el modificador del atributo** y tienes que igualar o superar la dificultad que te diga el DJ.
+
 |         | Atributo | mod. |
 | :-----: | :------: | :--: |
 | **FUE** |    6     |  -1  |
@@ -47,10 +50,15 @@ ataques:
 | **SAB** |    9     |  0   |
 | **CAR** |    15    |  +1  |
 
-> [!NOTE] Atributos y modificadores
-> Cada atributo tiene un **modificador** que se usa en las tiradas. El modificador depende del valor: 6 o menos = -1, 7-14 = 0, 15-17 = +1, 18 = +2. Cuando el DJ pide una "prueba de FUERZA" o "prueba de DESTREZA", tiras **1d20 + el modificador del atributo** y tienes que igualar o superar la dificultad que te diga el DJ.
-
 ## Combate
+
+> [!NOTE] Tiradas de Instintos (salvaciones)
+> Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
+
+> [!NOTE] Curación
+> - **Vendas** (fuera de combate): recuperas 1d4 PV. Máximo 1 vez entre combates.
+> - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
+> - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
 
 |         | Combate |
 | ------- | :-----: |
@@ -62,16 +70,10 @@ ataques:
 | **Ins** |   +3    |
 | **DA**  |   d6    |
 
-> [!NOTE] Tiradas de Instintos (salvaciones)
-> Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
-
-> [!NOTE] Curación
-> - **Vendas** (fuera de combate): recuperas 1d4 PV. Máximo 1 vez entre combates.
-> - **Vendas con [[Medicina]]** (Flora): curan 1d6 PV y puede aplicarlas **en combate** (gasta su turno, 1 vez por aliado por combate).
-> - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
-> - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
-
 ## Habilidades
+
+> [!NOTE] Pruebas de habilidad
+> Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
 |                   | Habilidades |
 | ----------------- | :---------: |
@@ -82,9 +84,6 @@ ataques:
 | **Subterfugio**   |      0      |
 | **Supervivencia** |      1      |
 
-> [!NOTE] Pruebas de habilidad
-> Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
-
 ## Talentos
 
 - [[Polivalente]] → [[Voz de la Naturaleza]] — Ventaja Supervivencia/Alerta en vegetación. +1 mod. DES en vegetación. Comunicarse con plantas
@@ -94,14 +93,13 @@ ataques:
 
 ## Ataques
 
+> [!NOTE] Tiradas de ataque
+> Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
+
 | Nombre            | Bonus | Daño  | Usos |
 | ----------------- | :---: | :---: | :--: |
 | Latigazo de Liana |  +1   | 1d6+1 | Pod  |
 | Bastón            |  -1   |  1d6  |  ∞   |
-> [!NOTE] Tiradas de ataque
-> Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
-## Técnicas de Fruta (Shoku Shoku no Mi)
-
 | Técnica                 | Coste  |      Daño      | Efecto                                                                                                          |                                                                              Aclaración                                                                              |
 | ----------------------- | :----: | :------------: | --------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | **Hojas curativas**     | Gratis |       -        | Puede hacer crecer hojas enormes de sus manos que usa como vendas.                                              |                                                                                  -                                                                                   |
@@ -114,6 +112,9 @@ ataques:
 
 ## Equipo
 
+> [!NOTE] Carga
+> Puedes cargar tantos **bultos** como tu puntuación de FUE. Si te pasas → sobrecargado (desventaja en ataques y pruebas de movimiento).
+
 | Equipo                                     | Bultos |
 | ------------------------------------------ | ------ |
 | Bastón de madera                           | 1      |
@@ -124,6 +125,9 @@ ataques:
 | 7.150 ฿                                    | 0      |
 
 ## Trasfondo
+
+> [!NOTE] Uso del trasfondo
+> Cuando una acción esté relacionada con tu trasfondo, ganas **+2** a la tirada. Si es muy relevante, el DJ puede darte **ventaja**.
 
 Herbalista de una isla de primavera eterna que buscaba plantas raras cuando comió una fruta extraña.
 

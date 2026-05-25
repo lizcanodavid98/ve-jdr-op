@@ -83,7 +83,7 @@ nombre: Talentos
 |---------|--------|
 | [[Cartografía]] | +Supervivencia a persecución (vigía), inmune a tormentas |
 | [[Medicina]] | Vendas 1d6, trata venenos/enfermedades |
-| [[Cocina]] | Comidas dan +1 atributo temporal |
+| [[Cocina]] | Comidas permiten recuperar 1d4 Pod en descanso corto |
 | [[Carpintero Naval]] | Repara barcos 1d6/turno, improvisa herramientas |
 | [[Música]] | Inspiraciones (CAR+1)/día: +1d6 a tirada de aliado. Ventaja Comunicación |
 | [[Arqueología]] | Ventaja textos antiguos, lee idioma antiguo |
