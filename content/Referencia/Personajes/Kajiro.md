@@ -30,6 +30,7 @@ ataques:
 # 🏴‍☠️ Kajiro
 
 > **Jugador:** Madri
+> **Rol:** Luchador CaC de daño puro (espadachín)
 
 ## Ficha de Personaje
 

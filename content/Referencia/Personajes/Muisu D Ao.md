@@ -34,6 +34,7 @@ ataques:
 # 🏴‍☠️ Muisu D Ao
 
 > **Jugador:** David
+> **Rol:** Luchador CaC rápido / debuffer
 
 ## Ficha de Personaje
 
