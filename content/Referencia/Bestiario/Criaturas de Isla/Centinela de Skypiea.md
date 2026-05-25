@@ -24,6 +24,8 @@ talentos:
     desc: "No puede ser sorprendido"
 inmunidades:
   - "sobresaltado por chancho"
+  - "hipnotizado"
+  - "enloquecido"
 ---
 
 # Centinela de Skypiea

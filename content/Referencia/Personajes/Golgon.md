@@ -21,36 +21,65 @@ ataques:
     daño: "1d4"
     usos: 6
   - nombre: "Garras (híbrida)"
-    bonus: 0
+    bonus: 2
     daño: "1d6+3"
   - nombre: "Daga"
-    bonus: 0
+    bonus: 1
     daño: "1d4+1"
 ---
 
 # 🏴‍☠️ Golgon
 
-> **Jugador:** Espar — **Tontatta** Usuario de Fruta (Zoan Mítica) 3 — Niv total 3
+> **Jugador:** Espar
+
+## Ficha de Personaje
+
+| Nombre |     Raza      |                      Clase                       | Nivel |
+| :----: | :-----------: | :----------------------------------------------: | :---: |
+| Golgon | [[Tontatta]]  | [[Usuario de Fruta]] (UdF) - [[Zoan Mítica]]     | UdF 3 |
 
 ## Atributos
 
-| FUE | DES | CON | INT | SAB | CAR |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 15 (+1) | 9 (0) | 15 (+1) | 18 (+2) | 8 (0) | 7 (0) |
+|         | Atributo | mod. |
+| :-----: | :------: | :--: |
+| **FUE** |    15    |  +1  |
+| **DES** |    9     |  0   |
+| **CON** |    15    |  +1  |
+| **INT** |    18    |  +2  |
+| **SAB** |    8     |  0   |
+| **CAR** |    7     |  0   |
 
-| PV | DEF | Mov | DA | Pod | Atq | Ins |
-|:--:|:---:|:---:|:--:|:---:|:---:|:---:|
-| 15 | 10 | 15 | d6 | 6 | +0 | +2 |
+> [!NOTE] Atributos y modificadores
+> Cada atributo tiene un **modificador** que se usa en las tiradas. El modificador depende del valor: 6 o menos = -1, 7-14 = 0, 15-17 = +1, 18 = +2. Cuando el DJ pide una "prueba de FUERZA" o "prueba de DESTREZA", tiras **1d20 + el modificador del atributo** y tienes que igualar o superar la dificultad que te diga el DJ.
 
-## Ataques
+## Combate
 
-| Nombre | Bonus | Daño | Usos |
-|--------|:-----:|:----:|:----:|
-| Chupitazo Ardiente | +0 | 1d4 | Gratis (requiere alcohol) |
-| Garras (forma híbrida) | +0 | 1d6+3 | ∞ (solo transformado) |
-| Mordisco (forma completa) | +0 | 1d8+3 | ∞ (solo transformado) |
-| Carga (forma completa) | +0 | 1d6+3 | ∞ (empuja 3m, solo transformado) |
-| Daga | +0 | 1d4+1 | ∞ |
+|         | Combate |
+| ------- | :-----: |
+| **PV**  |   15    |
+| **DEF** |   10    |
+| **Mov** |   15    |
+| **Pod** |    6    |
+| **Atq** |   +0    |
+| **Ins** |   +2    |
+| **DA**  |   d6    |
+
+> [!NOTE] Tiradas de Instintos (salvaciones)
+> Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
+
+## Habilidades
+
+|                   | Habilidades |
+| ----------------- | :---------: |
+| **Alerta**        |      2      |
+| **Comunicación**  |      0      |
+| **Manipulación**  |      3      |
+| **Erudición**     |      0      |
+| **Subterfugio**   |      1      |
+| **Supervivencia** |      2      |
+
+> [!NOTE] Pruebas de habilidad
+> Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
 ## Talentos
 
@@ -59,41 +88,47 @@ ataques:
 - [[Fruta Zoan Mítica]] (Ryu Ryu no Mi — Modelo Fafnir)
 - [[Cocina]] — Prepara brebajes/cócteles flambeados que dan +1 a un atributo (1 turno de preparación)
 
-## Habilidades
+## Ataques
 
-| Alerta | Comunicación | Manipulación | Erudición | Subterfugio | Supervivencia |
-|:------:|:------------:|:------------:|:---------:|:-----------:|:-------------:|
-| 2 | 0 | 3 | 0 | 1 | 2 |
-
+| Nombre                     | Bonus | Daño   | Usos                       |
+| -------------------------- | :---: | :----: | :------------------------: |
+| Chupitazo Ardiente         |  +0   |  1d4   | Gratis (requiere alcohol)  |
+| Garras (forma híbrida)     |  +2   | 1d6+3  | ∞ (solo transformado)      |
+| Mordisco (forma completa)  |  +3   | 1d8+3  | ∞ (solo transformado)      |
+| Carga (forma completa)     |  +3   | 1d6+3  | ∞ (empuja 3m, solo transf) |
+| Daga                       |  +1   | 1d4+1  | ∞                          |
+> [!NOTE] Tiradas de ataque
+> Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
 ## Técnicas de Fruta (Ryu Ryu no Mi — Modelo Fafnir)
 
-| Técnica | Coste | Efecto |
-|---------|:-----:|--------|
-| Forma híbrida | 2 Pod | +2 FUE, +1 DEF, +5 PV temp, garras (1d6+1 + mod. FUE). Sin vuelo. Dura todo el combate |
-| Forma completa | 4 Pod | +4 FUE, +2 DEF, +10 PV temp, mordisco (1d8+3), carga (1d6+3, empuja 3m), vuelo Mov 12. Dura todo el combate |
-| Chupitazo ardiente | Gratis | Proyectil (10m), 1d4 fuego. Requiere alcohol. Ins CON 12+ o [[Quemado]] |
-| Escamas ardientes | 1 Pod | Reacción: quien le ataque CaC recibe 1d4 fuego. Dura 1 asalto. Solo transformado |
-| Aliento mañanero | 2 Pod | Cono 6m, 2d6 fuego. Ins DES 12 para mitad. Luego Ins CON 12+ o [[Quemado]] |
-| Eructo infernal | 3 Pod | Bola 15m, área 6m, 3d6 fuego. Ins DES 15 para mitad. Luego Ins CON 12+ o [[Quemado]]. Solo transformado |
-
+| Técnica                | Coste  |   Daño    | Efecto                                                                                                                                                |                                                                                 Aclaración                                                                                 |
+| ---------------------- | :----: | :-------: | ----------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| **Forma híbrida**      | 2 Pod  |     -     | +2 FUE<br>+1 DEF<br>+5 PV temp<br>Nuevo ataque: garras (1d6+1 + mod. FUE)<br>Sin vuelo. <br>Dura todo el combate                                      |                             Mod. FUE pasa de +1 a +2<br>DEF pasa de 10 a 11<br>Ganas 5 Puntos de Vida temporales (hasta que acabe el combate)                              |
+| **Forma completa**     | 4 Pod  |     -     | +4 FUE<br>+2 DEF<br>+10 PV temp<br>Nuevo ataque: mordisco (1d8+3)<br>Nuevo ataque: carga (1d6+3, empuja 3m)<br>Vuelo Mov 12. <br>Dura todo el combate |                             Mod. FUE pasa de +1 a +3<br>DEF pasa de 10 a 12<br>Ganas 10 Puntos de Vida temporales (hasta que acabe el combate)                             |
+| **Chupitazo ardiente** | Gratis | 1d4 fuego | Proyectil (10m). Requiere alcohol. Ins CON 12+ o [[Quemado]]                                                                                          |                            Enemigo tiene que superar prueba de CONSTITUCIÓN 12+ o queda [[Quemado]] (1d4 fuego al inicio de su turno, 1 asalto)                            |
+| **Escamas ardientes**  | 1 Pod  | 1d4 fuego | Reacción: quien le ataque CaC recibe 1d4 fuego. Dura 1 asalto. Solo transformado                                                                      |                              Es una reacción (se puede usar cuando te atacan Cuerpo a Cuerpo). Solo se puede usar en Forma Híbrida o Completa                              |
+| **Aliento mañanero**   | 2 Pod  | 2d6 fuego | Cono 6m. Ins DES 12+ para mitad. Luego Ins CON 12+ o [[Quemado]]                                                                                      |                         Enemigos tienen que superar prueba de DESTREZA 12+ (mitad daño si superan). Luego prueba de CONSTITUCIÓN 12+ o [[Quemado]]                         |
+| **Eructo infernal**    | 3 Pod  | 3d6 fuego | Bola 15m, área 6m. Ins DES 15+ para mitad. Luego Ins CON 12+ o [[Quemado]]. Solo transformado                                                         | Enemigos tienen que superar prueba de DESTREZA 15+ (mitad daño si superan). Luego prueba de CONSTITUCIÓN 12+ o [[Quemado]]. Solo se puede usar en forma híbrida o completa |
 ### Pasivos
 - **Inmune al fuego** (propio y ajeno)
 - **Longevidad**: la fruta lo mantiene vivo indefinidamente
 
 ## Equipo
 
-- Daga
-- Utensilios de cocina (herramientas de oficio)
-- Mochila
-- Raciones de viaje ×7
-- Vendas ×4
-- Botella de whisky ×2
-- Botella de ron ×2
-- Botella de sake ×2
-- Absenta ×1
-- Barril pequeño de cerveza
-- Yesca y pedernal
-- 5.550 ฿
+| Equipo                        | Bultos |
+| ----------------------------- | :----: |
+| Daga                          |  0.5   |
+| Utensilios de cocina (oficio) |   2    |
+| Mochila                       |   0    |
+| Raciones de viaje ×7          |  3.5   |
+| Vendas ×4                     |   2    |
+| Botella de whisky ×2          |   1    |
+| Botella de ron ×2             |   1    |
+| Botella de sake ×2            |   1    |
+| Absenta ×1                    |  0.5   |
+| Barril pequeño de cerveza     |   2    |
+| Yesca y pedernal              |  0.5   |
+| 5.550 ฿                       |   0    |
 
 ## Trasfondo
 

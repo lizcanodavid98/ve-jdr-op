@@ -37,6 +37,8 @@ talentos:
     desc: "Moverse 20m como acción libre 1/asalto"
 inmunidades:
   - "sobresaltado por chancho"
+  - "hipnotizado"
+  - "enloquecido"
 ---
 
 # Marine Vicealmirante

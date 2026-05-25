@@ -18,6 +18,8 @@ acciones:
 inmunidades:
   - "asustado"
   - "confuso"
+  - "hipnotizado"
+  - "enloquecido"
   - "deprimido"
   - "dormido"
 talentos:

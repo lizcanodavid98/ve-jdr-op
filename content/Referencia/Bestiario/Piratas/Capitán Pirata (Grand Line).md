@@ -32,6 +32,8 @@ talentos:
     desc: "1 poder temático (definir según PNJ)"
 inmunidades:
   - "sobresaltado por chancho"
+  - "hipnotizado"
+  - "enloquecido"
 ---
 
 # Capitán Pirata (Grand Line)

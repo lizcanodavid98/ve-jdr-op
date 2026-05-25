@@ -29,25 +29,55 @@ ataques:
 
 # 🏴‍☠️ Kajiro
 
-> **Jugador:** Madri — **Mink (Tigre blanco)** Luchador 3 — Niv total 3
+> **Jugador:** Madri
+
+## Ficha de Personaje
+
+| Nombre |    Raza    |          Clase           | Nivel |
+| :----: | :--------: | :----------------------: | :---: |
+| Kajiro | [[Mink]]   | [[Luchador]] (Espadachín) |   3   |
 
 ## Atributos
 
-| FUE | DES | CON | INT | SAB | CAR |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 18 (+2) | 15 (+1) | 15 (+1) | 7 (0) | 9 (0) | 8 (0) |
+|         | Atributo | mod. |
+| :-----: | :------: | :--: |
+| **FUE** |    18    |  +2  |
+| **DES** |    15    |  +1  |
+| **CON** |    15    |  +1  |
+| **INT** |    7     |  0   |
+| **SAB** |    9     |  0   |
+| **CAR** |    8     |  0   |
 
-| PV | DEF | Mov | DA | Atq | Ins |
-|:--:|:---:|:---:|:--:|:---:|:---:|
-| 22 | 11 | 12 | d10 | +1 | +3 |
+> [!NOTE] Atributos y modificadores
+> Cada atributo tiene un **modificador** que se usa en las tiradas. El modificador depende del valor: 6 o menos = -1, 7-14 = 0, 15-17 = +1, 18 = +2. Cuando el DJ pide una "prueba de FUERZA" o "prueba de DESTREZA", tiras **1d20 + el modificador del atributo** y tienes que igualar o superar la dificultad que te diga el DJ.
 
-## Ataques
+## Combate
 
-| Nombre | Bonus | Daño | Usos |
-|--------|:-----:|:----:|:----:|
-| Nodachi (2 manos) | +4 | 1d10+3 | ∞ |
-| Daga | +3 | 1d4+2 | ∞ |
-| Daga (lanzada) | +2 | 1d4+1 | ∞ |
+|         | Combate |
+| ------- | :-----: |
+| **PV**  |   22    |
+| **DEF** |   11    |
+| **Mov** |   12    |
+| **Atq** |   +1    |
+| **Ins** |   +3    |
+| **DA**  |  d10    |
+
+> [!NOTE] Tiradas de Instintos (salvaciones)
+> Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
+
+## Habilidades
+
+|                   | Habilidades |
+| ----------------- | :---------: |
+| **Alerta**        |      3      |
+| **Comunicación**  |      1      |
+| **Manipulación**  |      0      |
+| **Erudición**     |      0      |
+| **Subterfugio**   |      2      |
+| **Supervivencia** |      2      |
+
+> [!NOTE] Pruebas de habilidad
+> Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
 ## Talentos
 
@@ -56,22 +86,29 @@ ataques:
 - [[Lucha a Dos Manos]] — +1 Atq y +1 daño con armas a dos manos
 - [[Sentidos Agudos]] — Ventaja Alerta (vista/oído)
 
-## Habilidades
+## Ataques
 
-| Alerta | Comunicación | Manipulación | Erudición | Subterfugio | Supervivencia |
-|:------:|:------------:|:------------:|:---------:|:-----------:|:-------------:|
-| 3 | 1 | 0 | 0 | 2 | 2 |
+| Nombre             | Bonus | Daño   | Usos |
+| ------------------ | :---: | :----: | :--: |
+| Nodachi (2 manos)  |  +4   | 1d10+3 |  ∞   |
+| Daga               |  +3   | 1d4+2  |  ∞   |
+| Daga (lanzada)     |  +2   | 1d4+1  |  ∞   |
+
+> [!NOTE] Tiradas de ataque
+> Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
 
 ## Equipo
 
-- Nodachi (espada a dos manos)
-- Daga
-- Mochila
-- Raciones de viaje ×7
-- Vendas ×4
-- Cuerda (15m)
-- Yesca y pedernal
-- 3.450 ฿
+| Equipo              | Bultos |
+| ------------------- | :----: |
+| Nodachi             |   2    |
+| Daga                |  0.5   |
+| Mochila             |   0    |
+| Raciones de viaje ×7 |  3.5  |
+| Vendas ×4           |   2    |
+| Cuerda (15m)        |   1    |
+| Yesca y pedernal    |  0.5   |
+| 3.450 ฿             |   0    |
 
 ## Trasfondo
 

@@ -27,59 +27,94 @@ ataques:
 
 # 🏴‍☠️ Flora "El Hada de la Naturaleza"
 
-> **Jugadora:** Maria S. — **Humana** Usuario de Fruta (Paramecia) 3 — Niv total 3
+> **Jugadora:** Maria S. 
+
+## Ficha de Personaje
+
+| Nombre |    Raza    |                   Clase                    | Nivel |
+| :----: | :--------: | :----------------------------------------: | :---: |
+| Flora  | [[Humano]] | [[Usuario de Fruta]] (UdF) - [[Paramecia]] | UdF 3 |
 
 ## Atributos
 
-| FUE | DES | CON | INT | SAB | CAR |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 6 (-1) | 15 (+1) | 9 (0) | 18 (+2) | 9 (0) | 15 (+1) |
+|         | Atributo | mod. |
+| :-----: | :------: | :--: |
+| **FUE** |    6     |  -1  |
+| **DES** |    15    |  +1  |
+| **CON** |    9     |  0   |
+| **INT** |    18    |  +2  |
+| **SAB** |    9     |  0   |
+| **CAR** |    15    |  +1  |
 
-| PV | DEF | Mov | DA | Pod | Atq | Ins |
-|:--:|:---:|:---:|:--:|:---:|:---:|:---:|
-| 15 | 11 | 12 | d6 | 6 | +0 | +3 |
+> [!NOTE] Atributos y modificadores
+> Cada atributo tiene un **modificador** que se usa en las tiradas. El modificador depende del valor: 6 o menos = -1, 7-14 = 0, 15-17 = +1, 18 = +2. Cuando el DJ pide una "prueba de FUERZA" o "prueba de DESTREZA", tiras **1d20 + el modificador del atributo** y tienes que igualar o superar la dificultad que te diga el DJ.
 
-## Ataques
+## Combate
 
-| Nombre | Bonus | Daño | Usos |
-|--------|:-----:|:----:|:----:|
-| Latigazo de Liana | +0 | 1d6+1 | Pod |
-| Bastón | +0 | 1d6 | ∞ |
+|         | Combate |
+| ------- | :-----: |
+| **PV**  |   15    |
+| **DEF** |   11    |
+| **Mov** |   12    |
+| **Pod** |    6    |
+| **Atq** |   +0    |
+| **Ins** |   +3    |
+| **DA**  |   d6    |
+
+> [!NOTE] Tiradas de Instintos (salvaciones)
+> Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
+
+## Habilidades
+
+|                   | Habilidades |
+| ----------------- | :---------: |
+| **Alerta**        |      2      |
+| **Comunicación**  |      3      |
+| **Manipulación**  |      0      |
+| **Erudición**     |      2      |
+| **Subterfugio**   |      0      |
+| **Supervivencia** |      1      |
+
+> [!NOTE] Pruebas de habilidad
+> Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
 ## Talentos
 
 - [[Polivalente]] → [[Voz de la Naturaleza]] — Ventaja Supervivencia/Alerta en vegetación. +1 mod. DES en vegetación. Comunicarse con plantas
 - [[Adaptable]] — +1 Instintos (ya incluido)
-- [[Fruta Paramecia]] (Shoku Shoku no Mi — Fruta de la Vegetación)
-- [[Medicina]] — Vendas curan 1d6. Puede curar en combate (gasta turno, 1/aliado/combate)
+- [[Fruta Paramecia]] (Shoku Shoku no Mi — Fruta de la Vegetación) - Ver Técnicas de Fruta
+- [[Medicina]] — Vendas curan 1d6. Puede curar en combate (gasta turno, 1 vez por aliado y combate)
 
-## Habilidades
+## Ataques
 
-| Alerta | Comunicación | Manipulación | Erudición | Subterfugio | Supervivencia |
-|:------:|:------------:|:------------:|:---------:|:-----------:|:-------------:|
-| 2 | 3 | 0 | 2 | 0 | 1 |
-
+| Nombre            | Bonus | Daño  | Usos |
+| ----------------- | :---: | :---: | :--: |
+| Latigazo de Liana |  +1   | 1d6+1 | Pod  |
+| Bastón            |  -1   |  1d6  |  ∞   |
+> [!NOTE] Tiradas de ataque
+> Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
 ## Técnicas de Fruta (Shoku Shoku no Mi)
 
-| Técnica             | Coste | Efecto                                                                                                     |
-| ------------------- | :---: | ---------------------------------------------------------------------------------------------------------- |
-| Latigazo de Liana   | 1 Pod | Ataque a distancia (10m), 1d6 + mod. DES                                                                   |
-| Enredadera          | 1 Pod | Al impactar, aplica [[Enredado]] (no se mueve, 1d4 daño/turno, FUE 10+nivel UdF para liberarse)            |
-| Esporas Somníferas  | 2 Pod | Área 6m. Ins CON 10+nivel UdF o [[Dormido]]. Si supera: [[Aletargado]] 1 asalto salvo Ins CON 15+nivel UdF |
-| Escudo de Corteza   | 1 Pod | Reacción: reduce daño a un aliado adyacente en 1d6                                                         |
-| Crecimiento Salvaje | 2 Pod | Crea [[Terreno Difícil]] en área 6m, o muro/puente de vegetación (estructuras en general)                  |
-| Enchantix           | 3 Pod | Acción libre. Le crecen alas de hada: volar (Mov 9), +2 DEF, +1 a todas las tiradas, +5 PV temp. Dura 3 asaltos |
+| Técnica             | Coste  |      Daño      | Efecto                                                                                                          |                                                                              Aclaración                                                                              |
+| ------------------- | :----: | :------------: | --------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| **Hojas curativas**     | Gratis |       -        | Puede hacer crecer hojas enormes de sus manos que usa como vendas.                                              |                                                                                  -                                                                                   |
+| **Latigazo de Liana**   | 1 Pod  | 1d6 + mod. DES | Ataque a distancia (10m), 1d6 + mod. DES                                                                        |                                                                                  -                                                                                   |
+| **Enredadera**          | 1 Pod  |   1d4/turno    | Al impactar, aplica [[Enredado]] (no se mueve, 1d4 daño/turno, FUE 10+nivel UdF para liberarse)                 |                                                            Enemigo tiene que superar prueba de FUERZA 13+                                                            |
+| **Esporas Somníferas**  | 2 Pod  |       -        | Área 6m. Ins CON 10+nivel UdF o [[Dormido]]. Si supera: [[Aletargado]] 1 asalto salvo Ins CON 15+nivel UdF      | Enemigo tiene que superar prueba de CONSTITUCION 13+ o se queda [[Dormido]]. Si supera la tirada, tiene que superar prueba de CONSITUCION 18+ o queda [[Aletargado]] |
+| **Escudo de Corteza**   | 1 Pod  |       -        | Reacción: reduce daño a un aliado adyacente en 1d6                                                              |                                                    Es una reacción (se puede usar cuando es el turno del enemigo)                                                    |
+| **Crecimiento Salvaje** | 2 Pod  |       -        | Crea [[Terreno Difícil]] en área 6m, o muro/puente de vegetación (estructuras en general)                       |                                                                                  -                                                                                   |
+| **Enchantix**           | 3 Pod  |       -        | Acción libre. Le crecen alas de hada: volar (Mov 9), +2 DEF, +1 a todas las tiradas, +5 PV temp. Dura 3 asaltos |                                                 Todos los bonus solo duran lo que dure la transformación (3 asaltos)                                                 |
 
 ## Equipo
 
-- Bastón de madera
-- Mochila
-- Kit de herbalismo (herramientas de oficio)
-- Raciones de viaje ×7
-- Vendas ×4
-- Cuerda (15m)
-- Yesca y pedernal
-- 7.150 ฿
+| Equipo                                     | Bultos |
+| ------------------------------------------ | ------ |
+| Bastón de madera                           | 1      |
+| Mochila                                    | 0      |
+| Kit de herbalismo (herramientas de oficio) | 2      |
+| Raciones de viaje x4                       | 2      |
+| Yesca y pedernal                           | 0.5    |
+| 7.150 ฿                                    | 0      |
 
 ## Trasfondo
 
