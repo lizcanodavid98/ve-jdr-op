@@ -112,12 +112,12 @@ ataques:
 
 ## Técnicas de Fruta (Soku Soku no Mi)
 
-| Técnica             | Coste | Daño | Efecto                                                                                              |                                     Aclaración                                      |
-| ------------------- | :---: | :--: | --------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------: |
-| **Acelerar**        | 1 Pod |  -   | Libre. Tú o aliado tocado: [[Acelerado]] (+6 Mov, +1 mod. DES hasta el final de su siguiente turno) |                                          -                                          |
-| **Golpe Acelerado** | 1 Pod | +1d6 | +1d6 daño a un ataque CaC                                                                           |                                          -                                          |
-| **Freno**           | 1 Pod |  -   | Al impactar, aplica [[Frenado]] (-1 Atq, -1 DEF, -1 daño, ½ Mov, 1 asalto)                          |             Automático al impactar, sin tirada de salvación del enemigo             |
-| **Congelar**        | 2 Pod |  -   | Al impactar, Ins DES 12+ o [[Inmovilizado]]. Si supera → [[Frenado]]                                | Enemigo tiene que superar prueba de DESTREZA 12+ o queda [[Inmovilizado]]. Si la supera, queda [[Frenado]] igualmente |
+| Técnica             | Coste | Daño | Efecto                                                                                                     |                                                      Aclaración                                                       |
+| ------------------- | :---: | :--: | ---------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------: |
+| **Acelerar**        | 1 Pod |  -   | Acción libre. Tú o aliado tocado: [[Acelerado]] (+6 Mov, +1 mod. DES hasta el final de su siguiente turno) |                                                           -                                                           |
+| **Golpe Acelerado** | 1 Pod | +1d6 | +1d6 daño a un ataque CaC                                                                                  |                                                           -                                                           |
+| **Freno**           | 1 Pod |  -   | Al impactar, aplica [[Frenado]] (-1 Atq, -1 DEF, -1 daño, ½ Mov, 1 asalto)                                 |                              Automático al impactar, sin tirada de salvación del enemigo                              |
+| **Congelar**        | 2 Pod |  -   | Al impactar, Ins DES 12+ o [[Inmovilizado]]. Si supera → [[Frenado]]                                       | Enemigo tiene que superar prueba de DESTREZA 12+ o queda [[Inmovilizado]]. Si la supera, queda [[Frenado]] igualmente |
 
 ## Equipo
 
