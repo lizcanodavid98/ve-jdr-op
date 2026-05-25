@@ -5,11 +5,11 @@ jugador: David
 raza: Humano
 clase: Luchador/Usuario de Fruta
 nivel: 3
-fue: 13
+fue: 11
 des: 18
 con: 10
 int: 18
-sab: 7
+sab: 9
 car: 6
 pvMax: 20
 pvActual: 20
@@ -49,11 +49,11 @@ ataques:
 
 |         | Atributo | mod. |
 | :-----: | :------: | :--: |
-| **FUE** |    13    |  0   |
+| **FUE** |    11    |  0   |
 | **DES** |    18    |  +2  |
 | **CON** |    10    |  0   |
 | **INT** |    18    |  +2  |
-| **SAB** |    7     |  0   |
+| **SAB** |    9     |  0   |
 | **CAR** |    6     |  -1  |
 
 ## Combate
@@ -69,7 +69,7 @@ ataques:
 |         | Valor | Descripción |
 | ------- | :---: | ----------- |
 | **PV** | 20 | Puntos de Vida. A 0 caes incapacitado |
-| **DEF** | 11 | Lo que tienen que sacar para golpearte |
+| **DEF** | 12 | Lo que tienen que sacar para golpearte |
 | **Mov** | 12 | Metros que te mueves por asalto |
 | **Pod** | 4 | Puntos de Poder (poderes de fruta) |
 | **Atq** | +0 | Bonus a tus tiradas de ataque |
@@ -105,10 +105,10 @@ ataques:
 
 | Nombre          | Bonus | Daño   | Usos |
 | --------------- | :---: | :----: | :--: |
-| Puñetazo        |  +2   | 1d6+1  |  ∞   |
-| Daga            |  +1   | 1d4+1  |  ∞   |
-| Daga (lanzada)  |  +1   | 1d4+1  |  ∞   |
-| Golpe Acelerado |  +2   | 2d6+1  |  4   |
+| Puñetazo        |  +3   | 1d6+2  |  ∞   |
+| Daga            |  +2   | 1d4+2  |  ∞   |
+| Daga (lanzada)  |  +2   | 1d4+2  |  ∞   |
+| Golpe Acelerado |  +3   | 2d6+2  |  4   |
 
 ## Técnicas de Fruta (Soku Soku no Mi)
 

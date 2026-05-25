@@ -102,6 +102,9 @@ ataques:
 | Cañón Sónico (guitarra)  |  +2   | 1d6+1 | 2 usos/carga |
 | Daga                     |  +1   |  1d4  |      ∞      |
 | Daga (lanzada)           |  +2   | 1d4+1 |      ∞      |
+
+## Equipo
+
 > [!NOTE] Carga
 > Puedes cargar tantos **bultos** como tu puntuación de FUE. Si te pasas → sobrecargado (desventaja en ataques y pruebas de movimiento).
 
