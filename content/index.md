@@ -21,6 +21,7 @@ Bienvenido a la referencia del juego de rol **Vieja Escuela** (VE), ambientado e
 ## 🏴‍☠️ Personajes
 
 - [[Bardolo el Lameversos]] — Benito
+- [[Bokuto]] — Rivas
 - [[Chancho el Tontatta Peruano]] — Mario
 - [[Flora]] — Maria S.
 - [[Golgon]] — Espar
