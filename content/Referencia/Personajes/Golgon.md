@@ -107,6 +107,8 @@ ataques:
 | Carga (forma completa)     |  +3   | 1d6+3  | ∞ (empuja 3m, solo transf) |
 | Daga                       |  +1   | 1d4+1  | ∞                          |
 
+## Técnicas de Fruta (Ryu Ryu no Mi — Modelo Fafnir)
+
 | Técnica                | Coste  |   Daño    | Efecto                                                                                                                                                |                                                                                 Aclaración                                                                                 |
 | ---------------------- | :----: | :-------: | ----------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | **Forma híbrida**      | 2 Pod  |     -     | +2 FUE<br>+1 DEF<br>+5 PV temp<br>Nuevo ataque: garras (1d6+1 + mod. FUE)<br>Sin vuelo. <br>Dura todo el combate                                      |                             Mod. FUE pasa de +1 a +2<br>DEF pasa de 10 a 11<br>Ganas 5 Puntos de Vida temporales (hasta que acabe el combate)                              |
