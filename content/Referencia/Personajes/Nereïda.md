@@ -101,7 +101,7 @@ ataques:
 
 ## Doble Personalidad
 
-Nereïda tiene dos personalidades. Laura elige cuál está activa y puede cambiar como acción libre (1 vez por asalto).
+Nereïda tiene dos personalidades. El jugador elige cuál está activa y puede cambiar como acción libre (1 vez por asalto).
 
 | Personalidad | Bonus |
 |---|---|
@@ -165,4 +165,4 @@ Desorden público reiterado. Agresiones inexplicables. Huida de la justicia de l
 
 - **Objetivo**: Aprender a convivir con sus dos personalidades (o elegir una)
 - **Forma**: Piernas en tierra, cola en agua (cambia a voluntad)
-- **Doble Personalidad**: Laura controla ambas. Sombra es egoísta y agresiva pero no suicida — actúa por interés propio.
+- **Doble Personalidad**: El jugador controla ambas. Sombra es egoísta y agresiva pero no suicida — actúa por interés propio.
