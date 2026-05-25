@@ -14,7 +14,7 @@ categoría: Mecánicas
 
 | Aspecto | Detalle |
 |---------|---------|
-| **Cuántos** | 2 dosis por descanso corto. Máximo 4 dosis a la vez |
+| **Cuántos** | 1d4+1 dosis por descanso corto. Máximo 4 dosis a la vez |
 | **Ingredientes** | Supervivencia 11+ para encontrar ingredientes comunes en el entorno. Los raros requieren compra o búsqueda narrativa |
 | **Tiempo** | 1 descanso corto (~1 hora) |
 | **DC** | 10 + nivel de Especialista del preparador |
