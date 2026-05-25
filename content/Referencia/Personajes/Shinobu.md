@@ -90,7 +90,7 @@ ataques:
 - [[Polivalente]] → [[Emboscar]] — Ventaja Subterfugio, +1d6 daño a desprevenidos
 - [[Adaptable]] — +1 Instintos (ya incluido)
 - [[Lucha con Espada]] — +1 Atq y +1 daño con espadas
-- [[Toxicología]] — Prepara venenos (2 dosis/descanso corto, máx 4). Aplica a arma (acción libre, permanece hasta impactar). DC 12 (10 + niv Esp 2). Ventaja Erudición venenos
+- [[Toxicología]] — Prepara venenos (1d4+1 dosis/descanso corto, máx 4). Aplica a arma (acción libre, permanece hasta impactar). DC 12 (10 + niv Esp 2). Ventaja Erudición venenos
 
 ## Ataques
 
@@ -105,12 +105,19 @@ ataques:
 
 ## Toxicología
 
+> [!NOTE] Cómo funcionan los venenos
+> - **Preparar**: en un descanso corto, tira 1d4+1 → esas son tus dosis (máx 4 a la vez). Necesitas ingredientes (Supervivencia 11+).
+> - **Aplicar**: acción libre, untas una dosis en tu arma. Permanece hasta que **impactes** con un ataque.
+> - **Efecto**: al impactar, el objetivo tira Ins CON ≥ DC de tu veneno. Si falla, recibe el estado del veneno.
+> - **Tipos**: puedes preparar distintos venenos (básico, somnífero, debilitante...) si tienes los ingredientes.
+> - Ver reglas completas: [[Venenos]]
+
 | Aspecto | Detalle |
 |---------|---------|
-| **Dosis actuales** | 4/4 |
+| **Dosis actuales** | 4/4: básico ×1, somnífero (inhalado) ×1, debilitante ×1, irritante (inhalado) ×1 |
 | **DC del veneno** | 12 (10 + nivel Especialista 2) |
 | **Efecto base** | Ins CON ≥ 12 o [[Envenenado]] (1d4 dmg/turno) |
-| **Preparar** | Descanso corto + Supervivencia 11+ → 2 dosis |
+| **Preparar** | Descanso corto + Supervivencia 11+ → 1d4+1 dosis |
 | **Aplicar** | Acción libre. Permanece en el arma hasta impactar |
 
 ## Equipo
