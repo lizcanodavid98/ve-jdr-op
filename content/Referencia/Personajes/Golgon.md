@@ -63,29 +63,29 @@ ataques:
 > - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
 > - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
 
-|         | Combate |
-| ------- | :-----: |
-| **PV**  |   15    |
-| **DEF** |   10    |
-| **Mov** |   15    |
-| **Pod** |    6    |
-| **Atq** |   +0    |
-| **Ins** |   +2    |
-| **DA**  |   d6    |
+|         | Valor | Descripción |
+| ------- | :---: | ----------- |
+| **PV** | 15 | Puntos de Vida. A 0 caes incapacitado |
+| **DEF** | 10 | Lo que tienen que sacar para golpearte |
+| **Mov** | 15 | Metros que te mueves por asalto |
+| **Pod** | 6 | Puntos de Poder (poderes de fruta) |
+| **Atq** | +0 | Bonus a tus tiradas de ataque |
+| **Ins** | +2 | Bonus para resistir efectos enemigos |
+| **DA** | d6 | Dado que tiras al subir de nivel para ganar PV |
 
 ## Habilidades
 
 > [!NOTE] Pruebas de habilidad
 > Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
-|                   | Habilidades |
-| ----------------- | :---------: |
-| **Alerta**        |      2      |
-| **Comunicación**  |      0      |
-| **Manipulación**  |      3      |
-| **Erudición**     |      0      |
-| **Subterfugio**   |      1      |
-| **Supervivencia** |      2      |
+|                   | Valor | Uso típico |
+| ----------------- | :---: | ---------- |
+| **Alerta** | 2 | Notar cosas, detectar emboscadas |
+| **Comunicación** | 0 | Persuadir, intimidar, negociar |
+| **Manipulación** | 3 | Cerraduras, trampas, pilotar |
+| **Erudición** | 0 | Idiomas, leyendas, identificar |
+| **Subterfugio** | 1 | Sigilo, ocultarse, disfrazarse |
+| **Supervivencia** | 2 | Rastros, orientarse, forrajear |
 
 ## Talentos
 
@@ -106,6 +106,7 @@ ataques:
 | Mordisco (forma completa)  |  +3   | 1d8+3  | ∞ (solo transformado)      |
 | Carga (forma completa)     |  +3   | 1d6+3  | ∞ (empuja 3m, solo transf) |
 | Daga                       |  +1   | 1d4+1  | ∞                          |
+
 | Técnica                | Coste  |   Daño    | Efecto                                                                                                                                                |                                                                                 Aclaración                                                                                 |
 | ---------------------- | :----: | :-------: | ----------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | **Forma híbrida**      | 2 Pod  |     -     | +2 FUE<br>+1 DEF<br>+5 PV temp<br>Nuevo ataque: garras (1d6+1 + mod. FUE)<br>Sin vuelo. <br>Dura todo el combate                                      |                             Mod. FUE pasa de +1 a +2<br>DEF pasa de 10 a 11<br>Ganas 5 Puntos de Vida temporales (hasta que acabe el combate)                              |
@@ -156,3 +157,21 @@ Leyenda pirata de una era olvidada, mantenido vivo por su fruta.
 - **Objetivo**: Probar todos los brebajes del mundo y encontrar gente interesante con quien compartirlos
 - **Concepto**: Dragón gordo retirado que escupe whisky ardiendo. En forma híbrida es un dracónido rechoncho del tamaño de un niño. En forma completa, un dragón del tamaño de un humano grande.
 - **Cocina**: Combea con Bardolo (proveedor de alcohol).
+
+## Glosario
+
+| Término | Significado |
+|---------|-------------|
+| mod. | Modificador (bonus derivado de un atributo) |
+| FUE, DES, CON, INT, SAB, CAR | Fuerza, Destreza, Constitución, Inteligencia, Sabiduría, Carisma |
+| DC | Dificultad (número que hay que igualar o superar) |
+| XdY | Tirar X dados de Y caras (ej: 2d6 = 2 dados de 6) |
+| Ins | Instintos (salvación para resistir efectos) |
+| Ventaja | Tira 2d20, quédate el mejor |
+| Desventaja | Tira 2d20, quédate el peor |
+| Acción libre | No gasta tu turno |
+| Asalto | Un turno de combate (~10 segundos) |
+| CaC | Cuerpo a cuerpo |
+| Pod | Puntos de Poder (recurso para poderes de fruta) |
+| PV | Puntos de Vida |
+| DEF | Defensa |
