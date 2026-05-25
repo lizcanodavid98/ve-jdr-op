@@ -17,11 +17,11 @@ defensa: 12
 movimiento: 15
 ataques:
   - nombre: "Killer Serve"
-    bonus: 0
+    bonus: 2
     daño: "1d8"
     usos: 6
   - nombre: "Remate"
-    bonus: 0
+    bonus: 2
     daño: "1d8"
   - nombre: "Daga"
     bonus: 0
@@ -80,12 +80,12 @@ ataques:
 
 |                   | Valor | Uso típico |
 | ----------------- | :---: | ---------- |
-| **Alerta** | 2 | Notar cosas, detectar emboscadas |
-| **Comunicación** | 1 | Persuadir, intimidar, negociar |
-| **Manipulación** | 0 | Cerraduras, trampas, pilotar |
-| **Erudición** | 0 | Idiomas, leyendas, identificar |
-| **Subterfugio** | 2 | Sigilo, ocultarse, disfrazarse |
-| **Supervivencia** | 3 | Rastros, orientarse, forrajear |
+| **Alerta** | 1 | Notar cosas, detectar emboscadas |
+| **Comunicación** | 2 | Persuadir, intimidar, negociar |
+| **Manipulación** | 3 | Cerraduras, trampas, pilotar |
+| **Erudición** | 1 | Idiomas, leyendas, identificar |
+| **Subterfugio** | 0 | Sigilo, ocultarse, disfrazarse |
+| **Supervivencia** | 1 | Rastros, orientarse, forrajear |
 
 ## Talentos
 
@@ -101,11 +101,11 @@ ataques:
 
 | Nombre        | Bonus | Daño | Usos |
 | ------------- | :---: | :--: | :--: |
-| Killer Serve  |  +0   | 1d8  | Pod  |
-| Saque Flotante|  +0   | 1d4  | Pod  |
-| Remate        |  +0   | 1d8+Momentum | ∞ (requiere rally) |
-| Tip           |  +0   | 1d4  | ∞ (requiere rally) |
-| Setter Dump   |  +0   | 1d4  | ∞ (requiere rally) |
+| Killer Serve  |  +2   | 1d8  | Pod  |
+| Saque Flotante|  +2   | 1d4  | Pod  |
+| Remate        |  +2   | 1d8+Momentum | ∞ (requiere rally) |
+| Tip           |  +2   | 1d4  | ∞ (requiere rally) |
+| Setter Dump   |  +2   | 1d4  | ∞ (requiere rally) |
 | Daga          |  +0   | 1d4  | ∞ |
 
 ## Técnicas de Fruta (Bōru Bōru no Mi)
@@ -120,7 +120,7 @@ ataques:
 - Cada acción exitosa: **+1 Momentum** (máx +5).
 - **Pelota cae** si: pifia (1 natural), falla reacción, no actúa en su turno, queda incapacitado → Momentum a 0.
 
-### Pasiva: Chance Ball
+### Pasiva: Chance Bōru
 
 - Enemigo **no puede moverse** → tiradas automáticas (impactan sin tirar)
 - Enemigo con **movimiento reducido** → tiradas con ventaja
@@ -132,7 +132,7 @@ ataques:
 | Acción | Tipo | Efecto | Tirada |
 |--------|------|--------|--------|
 | **Saque Flotante** | Ataque (turno) | 1d4 daño. Ventaja en siguiente acción contra ese objetivo | Atq vs DEF. Fallo = pelota cae |
-| **Killer Serve** | Ataque (turno) | 1d8 daño. Si mata → siguiente Saque gratis | Atq vs DEF. Fallo = pelota cae |
+| **Killer Serve** | Ataque (turno) | 1d8 daño. Si mata → devuelve el Pod gastado | Atq vs DEF. Fallo = pelota cae |
 | **Recepción** | Reacción (CaC) | Reduce daño a un **aliado adyacente** en 1d6+mod.DES | DES ≥ Atq enemigo. Fallo = pelota cae |
 | **Bloqueo** | Reacción (distancia) | Reduce daño a un **aliado adyacente** en 1d6+mod.DES | DES ≥ Atq enemigo. Fallo = pelota cae |
 | **Diving Save** | Reacción (cualquiera) | Esquiva totalmente un ataque contra sí mismo + se mueve 3m | DES ≥ Atq enemigo. Fallo = pelota cae |
@@ -185,7 +185,7 @@ ataques:
 > [!NOTE] Uso del trasfondo
 > Cuando una acción esté relacionada con tu trasfondo, ganas **+2** a la tirada. Si es muy relevante, el DJ puede darte **ventaja**.
 
-(Pendiente — definir con Rivas)
+Ex-gladiador del Coliseo de Dressrosa que luchaba por su libertad. Huyó cuando cayó Doflamingo.
 
 ## Bounty
 
@@ -195,7 +195,7 @@ Ex-gladiador del Coliseo de Dressrosa. Asociación con la organización de Dofla
 
 ## Notas
 
-- **Objetivo**: (pendiente)
+- **Objetivo**: Encontrar y retar a los luchadores más fuertes del mundo
 - **Concepto**: Jugador de voleibol sobrenatural. Crea pelotas de energía cinética y mantiene un "rally" de combate encadenando acciones de voleibol. Protege a sus aliados y acumula Momentum para remates devastadores.
 - **Velocidad Extrema**: puede actuar primero 1/combate (interrumpe orden de iniciativa).
 
