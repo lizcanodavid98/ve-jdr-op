@@ -41,6 +41,9 @@ ataques:
 
 ## Atributos
 
+> [!NOTE] Atributos y modificadores
+> Cada atributo tiene un **modificador** que se usa en las tiradas. El modificador depende del valor: 6 o menos = -1, 7-14 = 0, 15-17 = +1, 18 = +2. Cuando el DJ pide una "prueba de FUERZA" o "prueba de DESTREZA", tiras **1d20 + el modificador del atributo** y tienes que igualar o superar la dificultad que te diga el DJ.
+
 |         | Atributo | mod. |
 | :-----: | :------: | :--: |
 | **FUE** |    15    |  +1  |
@@ -50,10 +53,15 @@ ataques:
 | **SAB** |    8     |  0   |
 | **CAR** |    7     |  0   |
 
-> [!NOTE] Atributos y modificadores
-> Cada atributo tiene un **modificador** que se usa en las tiradas. El modificador depende del valor: 6 o menos = -1, 7-14 = 0, 15-17 = +1, 18 = +2. Cuando el DJ pide una "prueba de FUERZA" o "prueba de DESTREZA", tiras **1d20 + el modificador del atributo** y tienes que igualar o superar la dificultad que te diga el DJ.
-
 ## Combate
+
+> [!NOTE] Tiradas de Instintos (salvaciones)
+> Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
+
+> [!NOTE] Curación
+> - **Vendas** (fuera de combate): recuperas 1d4 PV. Máximo 1 vez entre combates.
+> - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
+> - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
 
 |         | Combate |
 | ------- | :-----: |
@@ -65,16 +73,10 @@ ataques:
 | **Ins** |   +2    |
 | **DA**  |   d6    |
 
-> [!NOTE] Tiradas de Instintos (salvaciones)
-> Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
-
-> [!NOTE] Curación
-> - **Vendas** (fuera de combate): recuperas 1d4 PV. Máximo 1 vez entre combates.
-> - **Vendas con [[Medicina]]** (Flora): curan 1d6 PV y puede aplicarlas **en combate** (gasta su turno, 1 vez por aliado por combate).
-> - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
-> - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
-
 ## Habilidades
+
+> [!NOTE] Pruebas de habilidad
+> Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
 |                   | Habilidades |
 | ----------------- | :---------: |
@@ -85,17 +87,17 @@ ataques:
 | **Subterfugio**   |      1      |
 | **Supervivencia** |      2      |
 
-> [!NOTE] Pruebas de habilidad
-> Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
-
 ## Talentos
 
 - [[Tamaño Diminuto]] — Ventaja Subterfugio, desventaja enemiga a distancia. No puede usar armas grandes
 - [[Fuerza Insólita]] — FUE normal pese al tamaño. Ventaja FUE si sorprende (1ª vez por enemigo)
 - [[Fruta Zoan Mítica]] (Ryu Ryu no Mi — Modelo Fafnir)
-- [[Cocina]] — Prepara brebajes/cócteles flambeados que dan +1 a un atributo (1 turno de preparación)
+- [[Cocina]] — Prepara brebajes/cócteles flambeados que permiten recuperar 1d4 Pod en descanso corto (1 turno de preparación)
 
 ## Ataques
+
+> [!NOTE] Tiradas de ataque
+> Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
 
 | Nombre                     | Bonus | Daño   | Usos                       |
 | -------------------------- | :---: | :----: | :------------------------: |
@@ -104,10 +106,6 @@ ataques:
 | Mordisco (forma completa)  |  +3   | 1d8+3  | ∞ (solo transformado)      |
 | Carga (forma completa)     |  +3   | 1d6+3  | ∞ (empuja 3m, solo transf) |
 | Daga                       |  +1   | 1d4+1  | ∞                          |
-> [!NOTE] Tiradas de ataque
-> Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
-## Técnicas de Fruta (Ryu Ryu no Mi — Modelo Fafnir)
-
 | Técnica                | Coste  |   Daño    | Efecto                                                                                                                                                |                                                                                 Aclaración                                                                                 |
 | ---------------------- | :----: | :-------: | ----------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | **Forma híbrida**      | 2 Pod  |     -     | +2 FUE<br>+1 DEF<br>+5 PV temp<br>Nuevo ataque: garras (1d6+1 + mod. FUE)<br>Sin vuelo. <br>Dura todo el combate                                      |                             Mod. FUE pasa de +1 a +2<br>DEF pasa de 10 a 11<br>Ganas 5 Puntos de Vida temporales (hasta que acabe el combate)                              |
@@ -121,6 +119,9 @@ ataques:
 - **Longevidad**: la fruta lo mantiene vivo indefinidamente
 
 ## Equipo
+
+> [!NOTE] Carga
+> Puedes cargar tantos **bultos** como tu puntuación de FUE. Si te pasas → sobrecargado (desventaja en ataques y pruebas de movimiento).
 
 | Equipo                        | Bultos |
 | ----------------------------- | :----: |
@@ -138,6 +139,9 @@ ataques:
 | 5.550 ฿                       |   0    |
 
 ## Trasfondo
+
+> [!NOTE] Uso del trasfondo
+> Cuando una acción esté relacionada con tu trasfondo, ganas **+2** a la tirada. Si es muy relevante, el DJ puede darte **ventaja**.
 
 Leyenda pirata de una era olvidada, mantenido vivo por su fruta.
 
