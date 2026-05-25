@@ -62,28 +62,28 @@ ataques:
 > - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
 > - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
 
-|         | Combate |
-| ------- | :-----: |
-| **PV**  |   26    |
-| **DEF** |   11    |
-| **Mov** |   15    |
-| **Atq** |   +1    |
-| **Ins** |   +3    |
-| **DA**  |  d10    |
+|         | Valor | Descripción |
+| ------- | :---: | ----------- |
+| **PV** | 26 | Puntos de Vida. A 0 caes incapacitado |
+| **DEF** | 11 | Lo que tienen que sacar para golpearte |
+| **Mov** | 15 | Metros que te mueves por asalto |
+| **Atq** | +1 | Bonus a tus tiradas de ataque |
+| **Ins** | +3 | Bonus para resistir efectos enemigos |
+| **DA** | d10 | Dado que tiras al subir de nivel para ganar PV |
 
 ## Habilidades
 
 > [!NOTE] Pruebas de habilidad
 > Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
-|                   | Habilidades |
-| ----------------- | :---------: |
-| **Alerta**        |      2      |
-| **Comunicación**  |      1      |
-| **Manipulación**  |      0      |
-| **Erudición**     |      0      |
-| **Subterfugio**   |      3      |
-| **Supervivencia** |      2      |
+|                   | Valor | Uso típico |
+| ----------------- | :---: | ---------- |
+| **Alerta** | 2 | Notar cosas, detectar emboscadas |
+| **Comunicación** | 1 | Persuadir, intimidar, negociar |
+| **Manipulación** | 0 | Cerraduras, trampas, pilotar |
+| **Erudición** | 0 | Idiomas, leyendas, identificar |
+| **Subterfugio** | 3 | Sigilo, ocultarse, disfrazarse |
+| **Supervivencia** | 2 | Rastros, orientarse, forrajear |
 
 ## Talentos
 
@@ -139,3 +139,21 @@ Destrucción de propiedad pública reiterada. Resistencia a la autoridad (sin in
 
 - **Objetivo**: Volver a casa (no recuerda el nombre de la isla, solo sabrá que es su casa cuando llegue)
 - La flauta suena como un gato pisado. Chancho cree que toca bien.
+
+## Glosario
+
+| Término | Significado |
+|---------|-------------|
+| mod. | Modificador (bonus derivado de un atributo) |
+| FUE, DES, CON, INT, SAB, CAR | Fuerza, Destreza, Constitución, Inteligencia, Sabiduría, Carisma |
+| DC | Dificultad (número que hay que igualar o superar) |
+| XdY | Tirar X dados de Y caras (ej: 2d6 = 2 dados de 6) |
+| Ins | Instintos (salvación para resistir efectos) |
+| Ventaja | Tira 2d20, quédate el mejor |
+| Desventaja | Tira 2d20, quédate el peor |
+| Acción libre | No gasta tu turno |
+| Asalto | Un turno de combate (~10 segundos) |
+| CaC | Cuerpo a cuerpo |
+| Pod | Puntos de Poder (recurso para poderes de fruta) |
+| PV | Puntos de Vida |
+| DEF | Defensa |

@@ -62,28 +62,28 @@ ataques:
 > - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
 > - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
 
-|         | Combate |
-| ------- | :-----: |
-| **PV**  |   18    |
-| **DEF** |   12    |
-| **Mov** |   12    |
-| **Atq** |   +1    |
-| **Ins** |   +2    |
-| **DA**  |   d8    |
+|         | Valor | Descripción |
+| ------- | :---: | ----------- |
+| **PV** | 18 | Puntos de Vida. A 0 caes incapacitado |
+| **DEF** | 12 | Lo que tienen que sacar para golpearte |
+| **Mov** | 12 | Metros que te mueves por asalto |
+| **Atq** | +1 | Bonus a tus tiradas de ataque |
+| **Ins** | +2 | Bonus para resistir efectos enemigos |
+| **DA** | d8 | Dado que tiras al subir de nivel para ganar PV |
 
 ## Habilidades
 
 > [!NOTE] Pruebas de habilidad
 > Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
-|                   | Habilidades |
-| ----------------- | :---------: |
-| **Alerta**        |      0      |
-| **Comunicación**  |      3      |
-| **Manipulación**  |      3      |
-| **Erudición**     |      1      |
-| **Subterfugio**   |      1      |
-| **Supervivencia** |      0      |
+|                   | Valor | Uso típico |
+| ----------------- | :---: | ---------- |
+| **Alerta** | 0 | Notar cosas, detectar emboscadas |
+| **Comunicación** | 3 | Persuadir, intimidar, negociar |
+| **Manipulación** | 3 | Cerraduras, trampas, pilotar |
+| **Erudición** | 1 | Idiomas, leyendas, identificar |
+| **Subterfugio** | 1 | Sigilo, ocultarse, disfrazarse |
+| **Supervivencia** | 0 | Rastros, orientarse, forrajear |
 
 ## Talentos
 
@@ -145,3 +145,21 @@ Recargar = 1 turno (10 min) o 1 asalto en combate (gasta turno entero). Capacida
 **Otros alcoholes**: Cualquier cosa que lleve alcohol sirve como combustible y recargan 3 cargas igualmente, pero el siguiente disparo del cañón sónico tiene un efecto secundario impredecible (solo la primera vez tras recargar). Bardolo no sabe qué efecto tendrá un alcohol nuevo hasta que lo prueba. Una vez descubierto, puede elegir usarlo a propósito.
 
 > ⚠️ Tabla de efectos: a merced del DJ.
+
+## Glosario
+
+| Término | Significado |
+|---------|-------------|
+| mod. | Modificador (bonus derivado de un atributo) |
+| FUE, DES, CON, INT, SAB, CAR | Fuerza, Destreza, Constitución, Inteligencia, Sabiduría, Carisma |
+| DC | Dificultad (número que hay que igualar o superar) |
+| XdY | Tirar X dados de Y caras (ej: 2d6 = 2 dados de 6) |
+| Ins | Instintos (salvación para resistir efectos) |
+| Ventaja | Tira 2d20, quédate el mejor |
+| Desventaja | Tira 2d20, quédate el peor |
+| Acción libre | No gasta tu turno |
+| Asalto | Un turno de combate (~10 segundos) |
+| CaC | Cuerpo a cuerpo |
+| Pod | Puntos de Poder (recurso para poderes de fruta) |
+| PV | Puntos de Vida |
+| DEF | Defensa |

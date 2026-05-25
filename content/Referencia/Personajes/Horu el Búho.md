@@ -61,26 +61,26 @@ ataques:
 
 |         | Combate              |
 | ------- | :------------------: |
-| **PV**  |   20                 |
-| **DEF** |   12                 |
-| **Mov** |   12 (vuelo) / 9 (tierra) |
-| **Atq** |   +0                 |
-| **Ins** |   +2                 |
-| **DA**  |  d8/d10              |
+| **PV** | 20 | Puntos de Vida. A 0 caes incapacitado |
+| **DEF** | 12 | Lo que tienen que sacar para golpearte |
+| **Mov** | 12 (vuelo) / 9 (tierra) | Metros que te mueves por asalto |
+| **Atq** | +0 | Bonus a tus tiradas de ataque |
+| **Ins** | +2 | Bonus para resistir efectos enemigos |
+| **DA** | d8/d10 | Dado que tiras al subir de nivel para ganar PV |
 
 ## Habilidades
 
 > [!NOTE] Pruebas de habilidad
 > Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
 
-|                   | Habilidades |
-| ----------------- | :---------: |
-| **Alerta**        |      3      |
-| **Comunicación**  |      1      |
-| **Manipulación**  |      0      |
-| **Erudición**     |      0      |
-| **Subterfugio**   |      1      |
-| **Supervivencia** |      4      |
+|                   | Valor | Uso típico |
+| ----------------- | :---: | ---------- |
+| **Alerta** | 3 | Notar cosas, detectar emboscadas |
+| **Comunicación** | 1 | Persuadir, intimidar, negociar |
+| **Manipulación** | 0 | Cerraduras, trampas, pilotar |
+| **Erudición** | 0 | Idiomas, leyendas, identificar |
+| **Subterfugio** | 1 | Sigilo, ocultarse, disfrazarse |
+| **Supervivencia** | 4 | Rastros, orientarse, forrajear |
 
 ## Talentos
 
@@ -127,3 +127,21 @@ Cayó de Zou de cachorro al intentar volar por primera vez. Lo recogió un barco
 
 - **Objetivo**: Encontrar Zou — su hogar que se mueve
 - **Vuelo**: Mov 12 (vuelo) / Mov 9 (tierra). No puede volar con alas mojadas (~1 turno para secarse)
+
+## Glosario
+
+| Término | Significado |
+|---------|-------------|
+| mod. | Modificador (bonus derivado de un atributo) |
+| FUE, DES, CON, INT, SAB, CAR | Fuerza, Destreza, Constitución, Inteligencia, Sabiduría, Carisma |
+| DC | Dificultad (número que hay que igualar o superar) |
+| XdY | Tirar X dados de Y caras (ej: 2d6 = 2 dados de 6) |
+| Ins | Instintos (salvación para resistir efectos) |
+| Ventaja | Tira 2d20, quédate el mejor |
+| Desventaja | Tira 2d20, quédate el peor |
+| Acción libre | No gasta tu turno |
+| Asalto | Un turno de combate (~10 segundos) |
+| CaC | Cuerpo a cuerpo |
+| Pod | Puntos de Poder (recurso para poderes de fruta) |
+| PV | Puntos de Vida |
+| DEF | Defensa |
