@@ -42,6 +42,7 @@ inmunidades:
   - "sobresaltado por chancho"
   - "hipnotizado"
   - "enloquecido"
+  - "aterrorizado"
 ---
 
 # Emperador (Yonko)

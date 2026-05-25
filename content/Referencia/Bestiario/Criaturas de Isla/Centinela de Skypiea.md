@@ -26,6 +26,7 @@ inmunidades:
   - "sobresaltado por chancho"
   - "hipnotizado"
   - "enloquecido"
+  - "aterrorizado"
 ---
 
 # Centinela de Skypiea

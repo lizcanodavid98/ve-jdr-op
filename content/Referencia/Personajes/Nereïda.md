@@ -86,7 +86,7 @@ ataques:
 - [[Voz del Mar]] — Comunicarse con criaturas marinas (Comunicación 11+ peces, 14+ Reyes Marinos)
 - [[Navegación]] — Pilotar usa Manipulación. +Manipulación al Mov en persecuciones. Maniobra+esquiva en el mismo asalto
 - [[Música]] — 3 inspiraciones/descanso largo: acción libre, un aliado gana +1d6 a una tirada. Ventaja Comunicación al entretener
-- [[Maldición Lunar]] — Talento único. Ver sección abajo
+- [[Doble Personalidad]] — Talento único. Ver sección abajo
 
 ## Ataques
 
@@ -99,44 +99,45 @@ ataques:
 > [!NOTE] Tiradas de ataque
 > Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
 
-## Canto de Sirena (1/combate — solo de día)
+## Doble Personalidad
+
+Nereïda tiene dos personalidades. Laura elige cuál está activa y puede cambiar como acción libre (1 vez por asalto).
+
+| Personalidad | Bonus |
+|---|---|
+| **Serena** (la buena) | Puede usar Inspiraciones y Canto de Sirena. Ventaja Comunicación (persuadir/calmar) |
+| **Sombra** (la mala) | +1 Atq, +1 daño, +2 Subterfugio, ventaja Comunicación (mentir/intimidar). No puede usar Inspiraciones |
+
+Ambas personalidades pueden usar el Canto de Sirena, pero solo Sombra puede cantar a volumen **Grito**.
+
+## Canto de Sirena
+
+Nereïda canta y elige un efecto. Mientras cante, los afectados permanecen bajo el estado. Gasta su turno cada asalto para mantenerlo.
 
 | Aspecto | Detalle |
 |---------|---------|
-| Área | Todos los enemigos que oigan |
-| Resistir | Ins SAB 15+ |
-| Efecto | [[Hipnotizado]] — pierde turno, -2 DEF, se acerca 3m/turno |
-| Se rompe con | Daño al hipnotizado, o si Nereïda deja de cantar |
-| Mantener | Nereïda gasta su turno cada asalto |
-| Si recibe daño | El canto se interrumpe, todos se liberan |
-| Inmunes | Sordos, Haki de Observación |
+| **DC** | 15 (10 + mod. CAR + nivel Especialista) |
+| **Resistir** | Ins SAB ≥ DC |
+| **Mantener** | Gasta su turno cada asalto. Puede cambiar de efecto al mantener |
+| **Se rompe** | Nereïda deja de cantar, recibe daño, o daño al afectado (solo Dormido) |
+| **Inmunes** | Sordos, Haki de Observación |
 
-## Maldición Lunar
+### Volumen
 
-Cada noche, Nereïda se duerme y una personalidad oscura toma el control. Por la mañana no recuerda nada y se despierta perfectamente descansada.
+| Volumen | Área | Restricción |
+|---|---|---|
+| **Susurro** | 1 objetivo adyacente (3m) | — |
+| **Voz** | Todos los enemigos a 10m | — |
+| **Grito** | Todos a 20m (**aliados incluidos**) | Solo personalidad Sombra |
 
-### Bonus nocturnos (mientras la maldición está activa)
+### Efectos a elegir
 
-| Bonus | Efecto |
-|-------|--------|
-| +2 Subterfugio | Moverse sin ser detectada |
-| +2 Manipulación | Robar, sabotear, abrir cerraduras |
-| Ventaja Comunicación (mentir/intimidar) | Manipuladora |
-| Inmune a miedo/efectos mentales | Sin escrúpulos |
-| +1 Atq, +1 daño (combate) | Más agresiva |
-| No puede usar Canto de Sirena ni Inspiraciones | No ayuda a nadie |
-
-### Canto de Arpía (1/combate — solo de noche)
-
-| Aspecto | Detalle |
-|---------|---------|
-| Área | Todos los que oigan (**aliados incluidos**) |
-| Resistir | Ins SAB 15+ |
-| Efecto | [[Enloquecido]] — ataca al objetivo más cercano (aliado o enemigo) |
-| Se rompe con | Daño al enloquecido, o si Nereïda deja de cantar |
-| Mantener | Nereïda gasta su turno cada asalto |
-| Si recibe daño | El canto se interrumpe, todos se liberan |
-| Inmunes | Sordos, Haki de Observación |
+| Efecto | Estado aplicado | Se rompe con daño al afectado |
+|---|---|---|
+| Dormir | [[Dormido]] — pierde turno, -4 DEF | ✅ Sí |
+| Hipnotizar | [[Hipnotizado]] — pierde turno, -2 DEF, se acerca 3m | ❌ Solo si Nereïda para |
+| Aterrorizar | [[Aterrorizado]] — -1 Atq, debe huir | ❌ Solo si Nereïda para |
+| Enloquecer | [[Enloquecido]] — ataca al más cercano (aliado o enemigo) | ❌ Solo si Nereïda para |
 
 ## Equipo
 
@@ -152,16 +153,16 @@ Cada noche, Nereïda se duerme y una personalidad oscura toma el control. Por la
 
 ## Trasfondo
 
-Cantante en la Isla Gyojin. Una noche despertó cubierta de sangre y no recuerda por qué. Desde entonces, cada noche es otra persona.
+Cantante en la Isla Gyojin. Siempre ha tenido dos voces en su cabeza — una dulce y una cruel. Huyó cuando la Sombra hizo algo imperdonable una noche.
 
 ## Bounty
 
 **฿10.000.000**
 
-Desorden público nocturno reiterado. Agresiones inexplicables. Huida de la justicia de la Isla Gyojin.
+Desorden público reiterado. Agresiones inexplicables. Huida de la justicia de la Isla Gyojin.
 
 ## Notas
 
-- **Objetivo**: Librarse de la maldición
+- **Objetivo**: Aprender a convivir con sus dos personalidades (o elegir una)
 - **Forma**: Piernas en tierra, cola en agua (cambia a voluntad)
-- **Maldición Lunar**: Laura controla la personalidad oscura. Es mala pero con sentido — no se pone en peligro a sí misma. Actúa por interés propio, no por autodestrucción.
+- **Doble Personalidad**: Laura controla ambas. Sombra es egoísta y agresiva pero no suicida — actúa por interés propio.

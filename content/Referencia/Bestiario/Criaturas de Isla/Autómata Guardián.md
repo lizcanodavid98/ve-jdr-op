@@ -17,6 +17,7 @@ inmunidades:
   - "dormido"
   - "confuso"
   - "asustado"
+  - "aterrorizado"
   - "deprimido"
   - "hipnotizado"
   - "enloquecido"
