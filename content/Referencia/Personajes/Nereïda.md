@@ -30,6 +30,7 @@ ataques:
 # 🏴‍☠️ Nereïda
 
 > **Jugadora:** Laura
+> **Rol:** Piloto / controladora (canto)
 
 ## Ficha de Personaje
 

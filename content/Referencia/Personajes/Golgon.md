@@ -31,6 +31,7 @@ ataques:
 # 🏴‍☠️ Golgon
 
 > **Jugador:** Espar
+> **Rol:** Cocinero / luchador CaC (transformación) y apoyo de fuego
 
 ## Ficha de Personaje
 

@@ -27,7 +27,8 @@ ataques:
 
 # 🏴‍☠️ Flora "El Hada de la Naturaleza"
 
-> **Jugadora:** Maria S. 
+> **Jugadora:** Maria S.
+> **Rol:** Médica / controladora de área (estados y terreno)
 
 ## Ficha de Personaje
 

@@ -30,6 +30,7 @@ ataques:
 # 🏴‍☠️ Chancho el Tontatta Peruano
 
 > **Jugador:** Mario
+> **Rol:** Luchador CaC de daño explosivo
 
 ## Ficha de Personaje
 
