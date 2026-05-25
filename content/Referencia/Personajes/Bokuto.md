@@ -136,33 +136,35 @@ ataques:
 | **Recepción** | Reacción (CaC) | Reduce daño a un **aliado adyacente** en 1d6+mod.DES | DES ≥ Atq enemigo. Fallo = pelota cae |
 | **Bloqueo** | Reacción (distancia) | Reduce daño a un **aliado adyacente** en 1d6+mod.DES | DES ≥ Atq enemigo. Fallo = pelota cae |
 | **Diving Save** | Reacción (cualquiera) | Esquiva totalmente un ataque contra sí mismo + se mueve 3m | DES ≥ Atq enemigo. Fallo = pelota cae |
-| **Set** | Apoyo (turno) | Aliado gana +1d6 a su próximo ataque | Automático |
+| **Colocación** | Apoyo (turno) | Aliado gana +1d6 a su próximo ataque | Automático |
 | **Remate** | Ataque (turno) | 1d8 + Momentum | Atq vs DEF |
-| **Tip** | Ataque (turno) | 1d4 + aplica [[Frenado]] | Atq vs DEF |
-| **Setter Dump** | Ataque (turno) | 1d4 + Ins SAB (10+Momentum) o [[Confuso]] 1 asalto | Atq vs DEF |
+| **Dejada** | Ataque (turno) | 1d4 + aplica [[Frenado]] | Atq vs DEF |
+| **Finta del Colocador** | Ataque (turno) | 1d4 + Ins SAB (10+Momentum) o [[Confuso]] 1 asalto | Atq vs DEF |
+
+> Todos los ataques son a distancia: sumar mod.DES (+2) al ataque y al daño. El Remate **consume** todo el Momentum acumulado (vuelve a 0 tras el ataque).
 
 ### Combos pagados (+1 Pod — 2 acciones en el mismo asalto)
 
 | Nombre | Acciones | Efecto |
 |--------|----------|--------|
 | **Funnel Blocking** | Bloqueo + Recepción | 2 reacciones: protege aliado de 1 distancia + 1 CaC |
-| **Rolling Thunder** | Diving Save + Tip | Esquiva + contraataca con Tip al enemigo que le atacó |
-| **One Man Army** | Set + Remate | Se coloca a sí mismo: Remate gana +1d6 |
-| **Overhand Pass** | Recepción + Set | Reduce daño CaC a aliado + coloca para ese aliado (+1d6) |
+| **Rolling Thunder** | Diving Save + Dejada | Esquiva + contraataca con Dejada al enemigo que le atacó |
+| **One Man Army** | Colocación + Remate | Se coloca a sí mismo: Remate gana +1d6 |
+| **Overhand Pass** | Recepción + Colocación | Reduce daño CaC a aliado + coloca para ese aliado (+1d6) |
 | **Guardian Deity** | Bloqueo + Diving Save | Bloquea proyectil (reduce daño a aliado) + esquiva otro ataque + se mueve 3m |
 
 ### Combos naturales (gratis — secuencia en turnos consecutivos)
 
 | Nombre | Secuencia | Bonus |
 |--------|-----------|-------|
-| **Perfect Receive** | Recepción → Set → Remate | Remate hace daño **×2** |
-| **Stuff Block** | Bloqueo → Recepción → Setter Dump | Setter Dump aplica **[[Aturdido]]** (en vez de Confuso) |
+| **Perfect Receive** | Recepción → Colocación → Remate | Remate hace daño **×2** (el +1d6 del Set no se suma; el ×2 lo reemplaza) |
+| **Stuff Block** | Bloqueo → Recepción → Finta del Colocador | Finta del Colocador aplica **[[Aturdido]]** (en vez de Confuso) |
 
 ### Ultimate
 
 | Nombre | Requisito | Coste | Efecto |
 |--------|-----------|:-----:|--------|
-| **Total Defense to Full Offense** | Momentum 5 + Funnel Blocking exitoso ese asalto | +1 Pod (One Man Army) | Set + Remate. Daño = **(1d8 + 1d6 + Momentum) × 3**. Ignora defensas. Resetea Momentum a 0 |
+| **Total Defense to Full Offense** | Momentum 5 + Funnel Blocking exitoso ese asalto | +1 Pod (One Man Army) | Colocación + Remate. Daño = **(1d8 + 1d6 + Momentum) × 3**. Ignora defensas. Resetea Momentum a 0 |
 
 ## Equipo
 
@@ -176,7 +178,7 @@ ataques:
 | Raciones de viaje ×7 |  3.5  |
 | Vendas ×4           |   2    |
 | Yesca y pedernal    |  0.5   |
-| ฿ (pendiente)       |   0    |
+| 13.000 ฿            |   0    |
 
 ## Trasfondo
 
@@ -187,7 +189,9 @@ ataques:
 
 ## Bounty
 
-**฿???**
+**฿15.000.000**
+
+Ex-gladiador del Coliseo de Dressrosa. Asociación con la organización de Doflamingo. Fuga tras la caída del Shichibukai.
 
 ## Notas
 
