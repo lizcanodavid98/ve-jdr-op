@@ -84,7 +84,7 @@ ataques:
 
 ## Talentos
 
-- [[Electro]] — +1d4 eléctrico, 3 usos/descanso largo
+- [[Electro]] — +1d4 eléctrico, 2 usos/combate
 - [[Forma Sulong]] — Bajo luna llena: +2 Atq, +2 daño, +6 Mov. SAB 14+ para controlar
 - [[Cartografía]] — Orientación/clima usa Supervivencia. Vigía: +Supervivencia a persecución. Barco inmune a tormentas/arrecifes
 - [[Sentidos Agudos]] — Ventaja Alerta (vista/oído). Visión nocturna (mink búho)
