@@ -34,6 +34,7 @@ inmunidades:
   - "sobresaltado por chancho"
   - "hipnotizado"
   - "enloquecido"
+  - "aterrorizado"
 ---
 
 # Capitán Pirata (Grand Line)

@@ -39,6 +39,7 @@ inmunidades:
   - "sobresaltado por chancho"
   - "hipnotizado"
   - "enloquecido"
+  - "aterrorizado"
 ---
 
 # Marine Vicealmirante

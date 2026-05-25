@@ -19,6 +19,7 @@ categoría: Mecánicas
 | **[[Alentado]]**                 | +2 Moral                               | No (mientras la fuente viva)    |           Especial           |
 | **[[Aletargado]]**               | -1 Atq, -1 daño                        | No                              |       X asaltos (fijo)       |
 | **[[Asustado]]**                 | -1 Atq, debe alejarse                  | SAB 11+ fin de turno            |       Hasta salvación        |
+| **[[Aterrorizado]]**             | -1 Atq, debe huir (sin salvación)      | No (daño o fin de canto)        |          Especial            |
 | **[[Atrapado]]**                 | No puede moverse (puede actuar)        | DES 12+ inicio de turno         |       Hasta liberarse        |
 | **[[Aturdido]]**                 | Pierde su turno                        | CON 11+ inicio de turno         |   Hasta salvación (máx 3)    |
 | **[[Cegado]]**                   | Desventaja en ataques                  | No                              |       X asaltos (fijo)       |

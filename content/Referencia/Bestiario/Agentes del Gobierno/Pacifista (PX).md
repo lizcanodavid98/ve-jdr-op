@@ -20,6 +20,7 @@ inmunidades:
   - "confuso"
   - "hipnotizado"
   - "enloquecido"
+  - "aterrorizado"
   - "deprimido"
   - "dormido"
 talentos:
