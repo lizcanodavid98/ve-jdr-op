@@ -28,6 +28,7 @@ nombre: Mecánicas de Juego
 - [[Exploración]] — Tiempo, movimiento, luz
 - [[Clima]] — Tablas de clima por zona, interacción con talentos
 - [[Poderes de Fruta]] — Técnicas, coste en Pod, despertar, debilidades
+- [[Venenos]] — Tipos, formatos, preparación, antídotos
 - [[Bounty]] — Recompensa, cómo sube, consecuencias narrativas
 
 ---
