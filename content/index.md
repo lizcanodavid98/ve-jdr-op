@@ -30,6 +30,7 @@ Bienvenido a la referencia del juego de rol **Vieja Escuela** (VE), ambientado e
 - [[Muisu D Ao]] — David
 - [[Nereïda]] — Laura
 - [[Shinobu]] — Marta
+- [[Zanki]] — (pendiente)
 
 ## 🛠️ Herramientas
 

@@ -1,0 +1,155 @@
+---
+tipo: personaje
+nombre: Zanki
+jugador: (pendiente)
+raza: Oni
+clase: Luchador
+nivel: 3
+fue: 18
+des: 15
+con: 15
+int: 8
+sab: 9
+car: 7
+pvMax: 29
+pvActual: 29
+defensa: 12
+movimiento: 9
+ataques:
+  - nombre: "Hacha de Batalla"
+    bonus: 4
+    daño: "1d8+2"
+  - nombre: "Embestida (cuernos)"
+    bonus: 4
+    daño: "1d8+2"
+  - nombre: "Daga"
+    bonus: 4
+    daño: "1d4+2"
+  - nombre: "Daga (lanzada)"
+    bonus: 2
+    daño: "1d4+1"
+---
+
+# 🏴‍☠️ Zanki
+
+> **Jugador:** (pendiente)
+> **Rol:** Tanque defensivo / muro inamovible
+
+## Ficha de Personaje
+
+| Nombre |   Raza   |             Clase              | Nivel |
+| :----: | :------: | :----------------------------: | :---: |
+| Zanki  | [[Oni]]  | [[Luchador]] ([[Guardián]])     |   3   |
+
+## Atributos
+
+> [!NOTE] Atributos y modificadores
+> Cada atributo tiene un **modificador** que se usa en las tiradas. El modificador depende del valor: 6 o menos = -1, 7-14 = 0, 15-17 = +1, 18 = +2. Cuando el DJ pide una "prueba de FUERZA" o "prueba de DESTREZA", tiras **1d20 + el modificador del atributo** y tienes que igualar o superar la dificultad que te diga el DJ.
+
+|         | Atributo | mod. |
+| :-----: | :------: | :--: |
+| **FUE** |    18    |  +2  |
+| **DES** |    15    |  +1  |
+| **CON** |    15    |  +1  |
+| **INT** |    8     |  0   |
+| **SAB** |    9     |  0   |
+| **CAR** |    7     |  0   |
+
+## Combate
+
+> [!NOTE] Tiradas de Instintos (salvaciones)
+> Cuando un enemigo usa un poder contra ti (veneno, fuego, parálisis...), el DJ te pedirá una tirada de Instintos: **1d20 + Ins + modificador del atributo relevante** (el DJ te dice cuál: CON para veneno, DES para esquivar, SAB para efectos mentales, etc.). Si igualas o superas la dificultad, resistes el efecto.
+
+> [!NOTE] Curación
+> - **Vendas** (fuera de combate): recuperas 1d4 PV. Máximo 1 vez entre combates.
+> - **Descanso corto** (~1 hora): recuperas 1 DA de PV (sin mod. CON). Máx 1 entre descansos largos.
+> - **Descanso largo** (noche entera): recuperas **todos** los PV y todo el Pod.
+
+|         | Valor | Descripción |
+| ------- | :---: | ----------- |
+| **PV** | 29 | Puntos de Vida. A 0 caes incapacitado |
+| **DEF** | 12 | Lo que tienen que sacar para golpearte (14 con Guardia Firme) |
+| **Mov** | 9 | Metros que te mueves por asalto |
+| **Atq** | +2 | Bonus a tus tiradas de ataque |
+| **Ins** | +3 | Bonus para resistir efectos enemigos |
+| **DA** | d10 | Dado que tiras al subir de nivel para ganar PV |
+
+## Habilidades
+
+> [!NOTE] Pruebas de habilidad
+> Cuando intentas hacer algo que requiere pericia (sigilo, persuasión, orientarte...), el DJ te pide una prueba: **1d20 + tu puntuación en la habilidad relevante** ≥ dificultad. Si tienes ventaja, tiras 2d20 y te quedas el mejor.
+
+|                   | Valor | Uso típico |
+| ----------------- | :---: | ---------- |
+| **Alerta** | 3 | Notar cosas, detectar emboscadas |
+| **Comunicación** | 2 | Persuadir, intimidar, negociar |
+| **Manipulación** | 1 | Cerraduras, trampas, pilotar |
+| **Erudición** | 0 | Idiomas, leyendas, identificar |
+| **Subterfugio** | 0 | Sigilo, ocultarse, disfrazarse |
+| **Supervivencia** | 2 | Rastros, orientarse, forrajear |
+
+## Talentos
+
+- [[Constitución Demoníaca]] — +2 PV/nivel, ventaja vs veneno/enfermedad
+- [[Cuernos]] — Embestida 1d6 (1d8 con carga 6m+ y derribo FUE 11+)
+- [[Lucha Defensiva]] — +1 Atq y +1 DEF permanente
+- [[Guardia Firme]] — +2 DEF mientras no te muevas este asalto
+
+## Ataques
+
+> [!NOTE] Tiradas de ataque
+> Al atacar, primero hay que tirar 1d20 + Bonus (o 2d20 si tienes ventaja o desventaja). Si superas la defensa del enemigo (esto te lo dice el DJ), entonces tiras los dados de daño (que dependen del arma o ataque que utilices).
+
+| Nombre              | Bonus | Daño   | Usos |
+| ------------------- | :---: | :----: | :--: |
+| Hacha de Batalla    |  +4   | 1d8+2  |  ∞   |
+| Embestida (cuernos) |  +4   | 1d8+2  |  ∞ (1d8 solo con carga 6m+)  |
+| Daga                |  +4   | 1d4+2  |  ∞   |
+| Daga (lanzada)      |  +2   | 1d4+1  |  ∞   |
+
+## Equipo
+
+> [!NOTE] Carga
+> Puedes cargar tantos **bultos** como tu puntuación de FUE. Si te pasas → sobrecargado (desventaja en ataques y pruebas de movimiento).
+
+| Equipo              | Bultos |
+| ------------------- | :----: |
+| Hacha de Batalla    |   2    |
+| Daga ×2             |   1    |
+| Mochila             |   0    |
+| Raciones de viaje ×7 |  3.5  |
+| Vendas ×4           |   2    |
+| Cuerda (15m)        |   1    |
+| Yesca y pedernal    |  0.5   |
+| 6.750 ฿             |   0    |
+
+## Trasfondo
+
+> [!NOTE] Uso del trasfondo
+> Cuando una acción esté relacionada con tu trasfondo, ganas **+2** a la tirada. Si es muy relevante, el DJ puede darte **ventaja**.
+
+Último superviviente de un clan Oni exterminado por el Gobierno Mundial.
+
+## Notas
+
+- **Objetivo**: Encontrar un lugar donde los Oni puedan vivir sin ser temidos
+- **Concepto**: Muro inamovible. Se planta, levanta el hacha y dice "por aquí no pasáis". Estoico, observador, pocas palabras.
+- **Guardia Firme**: DEF 14 mientras no se mueva. Combinado con 29 PV, es extremadamente difícil de derribar.
+- **Cuernos**: Opener ideal — carga 6m, embiste (1d8+2 + derribo), luego se planta con Guardia Firme.
+
+## Glosario
+
+| Término | Significado |
+|---------|-------------|
+| mod. | Modificador (bonus derivado de un atributo) |
+| FUE, DES, CON, INT, SAB, CAR | Fuerza, Destreza, Constitución, Inteligencia, Sabiduría, Carisma |
+| DC | Dificultad (número que hay que igualar o superar) |
+| XdY | Tirar X dados de Y caras (ej: 2d6 = 2 dados de 6) |
+| Ins | Instintos (salvación para resistir efectos) |
+| Ventaja | Tira 2d20, quédate el mejor |
+| Desventaja | Tira 2d20, quédate el peor |
+| Acción libre | No gasta tu turno |
+| Asalto | Un turno de combate (~10 segundos) |
+| CaC | Cuerpo a cuerpo |
+| PV | Puntos de Vida |
+| DEF | Defensa |
