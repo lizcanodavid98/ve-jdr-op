@@ -150,9 +150,9 @@ Leyenda pirata de una era olvidada, mantenido vivo por su fruta.
 
 ## Bounty
 
-**฿???**
+**฿15.000.000**
 
-(probablemente tuvo una bounty enorme en su época, pero nadie lo recuerda ya.)
+Posesión de Fruta del Diablo tipo Zoan Mítica (modelo Dragón). Incendio de propiedad pública. Asociación con piratas buscados. Nota: el sujeto mide 20cm.
 
 ## Notas
 

@@ -121,11 +121,17 @@ ataques:
 > [!NOTE] Uso del trasfondo
 > Cuando una acción esté relacionada con tu trasfondo, ganas **+2** a la tirada. Si es muy relevante, el DJ puede darte **ventaja**.
 
-Cayó de Zou de cachorro al intentar volar por primera vez. Lo recogió un barco mercante y creció en el mar.
+Cartógrafo de reconocimiento del Ejército Revolucionario. Mapeaba posiciones marines desde el aire hasta que una misión salió mal y su célula fue desmantelada. Ahora vuela solo.
+
+## Bounty
+
+**฿12.000.000**
+
+Colaboración con el Ejército Revolucionario. Espionaje aéreo sobre instalaciones del Gobierno Mundial. Posesión de cartografía militar clasificada.
 
 ## Notas
 
-- **Objetivo**: Encontrar Zou — su hogar que se mueve
+- **Objetivo**: Encontrar a los supervivientes de su célula — o confirmar que no queda nadie
 - **Vuelo**: Mov 12 (vuelo) / Mov 9 (tierra). No puede volar con alas mojadas (~1 turno para secarse)
 
 ## Glosario
