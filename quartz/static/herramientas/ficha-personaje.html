@@ -307,6 +307,7 @@ body::after {
 .equipment-table {
   width: 100%;
   border-collapse: collapse;
+  table-layout: fixed;
 }
 
 .equipment-table th {
@@ -321,9 +322,19 @@ body::after {
 
 .equipment-table td {
   border-bottom: 1px dotted #8b5a2b;
-  padding: 1.5mm 1mm;
-  min-height: 5mm;
+  padding: 0 1mm;
   height: 5mm;
+  overflow: hidden;
+}
+
+.equipment-table td > span {
+  display: block;
+  height: 5mm;
+  line-height: 5mm;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 8pt;
 }
 
 .equipment-table .col-name { width: 55%; }

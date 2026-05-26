@@ -48,7 +48,7 @@ nombre: Talentos
 | [[Artes Marciales]] | Ataques sin arma 1d6, +1 Atq sin arma |
 | [[Estilo de Piernas]] | Patadas 1d8, no usa manos |
 | [[Emboscar]] | Ventaja Subterfugio, +1d6 a desprevenidos |
-| [[Puntería Letal]] | +2 daño proyectiles si no te mueves |
+| [[Puntería Letal]] | +2 Atq proyectiles si sacrificas tu movimiento |
 | [[Parada Maestra]] | DES 11+ para negar un ataque CaC |
 | [[Guardia Firme]] | +2 DEF mientras no te muevas este asalto |
 

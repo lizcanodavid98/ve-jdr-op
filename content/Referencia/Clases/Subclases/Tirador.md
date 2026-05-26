@@ -15,6 +15,6 @@ inspiración: Yasopp, Ben Beckman
 | Talento | Efecto |
 |---------|--------|
 | [[Lucha con Proyectiles]] | +1 Atq y +1 daño con armas a distancia |
-| [[Puntería Letal]] | +2 daño proyectiles si no te mueves |
+| [[Puntería Letal]] | +2 Atq proyectiles si sacrificas tu movimiento |
 
 **Inspiración:** Yasopp, Ben Beckman
