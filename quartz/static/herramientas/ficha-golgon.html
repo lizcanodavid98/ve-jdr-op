@@ -329,14 +329,19 @@ body::after {
 
 .equipment-table td {
   border-bottom: 1px dotted #8b5a2b;
-  padding: 1.5mm 1mm;
+  padding: 0 1mm;
   height: 5mm;
-  max-height: 5mm;
+  overflow: hidden;
+}
+
+.equipment-table td > span {
+  display: block;
+  height: 5mm;
+  line-height: 5mm;
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
   font-size: 8pt;
-  line-height: 1;
 }
 
 .equipment-table .col-name { width: 55%; }
@@ -574,22 +579,22 @@ body::after {
           </tr>
         </thead>
         <tbody>
-          <tr><td>Daga</td><td>0.5</td><td></td></tr>
-          <tr><td>Utensilios de cocina</td><td>2</td><td>Oficio</td></tr>
-          <tr><td>Mochila</td><td>0</td><td></td></tr>
-          <tr><td>Raciones de viaje ×7</td><td>3.5</td><td></td></tr>
-          <tr><td>Vendas ×4</td><td>2</td><td></td></tr>
-          <tr><td>Botella de whisky ×2</td><td>1</td><td></td></tr>
-          <tr><td>Botella de ron ×2</td><td>1</td><td></td></tr>
-          <tr><td>Botella de sake ×2</td><td>1</td><td></td></tr>
-          <tr><td>Absenta ×1</td><td>0.5</td><td></td></tr>
-          <tr><td>Barril pequeño de cerveza</td><td>2</td><td></td></tr>
-          <tr><td>Yesca y pedernal</td><td>0.5</td><td></td></tr>
-          <tr><td></td><td></td><td></td></tr>
-          <tr><td></td><td></td><td></td></tr>
-          <tr><td></td><td></td><td></td></tr>
-          <tr><td></td><td></td><td></td></tr>
-          <tr><td></td><td></td><td></td></tr>
+          <tr><td><span>Daga</span></td><td><span>0.5</span></td><td><span></span></td></tr>
+          <tr><td><span>Utensilios de cocina</span></td><td><span>2</span></td><td><span>Oficio</span></td></tr>
+          <tr><td><span>Mochila</span></td><td><span>0</span></td><td><span></span></td></tr>
+          <tr><td><span>Raciones de viaje ×7</span></td><td><span>3.5</span></td><td><span></span></td></tr>
+          <tr><td><span>Vendas ×4</span></td><td><span>2</span></td><td><span></span></td></tr>
+          <tr><td><span>Botella de whisky ×2</span></td><td><span>1</span></td><td><span></span></td></tr>
+          <tr><td><span>Botella de ron ×2</span></td><td><span>1</span></td><td><span></span></td></tr>
+          <tr><td><span>Botella de sake ×2</span></td><td><span>1</span></td><td><span></span></td></tr>
+          <tr><td><span>Absenta ×1</span></td><td><span>0.5</span></td><td><span></span></td></tr>
+          <tr><td><span>Barril pequeño de cerveza</span></td><td><span>2</span></td><td><span></span></td></tr>
+          <tr><td><span>Yesca y pedernal</span></td><td><span>0.5</span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
         </tbody>
       </table>
       <div style="margin-top: 2mm; display: flex; justify-content: space-between; align-items: center;">
