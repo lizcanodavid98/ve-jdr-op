@@ -414,6 +414,15 @@ body {
     print-color-adjust: exact;
   }
 }
+
+<style>
+.cs-h2 { font-family: 'Pirata One', cursive; font-size: 13pt; color: #4a2c17; border-bottom: 1.5px solid #8b5a2b; padding-bottom: 1mm; margin: 3mm 0 2mm; }
+.cs-h3 { font-family: 'Pirata One', cursive; font-size: 11pt; color: #4a2c17; margin: 2mm 0 1mm; }
+.cs-table { width: 100%; border-collapse: collapse; font-size: 8pt; margin-bottom: 3mm; table-layout: fixed; }
+.cs-table th { font-size: 7pt; text-transform: uppercase; color: #8b5a2b; text-align: left; border-bottom: 1.5px solid #8b5a2b; padding: 1mm; }
+.cs-table td { border-bottom: 1px dotted #8b5a2b; padding: 1mm; overflow: hidden; text-overflow: ellipsis; }
+.cs-bullet { margin: 1mm 0; font-size: 8.5pt; }
+</style>
 </style>
 </head>
 <body>
@@ -628,6 +637,16 @@ body {
 <!-- WANTED POSTER -->
 <div style="page-break-before: always; width: 210mm; height: 297mm; display: flex; align-items: center; justify-content: center; background: #f4e8c1;">
   <img src="../Pictures/wanted-poster-golgon.png" style="max-width: 190mm; max-height: 280mm; object-fit: contain;">
+</div>
+
+
+<!-- CHEAT SHEET -->
+<div style="page-break-before: always; width: 210mm; height: 297mm; background: #f4e8c1; position: relative; overflow: hidden;">
+  <div style="position: absolute; inset: 4mm; border: 2px solid #8b5a2b; border-radius: 2px; pointer-events: none; z-index: 3;"></div>
+  <div style="position: relative; z-index: 2; padding: 8mm 10mm 6mm; font-family: 'IM Fell English', serif; font-size: 9pt; color: #1a1a1a;">
+    <div style="font-family: 'Pirata One', cursive; font-size: 20pt; color: #4a2c17; border-bottom: 3px double #8b5a2b; padding-bottom: 2mm; margin-bottom: 4mm;">Golgon — Referencia Rápida</div>
+<h2 class="cs-h2">Ataques</h2><table class="cs-table"><thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th><th>Usos</th></tr></thead><tbody><tr><td>Chupitazo Ardiente</td><td>+0</td><td>1d4</td><td>Gratis (requiere alcohol)</td></tr><tr><td>Garras (forma híbrida)</td><td>+2</td><td>1d6+3</td><td>∞ (solo transformado)</td></tr><tr><td>Mordisco (forma completa)</td><td>+3</td><td>1d8+3</td><td>∞ (solo transformado)</td></tr><tr><td>Carga (forma completa)</td><td>+3</td><td>1d6+3</td><td>∞ (empuja 3m, solo transf)</td></tr><tr><td>Daga</td><td>+1</td><td>1d4+1</td><td>∞</td></tr></tbody></table><h2 class="cs-h2">Técnicas de Fruta (Ryu Ryu no Mi — Modelo Fafnir)</h2><table class="cs-table"><thead><tr><th>Técnica</th><th>Coste</th><th>Daño</th><th>Efecto</th><th>Aclaración</th></tr></thead><tbody><tr><td><b>Forma híbrida<b></td><td>2 Pod</td><td>-</td><td>+2 FUE / +1 DEF / +5 PV temp / Nuevo ataque: garras (1d6+1 + mod. FUE) / Sin vuelo.  / Dura todo el combate</td><td>Mod. FUE pasa de +1 a +2 / DEF pasa de 10 a 11 / Ganas 5 Puntos de Vida temporales (hasta que acabe el combate)</td></tr><tr><td><b>Forma completa<b></td><td>4 Pod</td><td>-</td><td>+4 FUE / +2 DEF / +10 PV temp / Nuevo ataque: mordisco (1d8+3) / Nuevo ataque: carga (1d6+3, empuja 3m) / Vuelo Mov 12.  / Dura todo el combate</td><td>Mod. FUE pasa de +1 a +3 / DEF pasa de 10 a 12 / Ganas 10 Puntos de Vida temporales (hasta que acabe el combate)</td></tr><tr><td><b>Chupitazo ardiente<b></td><td>Gratis</td><td>1d4 fuego</td><td>Proyectil (10m). Requiere alcohol. Ins CON 12+ o Quemado</td><td>Enemigo tiene que superar prueba de CONSTITUCIÓN 12+ o queda Quemado (1d4 fuego al inicio de su turno, 1 asalto)</td></tr><tr><td><b>Escamas ardientes<b></td><td>1 Pod</td><td>1d4 fuego</td><td>Reacción: quien le ataque CaC recibe 1d4 fuego. Dura 1 asalto. Solo transformado</td><td>Es una reacción (se puede usar cuando te atacan Cuerpo a Cuerpo). Solo se puede usar en Forma Híbrida o Completa</td></tr><tr><td><b>Aliento mañanero<b></td><td>2 Pod</td><td>2d6 fuego</td><td>Cono 6m. Ins DES 12+ para mitad. Luego Ins CON 12+ o Quemado</td><td>Enemigos tienen que superar prueba de DESTREZA 12+ (mitad daño si superan). Luego prueba de CONSTITUCIÓN 12+ o Quemado</td></tr><tr><td><b>Eructo infernal<b></td><td>3 Pod</td><td>3d6 fuego</td><td>Bola 15m, área 6m. Ins DES 15+ para mitad. Luego Ins CON 12+ o Quemado. Solo transformado</td><td>Enemigos tienen que superar prueba de DESTREZA 15+ (mitad daño si superan). Luego prueba de CONSTITUCIÓN 12+ o Quemado. Solo se puede usar en forma híbrida o completa</td></tr></tbody></table><h3 class="cs-h3">Pasivos</h3><div class="cs-bullet">• <b>Inmune al fuego</b> (propio y ajeno)</div><div class="cs-bullet">• <b>Longevidad</b>: la fruta lo mantiene vivo indefinidamente</div>
+  </div>
 </div>
 
 </body>
