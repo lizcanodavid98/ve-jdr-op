@@ -14,7 +14,18 @@
   <!-- Background -->
   <rect width="900" height="900" fill="#3d6b35"/>
 
+  <!-- Arena walls (border) -->
+  <rect x="0" y="0" width="900" height="900" fill="none" stroke="#4a3728" stroke-width="16" rx="6"/>
+  <rect x="0" y="0" width="900" height="900" fill="none" stroke="#6b5030" stroke-width="8" rx="6"/>
+
   <!-- Grid reference (45m = 900px, 1m = 20px) -->
+  <!-- Grid lines every 3m (60px) -->
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#fff" stroke-width="0.5" opacity="0.15"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="900" fill="url(#grid)"/>
 
   <!-- River (horizontal, center) -->
   <rect x="0" y="390" width="900" height="120" fill="#2980b9" opacity="0.8"/>
@@ -165,6 +176,33 @@
   <rect x="660" y="560" width="6" height="30" fill="#5d4e37" rx="1"/>
   <rect x="570" y="650" width="40" height="6" fill="#5d4e37" rx="1"/>
 
+  <!-- ============ CORREDOR CENTRAL — MERCADO/BAZAR ============ -->
+  <!-- North market (between base roja and plaza) -->
+  <rect x="390" y="140" width="120" height="240" fill="#a89070" opacity="0.15" rx="3"/>
+  <text x="450" y="160" text-anchor="middle" fill="#ffd" font-size="10" font-weight="bold" opacity="0.7">MERCADO</text>
+  <!-- Market stalls (toldos/mesas) — sparse -->
+  <rect x="410" y="190" width="30" height="20" fill="#c0392b" opacity="0.5" rx="2"/>
+  <rect x="410" y="210" width="30" height="4" fill="#5d4e37"/>
+  <rect x="460" y="250" width="25" height="20" fill="#e67e22" opacity="0.5" rx="2"/>
+  <rect x="460" y="270" width="25" height="4" fill="#5d4e37"/>
+  <rect x="400" y="320" width="28" height="20" fill="#8e44ad" opacity="0.4" rx="2"/>
+  <rect x="400" y="340" width="28" height="4" fill="#5d4e37"/>
+  <rect x="470" y="340" width="25" height="18" fill="#27ae60" opacity="0.4" rx="2"/>
+  <rect x="470" y="358" width="25" height="4" fill="#5d4e37"/>
+
+  <!-- South market (between plaza and base azul) -->
+  <rect x="390" y="520" width="120" height="240" fill="#a89070" opacity="0.15" rx="3"/>
+  <text x="450" y="540" text-anchor="middle" fill="#ffd" font-size="10" font-weight="bold" opacity="0.7">MERCADO</text>
+  <!-- Market stalls — sparse -->
+  <rect x="420" y="560" width="30" height="20" fill="#2980b9" opacity="0.5" rx="2"/>
+  <rect x="420" y="580" width="30" height="4" fill="#5d4e37"/>
+  <rect x="460" y="620" width="25" height="20" fill="#e74c3c" opacity="0.4" rx="2"/>
+  <rect x="460" y="640" width="25" height="4" fill="#5d4e37"/>
+  <rect x="405" y="680" width="28" height="20" fill="#f39c12" opacity="0.4" rx="2"/>
+  <rect x="405" y="700" width="28" height="4" fill="#5d4e37"/>
+  <rect x="470" y="720" width="25" height="18" fill="#1abc9c" opacity="0.4" rx="2"/>
+  <rect x="470" y="738" width="25" height="4" fill="#5d4e37"/>
+
   <!-- Plaza central (center of map, over the river) -->
   <rect x="370" y="390" width="160" height="120" fill="#d4a960" opacity="0.7" stroke="#a0522d" stroke-width="2" rx="5"/>
   <text x="450" y="453" text-anchor="middle" fill="#5d3a1a" font-size="13" font-weight="bold">PLAZA</text>
@@ -197,16 +235,17 @@
   <text x="820" y="270" text-anchor="middle" fill="#ffd" font-size="12" font-weight="bold" transform="rotate(-90,820,270)">LANE ESTE</text>
 
   <!-- Scale -->
-  <line x1="30" y1="870" x2="230" y2="870" stroke="#fff" stroke-width="2"/>
+  <line x1="30" y1="870" x2="90" y2="870" stroke="#fff" stroke-width="2"/>
   <line x1="30" y1="865" x2="30" y2="875" stroke="#fff" stroke-width="2"/>
-  <line x1="230" y1="865" x2="230" y2="875" stroke="#fff" stroke-width="2"/>
-  <text x="130" y="863" text-anchor="middle" fill="#fff" font-size="11">10m</text>
+  <line x1="90" y1="865" x2="90" y2="875" stroke="#fff" stroke-width="2"/>
+  <text x="60" y="863" text-anchor="middle" fill="#fff" font-size="10">3m</text>
+  <text x="60" y="885" text-anchor="middle" fill="#fff" font-size="9" opacity="0.6">(1 cuadro = 3m)</text>
 
-  <!-- Decorative flags -->
-  <polygon points="15,15 15,40 30,28" fill="#e74c3c" opacity="0.8"/>
-  <line x1="15" y1="10" x2="15" y2="45" stroke="#fff" stroke-width="1.5"/>
-  <polygon points="885,860 885,885 870,873" fill="#3498db" opacity="0.8"/>
-  <line x1="885" y1="855" x2="885" y2="890" stroke="#fff" stroke-width="1.5"/>
+  <!-- Decorative flags (at bases) -->
+  <polygon points="355,5 355,30 370,18" fill="#e74c3c" opacity="0.8"/>
+  <line x1="355" y1="0" x2="355" y2="35" stroke="#fff" stroke-width="1.5"/>
+  <polygon points="545,885 545,860 530,873" fill="#3498db" opacity="0.8"/>
+  <line x1="545" y1="855" x2="545" y2="895" stroke="#fff" stroke-width="1.5"/>
 
   <!-- Title -->
   <text x="450" y="30" text-anchor="middle" fill="#ffd700" font-size="20" font-weight="bold">⚔️ JUEGOS PIRATAS — Mapa de Arena ⚔️</text>
