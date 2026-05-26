@@ -26,8 +26,9 @@ Bienvenido a la referencia del juego de rol **Vieja Escuela** (VE), ambientado e
 - [[Flora]] — Maria S.
 - [[Golgon]] — Espar
 - [[Horu el Búho]] — (pendiente)
+- [[Kai]] — (pendiente)
 - [[Kajiro]] — Madri
-- [[Muisu D Ao]] — David
+- [[Muisu D Ao]] — (pendiente)
 - [[Nereïda]] — Laura
 - [[Shinobu]] — Marta
 - [[Zanki]] — (pendiente)

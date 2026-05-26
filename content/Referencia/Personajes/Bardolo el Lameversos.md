@@ -149,7 +149,22 @@ Recargar = 1 turno (10 min) o 1 asalto en combate (gasta turno entero). Capacida
 
 **Otros alcoholes**: Cualquier cosa que lleve alcohol sirve como combustible y recargan 3 cargas igualmente, pero el siguiente disparo del cañón sónico tiene un efecto secundario impredecible (solo la primera vez tras recargar). Bardolo no sabe qué efecto tendrá un alcohol nuevo hasta que lo prueba. Una vez descubierto, puede elegir usarlo a propósito.
 
-> ⚠️ Tabla de efectos: a merced del DJ.
+> ⚠️ Solo el **primer disparo** tras recargar con un alcohol especial aplica el efecto. Los siguientes disparos de esa carga funcionan normal.
+
+| Bebida          | Efecto sonoro | Efecto del cañón sónico                                                           |
+| --------------- | ------------- | --------------------------------------------------------------------------------- |
+| Sake/ron        | Normal | Normal (sin efecto extra)                                                         |
+| Whisky          | Grito de guerra | 1d6+1 daño + el siguiente ataque de un aliado tiene +1d4 daño               |
+| Aguardiente     | Alarido ardiente | 1d6+1 daño + Ins CON 12+ o [[Quemado]]                                        |
+| Hidromiel       | Balada reconfortante | No ataca. 1 aliado a la vista: cura 1d6 PV                          |
+| Piña colada     | Voz dulce de niña | 1d6+1 daño. Todos a 10m (aliados incluidos): [[Aletargado]] 1 asalto       |
+| Cerveza barata  | Eructo amplificado | +1d4 daño extra pero Bardolo queda [[Aturdido]] 1 asalto            |
+| Vino tinto      | Tono melancólico | 1d6+1 daño. Objetivo: [[Deprimido]]                                         |
+| Absenta         | Distorsión psicodélica | 1d6+1 daño. Todos a 6m (aliados incluidos): Ins SAB 11+ o [[Confuso]] |
+| Vodka           | Himno de la URSS | 1d6+1 daño + Ins CON 11+ o [[Frenado]]                                      |
+| Ginebra         | Música clásica | 1d6+1 daño + 1 aliado a la vista: +1 DEF durante 2 asaltos                    |
+| Perfume/colonia | Chillido agudo | No ataca. 1d4 daño en área 6m (aliados incluidos), sin tirada de ataque     |
+| Vinagre         | — | No ataca. El cañón se atasca. No funciona este combate. Manipulación 11+ para arreglar |
 
 ## Glosario
 

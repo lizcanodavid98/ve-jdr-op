@@ -1,7 +1,7 @@
 ---
 tipo: personaje
 nombre: Muisu D Ao
-jugador: David
+jugador: (pendiente)
 raza: Humano
 clase: Luchador/Usuario de Fruta
 nivel: 3
@@ -16,18 +16,18 @@ pvActual: 20
 defensa: 12
 movimiento: 12
 ataques:
-  - nombre: "Puñetazo"
+  - nombre: Puñetazo
     bonus: 3
-    daño: "1d6+2"
-  - nombre: "Daga"
+    daño: 1d6+2
+  - nombre: Daga
     bonus: 2
-    daño: "1d4+2"
-  - nombre: "Daga (lanzada)"
+    daño: 1d4+2
+  - nombre: Daga (lanzada)
     bonus: 2
-    daño: "1d4+2"
-  - nombre: "Golpe Acelerado"
+    daño: 1d4+2
+  - nombre: Golpe Acelerado
     bonus: 3
-    daño: "2d6+2"
+    daño: 2d6+2
     usos: 4
 ---
 
@@ -35,7 +35,7 @@ ataques:
 
 ![[Pictures/muisu d ao.png]]
 
-> **Jugador:** David
+> **Jugador:** (pendiente)
 > **Rol:** Luchador CaC rápido / debuffer
 
 ## Ficha de Personaje
