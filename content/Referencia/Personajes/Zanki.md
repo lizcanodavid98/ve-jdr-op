@@ -130,12 +130,16 @@ ataques:
 
 Último superviviente de un clan Oni exterminado por el Gobierno Mundial.
 
+## Bounty
+
+**฿12.000.000**
+
+Superviviente de un clan Oni proscrito. Resistencia armada contra fuerzas del Gobierno Mundial. Múltiples enfrentamientos con marines en islas del Grand Line.
+
 ## Notas
 
 - **Objetivo**: Encontrar un lugar donde los Oni puedan vivir sin ser temidos
 - **Concepto**: Muro inamovible. Se planta, levanta el hacha y dice "por aquí no pasáis". Estoico, observador, pocas palabras.
-- **Guardia Firme**: DEF 14 mientras no se mueva. Combinado con 29 PV, es extremadamente difícil de derribar.
-- **Cuernos**: Opener ideal — carga 6m, embiste (1d8+2 + derribo), luego se planta con Guardia Firme.
 
 ## Glosario
 
