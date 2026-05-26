@@ -21,9 +21,9 @@ nombre: Clases
 
 ## Clases detalladas
 
-- [[Luchador]] — Combatiente directo, todas las armas y armaduras (DA: d8)
-- [[Usuario de Fruta]] — Poderes sobrenaturales, frágil (DA: d4)
-- [[Especialista]] — Habilidades de tripulación, versátil (DA: d6)
+- [[Luchador]] — Combatiente directo, todas las armas y armaduras (DA: d10)
+- [[Usuario de Fruta]] — Poderes sobrenaturales, frágil (DA: d6)
+- [[Especialista]] — Habilidades de tripulación, versátil (DA: d8)
 
 ---
 
