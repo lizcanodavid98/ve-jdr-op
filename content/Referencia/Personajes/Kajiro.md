@@ -29,6 +29,8 @@ ataques:
 
 # 🏴‍☠️ Kajiro
 
+![[Pictures/kajiro.png]]
+
 > **Jugador:** Madri
 > **Rol:** Luchador CaC de daño puro (espadachín)
 

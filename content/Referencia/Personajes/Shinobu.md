@@ -29,6 +29,8 @@ ataques:
 
 # 🏴‍☠️ Shinobu
 
+![[Pictures/shinobu.png]]
+
 > **Jugadora:** Marta
 > **Rol:** Asesina sigilosa / envenenadora
 

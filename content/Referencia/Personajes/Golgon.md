@@ -30,6 +30,8 @@ ataques:
 
 # 🏴‍☠️ Golgon
 
+![[Pictures/golgon.png]]
+
 > **Jugador:** Espar
 > **Rol:** Cocinero / luchador CaC (transformación) y apoyo de fuego
 

@@ -33,6 +33,8 @@ ataques:
 
 # 🏴‍☠️ Muisu D Ao
 
+![[Pictures/muisu d ao.png]]
+
 > **Jugador:** David
 > **Rol:** Luchador CaC rápido / debuffer
 

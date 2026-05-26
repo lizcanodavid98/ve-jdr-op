@@ -29,6 +29,8 @@ ataques:
 
 # 🏴‍☠️ Bardolo el Lameversos
 
+![[Pictures/bardolo.png]]
+
 > **Jugador:** Benito
 > **Rol:** Músico / soporte (inspiraciones y cañón sónico)
 

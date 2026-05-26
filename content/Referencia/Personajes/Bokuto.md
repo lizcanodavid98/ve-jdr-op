@@ -30,6 +30,8 @@ ataques:
 
 # 🏴‍☠️ Bokuto
 
+![[Pictures/bokuto.png]]
+
 > **Jugador:** Rivas
 > **Rol:** Protector de equipo / daño condicional (combos de voleibol)
 
