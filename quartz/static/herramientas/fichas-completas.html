@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Fichas de Personaje — VE JDR</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=IM+Fell+English:ital@0;1&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+@page { size: A4; margin: 0; }
+
+body {
+  font-family: 'IM Fell English', serif;
+  font-size: 10pt;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+  background: #f4e8c1;
+}
+
+.page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse at 20% 50%, rgba(139, 90, 43, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(139, 90, 43, 0.06) 0%, transparent 40%),
+    radial-gradient(ellipse at 50% 80%, rgba(101, 67, 33, 0.05) 0%, transparent 45%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.page::after {
+  content: '';
+  position: absolute;
+  inset: 4mm;
+  border: 2px solid #8b5a2b;
+  border-radius: 2px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.sheet {
+  position: relative;
+  z-index: 2;
+  padding: 8mm 10mm 6mm;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px double #8b5a2b;
+  padding-bottom: 3mm;
+  margin-bottom: 4mm;
+}
+
+.header-left { flex: 1; }
+
+.title {
+  font-family: 'Pirata One', cursive;
+  font-size: 28pt;
+  color: #4a2c17;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 0 rgba(139, 90, 43, 0.3);
+}
+
+.subtitle {
+  font-size: 8pt;
+  color: #8b5a2b;
+  font-style: italic;
+  margin-top: 1mm;
+}
+
+.bounty-box {
+  text-align: center;
+  border: 2px solid #8b5a2b;
+  padding: 2mm 4mm;
+  background: rgba(255, 248, 220, 0.6);
+  min-width: 85mm;
+}
+
+.bounty-label {
+  font-family: 'Pirata One', cursive;
+  font-size: 9pt;
+  color: #8b5a2b;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.bounty-value {
+  font-family: 'Pirata One', cursive;
+  font-size: 16pt;
+  color: #4a2c17;
+  margin-top: 1mm;
+}
+
+.identity {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 0.8fr;
+  gap: 3mm;
+  margin-bottom: 4mm;
+}
+
+.field { display: flex; flex-direction: column; }
+
+.field-label {
+  font-size: 7pt;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8b5a2b;
+  font-weight: bold;
+  margin-bottom: 0.5mm;
+}
+
+.field-value {
+  border-bottom: 1px solid #8b5a2b;
+  min-height: 6mm;
+  padding: 1mm 0;
+  font-size: 10pt;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm;
+  margin-bottom: 3mm;
+}
+
+.section { margin-bottom: 3mm; }
+
+.section-title {
+  font-family: 'Pirata One', cursive;
+  font-size: 12pt;
+  color: #4a2c17;
+  border-bottom: 1.5px solid #8b5a2b;
+  padding-bottom: 1mm;
+  margin-bottom: 2mm;
+}
+
+.attributes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2mm;
+}
+
+.attr-box {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 2mm;
+  border: 1.5px solid #8b5a2b;
+  padding: 1.5mm 2mm;
+  background: rgba(255, 248, 220, 0.4);
+}
+
+.attr-name {
+  font-family: 'Pirata One', cursive;
+  font-size: 12pt;
+  color: #4a2c17;
+  min-width: 12mm;
+}
+
+.attr-score {
+  width: 10mm;
+  height: 8mm;
+  border: 1px solid #8b5a2b;
+  text-align: center;
+  background: white;
+  line-height: 8mm;
+  font-size: 11pt;
+  font-weight: bold;
+}
+
+.attr-mod {
+  width: 8mm;
+  height: 8mm;
+  border: 1px solid #8b5a2b;
+  border-radius: 50%;
+  text-align: center;
+  background: white;
+  font-size: 9pt;
+  line-height: 8mm;
+}
+
+.combat-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr 1fr;
+  gap: 2mm;
+}
+
+.stat-box {
+  text-align: center;
+  border: 1.5px solid #8b5a2b;
+  padding: 1.5mm;
+  background: rgba(255, 248, 220, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-label {
+  font-size: 9pt;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8b5a2b;
+  font-weight: bold;
+}
+
+.stat-value {
+  font-family: 'Pirata One', cursive;
+  font-size: 14pt;
+  color: #4a2c17;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2mm;
+}
+
+.skill-row {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+  border: 1px solid #8b5a2b;
+  padding: 1.5mm 2mm;
+  background: rgba(255, 248, 220, 0.3);
+}
+
+.skill-name {
+  font-size: 10pt;
+  flex: 1;
+  color: #4a2c17;
+  font-weight: bold;
+}
+
+.skill-score {
+  width: 8mm;
+  height: 6mm;
+  border: 1px solid #8b5a2b;
+  text-align: center;
+  background: white;
+  line-height: 6mm;
+  font-size: 10pt;
+}
+
+.talents-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2mm;
+}
+
+.talent-slot {
+  border: 1px solid #8b5a2b;
+  padding: 2mm;
+  min-height: 8mm;
+  background: rgba(255, 248, 220, 0.3);
+  font-size: 8pt;
+}
+
+.attacks-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9pt;
+}
+
+.attacks-table th {
+  font-size: 7pt;
+  text-transform: uppercase;
+  color: #8b5a2b;
+  text-align: left;
+  border-bottom: 1.5px solid #8b5a2b;
+  padding: 1mm;
+}
+
+.attacks-table td {
+  border-bottom: 1px dotted #8b5a2b;
+  padding: 1.5mm 1mm;
+}
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm;
+}
+
+.notes-area {
+  border: 1px solid #8b5a2b;
+  min-height: 15mm;
+  padding: 2mm;
+  background: rgba(255, 248, 220, 0.3);
+  font-size: 8pt;
+}
+
+/* WANTED POSTER PAGE */
+.wanted-page {
+  width: 210mm;
+  height: 297mm;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+  background: #f4e8c1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wanted-page img {
+  max-width: 190mm;
+  max-height: 280mm;
+  object-fit: contain;
+}
+
+@media print {
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page, .wanted-page { page-break-after: always; }
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿15.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Golgon</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Tontatta</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Usuario de Fruta (Zoan Mítica)</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">9</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">8</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">7</div><div class="attr-mod">0</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">15</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">10</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+0</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+2</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">6</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">15</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">2</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">2</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Tamaño Diminuto</div>
+      <div class="talent-slot">Fuerza Insólita</div>
+      <div class="talent-slot">Fruta Zoan Mítica (Ryu Ryu — Fafnir)</div>
+      <div class="talent-slot">Cocina</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Chupitazo Ardiente</td><td>+0</td><td>1d4</td></tr>
+        <tr><td>Garras (híbrida)</td><td>+2</td><td>1d6+3</td></tr>
+        <tr><td>Daga</td><td>+1</td><td>1d4+1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Leyenda pirata de una era olvidada, mantenido vivo por su fruta.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-golgon.png" alt="Wanted Poster - Golgon">
+</div>
+
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿12.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Horu el Búho</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Mink</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Especialista 2 / Luchador 1</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">11</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">9</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">9</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">7</div><div class="attr-mod">0</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">20</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">12</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+0</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+2</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">—</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">12</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">4</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Electro</div>
+      <div class="talent-slot">Forma Sulong</div>
+      <div class="talent-slot">Cartografía</div>
+      <div class="talent-slot">Sentidos Agudos</div>
+      <div class="talent-slot">Estilo de Piernas</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Patada (picado)</td><td>+2</td><td>1d8+2</td></tr>
+        <tr><td>Picotazo</td><td>+2</td><td>1d4+2</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Cartógrafo del Ejército Revolucionario. Mapeaba posiciones marines desde el aire.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-horu.png" alt="Wanted Poster - Horu el Búho">
+</div>
+
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿15.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Shinobu</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Humano</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Luchador 1 / Especialista 2</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">7</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">8</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">9</div><div class="attr-mod">0</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">26</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">12</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+0</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+3</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">—</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">12</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">2</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">1</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Emboscar</div>
+      <div class="talent-slot">Adaptable</div>
+      <div class="talent-slot">Lucha con Espada</div>
+      <div class="talent-slot">Toxicología</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Espada Aguijón</td><td>+3</td><td>1d6+3</td></tr>
+        <tr><td>Daga</td><td>+2</td><td>1d4+2</td></tr>
+        <tr><td>Daga (lanzada)</td><td>+2</td><td>1d4+2</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Asesina a sueldo que se cansó de matar por encargo.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-shinobu.png" alt="Wanted Poster - Shinobu">
+</div>
+
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿18.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Kajiro</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Mink</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Luchador (Espadachín)</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">7</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">9</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">8</div><div class="attr-mod">0</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">22</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">11</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+1</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+3</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">—</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">12</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">2</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">2</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Electro</div>
+      <div class="talent-slot">Forma Sulong</div>
+      <div class="talent-slot">Lucha a Dos Manos</div>
+      <div class="talent-slot">Sentidos Agudos</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Nodachi</td><td>+4</td><td>1d10+3</td></tr>
+        <tr><td>Daga</td><td>+3</td><td>1d4+2</td></tr>
+        <tr><td>Daga (lanzada)</td><td>+2</td><td>1d4+1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Ronin mink que busca al espadachín que mató a su maestro.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-kajiro.png" alt="Wanted Poster - Kajiro">
+</div>
+
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿10.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Bardolo el Lameversos</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Cyborg</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Especialista (Músico)</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">7</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">8</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">9</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">18</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">12</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+1</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+2</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">—</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">12</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">0</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Cuerpo Modificado (cañón sónico)</div>
+      <div class="talent-slot">Dependencia de Combustible</div>
+      <div class="talent-slot">Música (3 insp.)</div>
+      <div class="talent-slot">Voluntad de Hierro</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Cañón Sónico</td><td>+2</td><td>1d6+1</td></tr>
+        <tr><td>Daga</td><td>+1</td><td>1d4</td></tr>
+        <tr><td>Daga (lanzada)</td><td>+2</td><td>1d4+1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Músico callejero convertido en cyborg tras un accidente.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-bardolo.png" alt="Wanted Poster - Bardolo el Lameversos">
+</div>
+
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿20.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Muisu D Ao</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Humano</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Luchador 1 / UdF 2</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">11</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">9</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">10</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">6</div><div class="attr-mod">-1</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">20</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">12</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+0</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+3</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">4</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">12</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">2</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">2</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Acróbata</div>
+      <div class="talent-slot">Adaptable</div>
+      <div class="talent-slot">Artes Marciales</div>
+      <div class="talent-slot">Emboscar</div>
+      <div class="talent-slot">Fruta Paramecia (Soku Soku)</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Puñetazo</td><td>+3</td><td>1d6+2</td></tr>
+        <tr><td>Golpe Acelerado</td><td>+3</td><td>2d6+2</td></tr>
+        <tr><td>Daga</td><td>+2</td><td>1d4+2</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Luchador callejero con la voluntad de la D.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-muisu.png" alt="Wanted Poster - Muisu D Ao">
+</div>
+
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿12.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Bokuto</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Humano</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Usuario de Fruta (Paramecia)</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">7</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">8</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">11</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">10</div><div class="attr-mod">0</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">15</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">12</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+0</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+3</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">6</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">15</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">2</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">1</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Acróbata</div>
+      <div class="talent-slot">Adaptable</div>
+      <div class="talent-slot">Fruta Paramecia (Bōru Bōru)</div>
+      <div class="talent-slot">Velocidad Extrema</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Killer Serve</td><td>+2</td><td>1d8</td></tr>
+        <tr><td>Remate</td><td>+2</td><td>1d8</td></tr>
+        <tr><td>Daga</td><td>+0</td><td>1d4</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Jugador de voleibol obsesionado con ser el mejor rematador del mundo.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-bokuto.png" alt="Wanted Poster - Bokuto">
+</div>
+
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿8.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Flora</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Humano</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Usuario de Fruta (Paramecia)</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">6</div><div class="attr-mod">-1</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">9</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">9</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">15</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">11</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+0</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+3</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">6</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">12</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">2</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">2</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">1</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Voz de la Naturaleza</div>
+      <div class="talent-slot">Adaptable</div>
+      <div class="talent-slot">Fruta Paramecia (Shoku Shoku)</div>
+      <div class="talent-slot">Medicina</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Latigazo de Liana</td><td>+0</td><td>1d6+1</td></tr>
+        <tr><td>Bastón</td><td>+0</td><td>1d6</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Herborista y médica que comió una fruta por accidente.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-flora.png" alt="Wanted Poster - Flora">
+</div>
+
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿16.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Chancho</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Tontatta</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Luchador (Demoledor)</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">6</div><div class="attr-mod">-1</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">8</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">10</div><div class="attr-mod">0</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">26</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">11</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+1</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+3</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">—</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">15</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">2</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">2</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Tamaño Diminuto</div>
+      <div class="talent-slot">Fuerza Insólita</div>
+      <div class="talent-slot">Lucha a Dos Manos</div>
+      <div class="talent-slot">Ataques Múltiples</div>
+      <div class="talent-slot">Flauta Terrorífica</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Hacha de Batalla (2m)</td><td>+4</td><td>1d8+3</td></tr>
+        <tr><td>Daga</td><td>+3</td><td>1d4+2</td></tr>
+        <tr><td>Daga (lanzada)</td><td>+2</td><td>1d4+1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Guerrero tontatta peruano que busca gloria en combate.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-chancho.png" alt="Wanted Poster - Chancho">
+</div>
+
+
+<div class="page">
+<div class="sheet">
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿9.000.000</div>
+    </div>
+  </div>
+
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Nereïda</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Tritón</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Especialista (Música)</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box"><span class="attr-name">FUE</span><div class="attr-score">6</div><div class="attr-mod">-1</div></div>
+        <div class="attr-box"><span class="attr-name">INT</span><div class="attr-score">8</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">DES</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">SAB</span><div class="attr-score">15</div><div class="attr-mod">+1</div></div>
+        <div class="attr-box"><span class="attr-name">CON</span><div class="attr-score">10</div><div class="attr-mod">0</div></div>
+        <div class="attr-box"><span class="attr-name">CAR</span><div class="attr-score">18</div><div class="attr-mod">+2</div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box"><div class="stat-label">PV</div><div class="stat-value">18</div></div>
+        <div class="stat-box"><div class="stat-label">DEF</div><div class="stat-value">11</div></div>
+        <div class="stat-box"><div class="stat-label">Atq</div><div class="stat-value">+1</div></div>
+        <div class="stat-box"><div class="stat-label">Ins</div><div class="stat-value">+2</div></div>
+        <div class="stat-box"><div class="stat-label">Pod</div><div class="stat-value">—</div></div>
+        <div class="stat-box"><div class="stat-label">Mov</div><div class="stat-value">12</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row"><span class="skill-name">Alerta</span><div class="skill-score">1</div></div>
+      <div class="skill-row"><span class="skill-name">Comunicación</span><div class="skill-score">4</div></div>
+      <div class="skill-row"><span class="skill-name">Manipulación</span><div class="skill-score">3</div></div>
+      <div class="skill-row"><span class="skill-name">Erudición</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Subterfugio</span><div class="skill-score">0</div></div>
+      <div class="skill-row"><span class="skill-name">Supervivencia</span><div class="skill-score">1</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Anfibio</div>
+      <div class="talent-slot">Voz del Mar</div>
+      <div class="talent-slot">Navegación</div>
+      <div class="talent-slot">Música (3 insp.)</div>
+      <div class="talent-slot">Doble Personalidad</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Ataques</div>
+    <table class="attacks-table">
+      <thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th></tr></thead>
+      <tbody>
+        <tr><td>Pistola de chispa</td><td>+2</td><td>1d6+1</td></tr>
+        <tr><td>Daga</td><td>+0</td><td>1d4-1</td></tr>
+        <tr><td>Daga (lanzada)</td><td>+2</td><td>1d4+1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Trasfondo</div>
+    <div class="notes-area">Piloto tritón con doble personalidad: dulce cantante y fría asesina.</div>
+  </div>
+</div>
+</div>
+
+<div class="wanted-page">
+  <img src="../Pictures/wanted-poster-nereida.png" alt="Wanted Poster - Nereïda">
+</div>
+
+</body>
+</html>
