@@ -15,18 +15,16 @@
 
 body {
   width: 210mm;
-  min-height: 297mm;
   margin: 0 auto;
   font-family: 'IM Fell English', serif;
   font-size: 10pt;
   color: #1a1a1a;
   background: #f4e8c1;
   position: relative;
-  overflow: hidden;
 }
 
 /* Textura de papel viejo */
-body::before {
+.sheet::before {
   content: '';
   position: absolute;
   inset: 0;
@@ -39,20 +37,22 @@ body::before {
 }
 
 /* Borde decorativo */
-body::after {
+.sheet::after {
   content: '';
   position: absolute;
   inset: 4mm;
   border: 2px solid #8b5a2b;
   border-radius: 2px;
   pointer-events: none;
-  z-index: 1;
+  z-index: 3;
 }
 
 .sheet {
   position: relative;
   z-index: 2;
   padding: 8mm 10mm 6mm;
+  width: 210mm;
+  height: 297mm;
 }
 
 /* === HEADER === */
@@ -106,6 +106,8 @@ body::after {
   color: #4a2c17;
   margin-top: 1mm;
   min-height: 7mm;
+  max-height: 7mm;
+  overflow: hidden;
   border-bottom: 1px dotted #8b5a2b;
   text-align: left;
 }
@@ -135,6 +137,9 @@ body::after {
 .field-value {
   border-bottom: 1px solid #8b5a2b;
   min-height: 6mm;
+  max-height: 6mm;
+  overflow: hidden;
+  white-space: nowrap;
   padding: 1mm 0;
 }
 
@@ -292,6 +297,8 @@ body::after {
   border: 1px solid #8b5a2b;
   padding: 2mm;
   min-height: 8mm;
+  max-height: 8mm;
+  overflow: hidden;
   background: rgba(255, 248, 220, 0.3);
   font-size: 8pt;
 }
@@ -353,6 +360,8 @@ body::after {
   min-height: 20mm;
   padding: 2mm;
   background: rgba(255, 248, 220, 0.3);
+  overflow: hidden;
+  font-size: 8pt;
 }
 
 /* === HP TRACKER === */

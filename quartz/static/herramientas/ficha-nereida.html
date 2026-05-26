@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ficha de Personaje — Nereïda</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=IM+Fell+English:ital@0;1&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+body {
+  width: 210mm;
+  margin: 0 auto;
+  font-family: 'IM Fell English', serif;
+  font-size: 10pt;
+  color: #1a1a1a;
+  background: #f4e8c1;
+  position: relative;
+}
+
+/* Textura de papel viejo */
+.sheet::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse at 20% 50%, rgba(139, 90, 43, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(139, 90, 43, 0.06) 0%, transparent 40%),
+    radial-gradient(ellipse at 50% 80%, rgba(101, 67, 33, 0.05) 0%, transparent 45%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Borde decorativo */
+.sheet::after {
+  content: '';
+  position: absolute;
+  inset: 4mm;
+  border: 2px solid #8b5a2b;
+  border-radius: 2px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.sheet {
+  position: relative;
+  z-index: 2;
+  padding: 8mm 10mm 6mm;
+  width: 210mm;
+  height: 297mm;
+}
+
+/* === HEADER === */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px double #8b5a2b;
+  padding-bottom: 3mm;
+  margin-bottom: 4mm;
+}
+
+.header-left {
+  flex: 1;
+}
+
+.title {
+  font-family: 'Pirata One', cursive;
+  font-size: 28pt;
+  color: #4a2c17;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 0 rgba(139, 90, 43, 0.3);
+}
+
+.subtitle {
+  font-size: 8pt;
+  color: #8b5a2b;
+  font-style: italic;
+  margin-top: 1mm;
+}
+
+.bounty-box {
+  text-align: center;
+  border: 2px solid #8b5a2b;
+  padding: 2mm 4mm;
+  background: rgba(255, 248, 220, 0.6);
+  min-width: 85mm;
+}
+
+.bounty-label {
+  font-family: 'Pirata One', cursive;
+  font-size: 9pt;
+  color: #8b5a2b;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.bounty-value {
+  font-family: 'Pirata One', cursive;
+  font-size: 16pt;
+  color: #4a2c17;
+  margin-top: 1mm;
+  min-height: 7mm;
+  max-height: 7mm;
+  overflow: hidden;
+  border-bottom: 1px dotted #8b5a2b;
+  text-align: left;
+}
+
+/* === IDENTITY ROW === */
+.identity {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 0.8fr;
+  gap: 3mm;
+  margin-bottom: 4mm;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-label {
+  font-size: 7pt;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8b5a2b;
+  font-weight: bold;
+  margin-bottom: 0.5mm;
+}
+
+.field-value {
+  border-bottom: 1px solid #8b5a2b;
+  min-height: 6mm;
+  max-height: 6mm;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 1mm 0;
+}
+
+/* === MAIN GRID === */
+.main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm;
+  margin-bottom: 3mm;
+  align-items: stretch;
+}
+
+.main .section {
+  display: flex;
+  flex-direction: column;
+}
+
+.main .attributes,
+.main .combat-stats {
+  flex: 1;
+}
+
+/* === ATTRIBUTES === */
+.attributes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2mm;
+}
+
+.attr-box {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 2mm;
+  border: 1.5px solid #8b5a2b;
+  padding: 1.5mm 2mm;
+  background: rgba(255, 248, 220, 0.4);
+}
+
+.attr-name {
+  font-family: 'Pirata One', cursive;
+  font-size: 12pt;
+  color: #4a2c17;
+  min-width: 12mm;
+}
+
+.attr-score {
+  width: 10mm;
+  height: 8mm;
+  border: 1px solid #8b5a2b;
+  text-align: center;
+  background: white;
+}
+
+.attr-mod {
+  width: 8mm;
+  height: 8mm;
+  border: 1px solid #8b5a2b;
+  border-radius: 50%;
+  text-align: center;
+  background: white;
+  font-size: 9pt;
+  line-height: 8mm;
+}
+
+/* === COMBAT STATS === */
+.combat-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr 1fr;
+  gap: 2mm;
+  height: 100%;
+}
+
+.stat-box {
+  text-align: center;
+  border: 1.5px solid #8b5a2b;
+  padding: 1.5mm;
+  background: rgba(255, 248, 220, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-label {
+  font-size: 9pt;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8b5a2b;
+  font-weight: bold;
+}
+
+.stat-value {
+  font-family: 'Pirata One', cursive;
+  font-size: 14pt;
+  color: #4a2c17;
+  min-height: 8mm;
+  border-bottom: 1px dotted #8b5a2b;
+  margin: 1mm 2mm 0;
+}
+
+/* === SKILLS === */
+.skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2mm;
+}
+
+.skill-row {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+  border: 1px solid #8b5a2b;
+  padding: 1.5mm 2mm;
+  background: rgba(255, 248, 220, 0.3);
+}
+
+.skill-name {
+  font-size: 10pt;
+  flex: 1;
+  color: #4a2c17;
+  font-weight: bold;
+}
+
+.skill-score {
+  width: 8mm;
+  height: 6mm;
+  border: 1px solid #8b5a2b;
+  text-align: center;
+  background: white;
+}
+
+/* === SECTIONS === */
+.section {
+  margin-bottom: 3mm;
+}
+
+.section-title {
+  font-family: 'Pirata One', cursive;
+  font-size: 12pt;
+  color: #4a2c17;
+  border-bottom: 1.5px solid #8b5a2b;
+  padding-bottom: 1mm;
+  margin-bottom: 2mm;
+}
+
+/* === TALENTS === */
+.talents-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2mm;
+}
+
+.talent-slot {
+  border: 1px solid #8b5a2b;
+  padding: 2mm;
+  min-height: 8mm;
+  max-height: 8mm;
+  overflow: hidden;
+  background: rgba(255, 248, 220, 0.3);
+  font-size: 8pt;
+}
+
+.talent-slot-label {
+  font-size: 6pt;
+  color: #8b5a2b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* === EQUIPMENT === */
+.equipment-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.equipment-table th {
+  font-size: 7pt;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8b5a2b;
+  text-align: left;
+  border-bottom: 1.5px solid #8b5a2b;
+  padding: 1mm;
+}
+
+.equipment-table td {
+  border-bottom: 1px dotted #8b5a2b;
+  padding: 0 1mm;
+  height: 5mm;
+  overflow: hidden;
+}
+
+.equipment-table td > span {
+  display: block;
+  height: 5mm;
+  line-height: 5mm;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 8pt;
+}
+
+.equipment-table .col-name { width: 55%; }
+.equipment-table .col-bulk { width: 15%; text-align: center; }
+.equipment-table .col-notes { width: 30%; }
+
+/* === BOTTOM SECTIONS === */
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm;
+}
+
+.notes-area {
+  border: 1px solid #8b5a2b;
+  min-height: 20mm;
+  padding: 2mm;
+  background: rgba(255, 248, 220, 0.3);
+  overflow: hidden;
+  font-size: 8pt;
+}
+
+/* === HP TRACKER === */
+.hp-tracker {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+  margin-top: 2mm;
+}
+
+.hp-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1mm;
+}
+
+.hp-box {
+  width: 4mm;
+  height: 4mm;
+  border: 1px solid #8b5a2b;
+  background: white;
+}
+
+/* === BERRIES === */
+.berries-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 2mm;
+  border: 1.5px solid #8b5a2b;
+  padding: 1.5mm 3mm;
+  background: rgba(255, 248, 220, 0.4);
+}
+
+.berries-label {
+  font-size: 8pt;
+  color: #8b5a2b;
+  font-weight: bold;
+}
+
+.berries-value {
+  border-bottom: 1px solid #8b5a2b;
+  min-width: 45mm;
+  min-height: 5mm;
+}
+
+/* === PRINT === */
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+<style>
+.cs-h2 { font-family: 'Pirata One', cursive; font-size: 13pt; color: #4a2c17; border-bottom: 1.5px solid #8b5a2b; padding-bottom: 1mm; margin: 3mm 0 2mm; }
+.cs-h3 { font-family: 'Pirata One', cursive; font-size: 11pt; color: #4a2c17; margin: 2mm 0 1mm; }
+.cs-table { width: 100%; border-collapse: collapse; font-size: 8pt; margin-bottom: 3mm; table-layout: fixed; }
+.cs-table th { font-size: 7pt; text-transform: uppercase; color: #8b5a2b; text-align: left; border-bottom: 1.5px solid #8b5a2b; padding: 1mm; }
+.cs-table td { border-bottom: 1px dotted #8b5a2b; padding: 1mm; overflow: hidden; text-overflow: ellipsis; }
+.cs-bullet { margin: 1mm 0; font-size: 8.5pt; }
+</style>
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-left">
+      <div class="title">Ficha de Personaje</div>
+      <div class="subtitle">One Piece - El juego de rol</div>
+    </div>
+    <div class="bounty-box">
+      <div class="bounty-label">Bounty</div>
+      <div class="bounty-value">฿9.000.000</div>
+    </div>
+  </div>
+
+  <!-- IDENTITY -->
+  <div class="identity">
+    <div class="field"><span class="field-label">Nombre</span><div class="field-value">Nereïda</div></div>
+    <div class="field"><span class="field-label">Raza</span><div class="field-value">Tritón</div></div>
+    <div class="field"><span class="field-label">Clase / Subclase</span><div class="field-value">Especialista (Música)</div></div>
+    <div class="field"><span class="field-label">Nivel</span><div class="field-value">3</div></div>
+  </div>
+
+  <!-- MAIN: ATTRIBUTES + COMBAT -->
+  <div class="main">
+    <div class="section">
+      <div class="section-title">Atributos</div>
+      <div class="attributes">
+        <div class="attr-box">
+          <span class="attr-name">FUE</span>
+          <div class="attr-score">6</div>
+          <div class="attr-mod">-1</div>
+        </div>
+        <div class="attr-box">
+          <span class="attr-name">INT</span>
+          <div class="attr-score">8</div>
+          <div class="attr-mod">0</div>
+        </div>
+        <div class="attr-box">
+          <span class="attr-name">DES</span>
+          <div class="attr-score">15</div>
+          <div class="attr-mod">+1</div>
+        </div>
+        <div class="attr-box">
+          <span class="attr-name">SAB</span>
+          <div class="attr-score">15</div>
+          <div class="attr-mod">+1</div>
+        </div>
+        <div class="attr-box">
+          <span class="attr-name">CON</span>
+          <div class="attr-score">10</div>
+          <div class="attr-mod">0</div>
+        </div>
+        <div class="attr-box">
+          <span class="attr-name">CAR</span>
+          <div class="attr-score">18</div>
+          <div class="attr-mod">+2</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Combate</div>
+      <div class="combat-stats">
+        <div class="stat-box">
+          <div class="stat-label">PV</div>
+          <div class="stat-value">18</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">DEF</div>
+          <div class="stat-value">11</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Atq</div>
+          <div class="stat-value">+1</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Ins</div>
+          <div class="stat-value">+2</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Pod</div>
+          <div class="stat-value">—</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Mov</div>
+          <div class="stat-value">12/24</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Habilidades</div>
+    <div class="skills">
+      <div class="skill-row">
+        <span class="skill-name">Alerta</span>
+        <div class="skill-score">1</div>
+      </div>
+      <div class="skill-row">
+        <span class="skill-name">Comunicación</span>
+        <div class="skill-score">4</div>
+      </div>
+      <div class="skill-row">
+        <span class="skill-name">Manipulación</span>
+        <div class="skill-score">3</div>
+      </div>
+      <div class="skill-row">
+        <span class="skill-name">Erudición</span>
+        <div class="skill-score">0</div>
+      </div>
+      <div class="skill-row">
+        <span class="skill-name">Subterfugio</span>
+        <div class="skill-score">0</div>
+      </div>
+      <div class="skill-row">
+        <span class="skill-name">Supervivencia</span>
+        <div class="skill-score">1</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TALENTS -->
+  <div class="section">
+    <div class="section-title">Talentos</div>
+    <div class="talents-grid">
+      <div class="talent-slot">Anfibio — Respirar bajo el agua. Mov 24 en agua</div>
+      <div class="talent-slot">Voz del Mar — Comunicarse con criaturas marinas</div>
+      <div class="talent-slot">Navegación — Pilotar usa Manipulación. +Manip persecución</div>
+      <div class="talent-slot">Música — 3 insp/descanso largo. +1d6 a un aliado</div>
+      <div class="talent-slot">Doble Personalidad — Ver notas</div>
+      <div class="talent-slot"></div>
+      <div class="talent-slot"></div>
+      <div class="talent-slot"></div>
+    </div>
+  </div>
+
+  <!-- EQUIPMENT + BOTTOM -->
+  <div class="bottom-grid">
+    <div class="section">
+      <div class="section-title">Equipo</div>
+      <table class="equipment-table">
+        <thead>
+          <tr>
+            <th class="col-name">Objeto</th>
+            <th class="col-bulk">Bultos</th>
+            <th class="col-notes">Notas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span>Pistola de chispa</span></td><td><span>1</span></td><td><span></span></td></tr>
+          <tr><td><span>Daga</span></td><td><span>0.5</span></td><td><span></span></td></tr>
+          <tr><td><span>Mochila</span></td><td><span>0</span></td><td><span></span></td></tr>
+          <tr><td><span>Raciones de viaje ×5</span></td><td><span>2.5</span></td><td><span></span></td></tr>
+          <tr><td><span>Vendas ×4</span></td><td><span>2</span></td><td><span></span></td></tr>
+          <tr><td><span>Cuerda (15m)</span></td><td><span>1</span></td><td><span></span></td></tr>
+          <tr><td><span>Yesca y pedernal</span></td><td><span>0.5</span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          <tr><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+        </tbody>
+      </table>
+      <div style="margin-top: 2mm; display: flex; justify-content: space-between; align-items: center;">
+        <div class="berries-box">
+          <span class="berries-label">฿</span>
+          <div class="berries-value">2.000</div>
+        </div>
+        <div style="font-size: 8pt; color: #8b5a2b;">
+          Bultos: 7.5 / FUE: 6
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section">
+        <div class="section-title">Trasfondo</div>
+        <div class="notes-area" style="min-height: 20mm;">Piloto tritón con doble personalidad: dulce cantante y fría asesina.</div>
+      </div>
+      <div class="section">
+        <div class="section-title">Objetivos</div>
+        <div class="notes-area" style="min-height: 20mm;">Encontrar una cura para su doble personalidad — o aprender a convivir con ella.</div>
+      </div>
+      <div class="section">
+        <div class="section-title">Notas</div>
+        <div class="notes-area" style="min-height: 33mm;">Pistola de chispa: +2, 1d6+1. Mov 12 (tierra) / 24 (agua). 3 inspiraciones/descanso largo.</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- WANTED POSTER -->
+<div style="page-break-before: always; width: 210mm; height: 297mm; display: flex; align-items: center; justify-content: center; background: #f4e8c1;">
+  <img src="../Pictures/wanted-poster-nereida.png" style="max-width: 190mm; max-height: 280mm; object-fit: contain;">
+</div>
+
+
+<!-- CHEAT SHEET -->
+<div style="page-break-before: always; width: 210mm; height: 297mm; background: #f4e8c1; position: relative; overflow: hidden;">
+  <div style="position: absolute; inset: 4mm; border: 2px solid #8b5a2b; border-radius: 2px; pointer-events: none; z-index: 3;"></div>
+  <div style="position: relative; z-index: 2; padding: 8mm 10mm 6mm; font-family: 'IM Fell English', serif; font-size: 9pt; color: #1a1a1a;">
+    <div style="font-family: 'Pirata One', cursive; font-size: 20pt; color: #4a2c17; border-bottom: 3px double #8b5a2b; padding-bottom: 2mm; margin-bottom: 4mm;">Nereïda — Referencia Rápida</div>
+<h2 class="cs-h2">Ataques</h2><table class="cs-table"><thead><tr><th>Nombre</th><th>Bonus</th><th>Daño</th><th>Usos</th></tr></thead><tbody><tr><td>Pistola de chispa</td><td>+2</td><td>1d6+1</td><td>∞ (recargar 1 asalto)</td></tr><tr><td>Daga</td><td>+0</td><td>1d4-1</td><td>∞</td></tr><tr><td>Daga (lanzada)</td><td>+2</td><td>1d4+1</td><td>∞</td></tr></tbody></table><h2 class="cs-h2">Doble Personalidad</h2><table class="cs-table"><thead><tr><th>Personalidad</th><th>Bonus</th></tr></thead><tbody><tr><td><b>Serena<b> (la buena)</td><td>Puede usar Inspiraciones y Canto de Sirena. Ventaja Comunicación (persuadir/calmar)</td></tr><tr><td><b>Sombra<b> (la mala)</td><td>+1 Atq, +1 daño, +2 Subterfugio, ventaja Comunicación (mentir/intimidar). No puede usar Inspiraciones</td></tr></tbody></table><h2 class="cs-h2">Canto de Sirena</h2><table class="cs-table"><thead><tr><th>Aspecto</th><th>Detalle</th></tr></thead><tbody><tr><td><b>DC<b></td><td>15 (10 + mod. CAR + nivel Especialista)</td></tr><tr><td><b>Resistir<b></td><td>Ins SAB ≥ DC</td></tr><tr><td><b>Mantener<b></td><td>Gasta su turno cada asalto. Puede cambiar de efecto al mantener</td></tr><tr><td><b>Se rompe<b></td><td>Nereïda deja de cantar, recibe daño, o daño al afectado (solo Dormido)</td></tr><tr><td><b>Inmunes<b></td><td>Sordos, Haki de Observación</td></tr></tbody></table><h3 class="cs-h3">Volumen</h3><table class="cs-table"><thead><tr><th>Volumen</th><th>Área</th><th>Restricción</th></tr></thead><tbody><tr><td><b>Susurro<b></td><td>1 objetivo adyacente (3m)</td><td>—</td></tr><tr><td><b>Voz<b></td><td>Todos los enemigos a 10m</td><td>—</td></tr><tr><td><b>Grito<b></td><td>Todos a 20m (<b>aliados incluidos<b>)</td><td>Solo personalidad Sombra</td></tr></tbody></table><h3 class="cs-h3">Efectos a elegir</h3><table class="cs-table"><thead><tr><th>Efecto</th><th>Estado aplicado</th><th>Se rompe con daño al afectado</th></tr></thead><tbody><tr><td>Dormir</td><td>Dormido — pierde turno, -4 DEF</td><td>✅ Sí</td></tr><tr><td>Hipnotizar</td><td>Hipnotizado — pierde turno, -2 DEF, se acerca 3m</td><td>❌ Solo si Nereïda para</td></tr><tr><td>Aterrorizar</td><td>Aterrorizado — -1 Atq, debe huir</td><td>❌ Solo si Nereïda para</td></tr><tr><td>Enloquecer</td><td>Enloquecido — ataca al más cercano (aliado o enemigo)</td><td>❌ Solo si Nereïda para</td></tr></tbody></table>
+  </div>
+</div>
+
+</body>
+</html>
