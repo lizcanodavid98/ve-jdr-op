@@ -11,8 +11,8 @@ con: 11
 int: 18
 sab: 8
 car: 10
-pvMax: 15
-pvActual: 15
+pvMax: 14
+pvActual: 14
 defensa: 12
 movimiento: 15
 ataques:
