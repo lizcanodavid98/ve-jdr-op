@@ -314,6 +314,7 @@ body::after {
 .equipment-table {
   width: 100%;
   border-collapse: collapse;
+  table-layout: fixed;
 }
 
 .equipment-table th {
@@ -333,6 +334,9 @@ body::after {
   max-height: 5mm;
   overflow: hidden;
   white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 8pt;
+  line-height: 1;
 }
 
 .equipment-table .col-name { width: 55%; }
