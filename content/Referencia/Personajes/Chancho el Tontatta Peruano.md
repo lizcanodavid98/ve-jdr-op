@@ -29,6 +29,8 @@ ataques:
 
 # 🏴‍☠️ Chancho el Tontatta Peruano
 
+![[Pictures/chancho.png]]
+
 > **Jugador:** Mario
 > **Rol:** Luchador CaC de daño explosivo
 
