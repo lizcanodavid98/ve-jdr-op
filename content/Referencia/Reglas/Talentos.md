@@ -104,6 +104,7 @@ nombre: Talentos
 | [[Voluntad de Hierro]] | Ventaja vs efectos mentales/miedo |
 | [[Acróbata]] | Ventaja DES esquivar/saltar/trepar |
 | [[Superviviente]] | Ventaja Supervivencia, encuentra comida |
+| [[Voz de la Naturaleza]] | Ventaja Supervivencia/Alerta en vegetación, +1 DES en vegetación, hablar con plantas |
 
 ---
 
@@ -114,6 +115,7 @@ nombre: Talentos
 | Talento | Personaje | Efecto |
 |---------|-----------|--------|
 | [[Flauta Terrorífica]] | [[Chancho el Tontatta Peruano\|Chancho]] | Oculto + flauta: todos en 10m (aliados incluidos) que no superen Alerta vs Subterfugio → [[Sobresaltado por Chancho]] (desventaja DES, 1 asalto). Revela posición |
+| [[Doble Personalidad]] | [[Nereïda]] | Dos personalidades (Serena/Sombra). Cambiar = acción libre 1/asalto. Serena: inspiraciones + canto. Sombra: +1 Atq/dmg, +2 Subterfugio |
 
 ---
 
