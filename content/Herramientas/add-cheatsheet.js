@@ -16,6 +16,8 @@ const charFiles = {
   'flora': 'Flora.md',
   'chancho': 'Chancho el Tontatta Peruano.md',
   'nereida': 'Nereïda.md',
+  'kai': 'Kai.md',
+  'zanki': 'Zanki.md',
 };
 
 function extractSections(md) {

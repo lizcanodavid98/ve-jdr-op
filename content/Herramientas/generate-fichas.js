@@ -85,7 +85,11 @@ function generate(c) {
 
 const chars = JSON.parse(fs.readFileSync(path.join(dir, 'characters.json'), 'utf8'));
 chars.forEach(c => {
-  const out = generate(c);
+  let out = generate(c);
+  // Remove wanted poster page if no poster
+  if (c.poster === null) {
+    out = out.replace(/\n<!-- WANTED POSTER -->[\s\S]*?<\/div>\s*\n/, '\n');
+  }
   fs.writeFileSync(path.join(dir, `ficha-${c.file}.html`), out, 'utf8');
   console.log(`Generated ficha-${c.file}.html`);
 });

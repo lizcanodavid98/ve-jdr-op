@@ -33,10 +33,10 @@
     "talentos": ["Electro — +1d4 eléctrico, 2 usos/combate","Forma Sulong — Luna llena: +2 Atq, +2 daño, +6 Mov","Lucha a Dos Manos — +1 Atq y +1 daño (2 manos)","Sentidos Agudos — Ventaja Alerta (vista/oído)"],
     "equipo": [["Nodachi","2","2 manos"],["Daga ×2","1",""],["Mochila","0",""],["Raciones de viaje ×7","3.5",""],["Vendas ×4","2",""],["Cuerda (15m)","1",""],["Yesca y pedernal","0.5",""]],
     "berries": "2.800", "bultos": "10",
-    "bounty": "฿18.000.000",
-    "trasfondo": "Ronin mink que busca al espadachín que mató a su maestro.",
-    "objetivos": "Encontrar y derrotar al espadachín que mató a su maestro.",
-    "notas": "Nodachi: +4 al ataque, 1d10+3 daño. Electro: +1d4 eléctrico (2 usos/combate)."
+    "bounty": "฿20.000.000",
+    "trasfondo": "Guardaespaldas de un noble afiliado al Gobierno Mundial incompetente y narcisista, hasta que cometió magnicidio.",
+    "objetivos": "Redención — cree que lo que hizo fue necesario pero no justo. Busca expiar su crimen.",
+    "notas": "Tigre blanco noble y letal. Guardaespaldas leal que llegó a su límite tras años sirviendo a un gobernante narcisista e incompetente."
   },
   {
     "file": "bardolo", "nombre": "Bardolo el Lameversos", "raza": "Cyborg", "clase": "Especialista (Músico)", "nivel": 3,
@@ -47,9 +47,9 @@
     "equipo": [["Daga ×2","1",""],["Guitarra","1","Instrumento"],["Mochila","0",""],["Raciones de viaje ×5","2.5",""],["Vendas ×4","2",""],["Botellas de alcohol ×3","1.5","Combustible"],["Yesca y pedernal","0.5",""]],
     "berries": "3.200", "bultos": "8.5",
     "bounty": "฿10.000.000",
-    "trasfondo": "Músico callejero convertido en cyborg tras un accidente.",
-    "objetivos": "Componer la canción definitiva que haga llorar al mundo entero.",
-    "notas": "Cañón Sónico: +2, 1d6+1, 20m. 2 usos/carga (3 cargas). Inspiraciones: 3/descanso largo."
+    "trasfondo": "Estrella del rock que decidió que si el mundo no quería escuchar, iba a subir el volumen.",
+    "objetivos": "Que todo el mundo escuche su música — especialmente los que no quieren oírla.",
+    "notas": "Estrella del rock cyborg con altavoz integrado. Provoca al Gobierno Mundial con canciones incendiarias. Su guitarra ES su arma."
   },
   {
     "file": "muisu", "nombre": "Muisu D Ao", "raza": "Humano", "clase": "Luchador 1 / UdF 2", "nivel": 3,
@@ -59,10 +59,10 @@
     "talentos": ["Acróbata — Ventaja DES esquivar/saltar/trepar","Adaptable — +1 Instintos (incluido)","Artes Marciales — Sin arma 1d6, +1 Atq sin arma","Emboscar — Ventaja Subterfugio, +1d6 a desprevenidos","Fruta Paramecia (Soku Soku no Mi — Velocidad)"],
     "equipo": [["Daga ×2","1",""],["Mochila","0",""],["Raciones de viaje ×7","3.5",""],["Vendas ×4","2",""],["Cuerda (15m)","1",""],["Yesca y pedernal","0.5",""]],
     "berries": "2.100", "bultos": "8",
-    "bounty": "฿20.000.000",
-    "trasfondo": "Luchador callejero con la voluntad de la D.",
-    "objetivos": "Ser el luchador más rápido del mundo.",
-    "notas": "Golpe Acelerado: +3, 2d6+2 (cuesta 1 Pod). Puñetazo: +3, 1d6+2. Fruta de la Velocidad."
+    "bounty": "฿32.000.000",
+    "trasfondo": "Huérfano de Sabaody que aprendió a vivir solo en las calles. Robó la fruta a un Tenryubito.",
+    "objetivos": "Ser tan rápido que nadie pueda atraparlo nunca más.",
+    "notas": "Luchador 1 / Usuario de Fruta 2. Tiene las habilidades sociales de un perro sarnoso."
   },
   {
     "file": "bokuto", "nombre": "Bokuto", "raza": "Humano", "clase": "UdF (Paramecia)", "nivel": 3,
@@ -72,10 +72,10 @@
     "talentos": ["Acróbata — Ventaja DES esquivar/saltar/trepar","Adaptable — +1 Instintos (incluido)","Fruta Paramecia (Bōru Bōru no Mi — Pelota)","Velocidad Extrema — +3 Mov, actuar primero 1/combate"],
     "equipo": [["Daga","0.5",""],["Mochila","0",""],["Raciones de viaje ×7","3.5",""],["Vendas ×4","2",""],["Cuerda (15m)","1",""],["Yesca y pedernal","0.5",""]],
     "berries": "1.800", "bultos": "7.5",
-    "bounty": "฿12.000.000",
-    "trasfondo": "Jugador de voleibol obsesionado con ser el mejor rematador del mundo.",
-    "objetivos": "Encontrar rivales dignos y perfeccionar su remate definitivo.",
-    "notas": "Killer Serve: +2, 1d8 (cuesta 1 Pod). Remate: +2, 1d8. Mov 15 (12+3 Velocidad Extrema)."
+    "bounty": "฿15.000.000",
+    "trasfondo": "Ex-gladiador del Coliseo de Dressrosa que luchaba por su libertad. Huyó cuando cayó Doflamingo.",
+    "objetivos": "Encontrar y retar a los luchadores más fuertes del mundo.",
+    "notas": "Jugador de voleibol sobrenatural. Crea pelotas de energía cinética y encadena acciones de voleibol. Velocidad Extrema: actuar primero 1/combate."
   },
   {
     "file": "flora", "nombre": "Flora", "raza": "Humano", "clase": "UdF (Paramecia)", "nivel": 3,
@@ -85,10 +85,10 @@
     "talentos": ["Voz de la Naturaleza — Ventaja Superv/Alerta en vegetación","Adaptable — +1 Instintos (incluido)","Fruta Paramecia (Shoku Shoku no Mi — Vegetación)","Medicina — Vendas curan 1d6. Curar en combate (1/aliado)"],
     "equipo": [["Bastón","1",""],["Kit de medicina","2","Oficio"],["Mochila","0",""],["Raciones de viaje ×5","2.5",""],["Vendas ×6","3",""],["Yesca y pedernal","0.5",""]],
     "berries": "2.500", "bultos": "9",
-    "bounty": "฿8.000.000",
-    "trasfondo": "Herborista y médica que comió una fruta por accidente.",
-    "objetivos": "Curar todas las enfermedades del mundo con el poder de las plantas.",
-    "notas": "Latigazo de Liana: +0, 1d6+1 (1 Pod). Medicina: vendas curan 1d6 (no 1d4)."
+    "bounty": "฿18.000.000",
+    "trasfondo": "Herbalista de una isla de primavera eterna que buscaba plantas raras cuando comió una fruta extraña.",
+    "objetivos": "Catalogar todas las especies de plantas del mundo entero.",
+    "notas": "Conexión Ohara: Los eruditos la contactaron por sus conocimientos sobre especies vegetales antiguas que aparecen en los Poneglyphs."
   },
   {
     "file": "chancho", "nombre": "Chancho", "raza": "Tontatta", "clase": "Luchador (Demoledor)", "nivel": 3,
@@ -98,10 +98,10 @@
     "talentos": ["Tamaño Diminuto — Ventaja Subterfugio, desventaja enemiga","Fuerza Insólita — FUE normal. Ventaja FUE si sorprende","Lucha a Dos Manos — +1 Atq y +1 daño (2 manos)","Ataques Múltiples — Al abatir: ataque extra (máx=nivel)","Flauta Terrorífica — Oculto: todos 10m → Sobresaltado"],
     "equipo": [["Hacha de Batalla","1","2 manos"],["Daga ×2","1",""],["Flauta","0.5",""],["Mochila","0",""],["Raciones de viaje ×7","3.5",""],["Vendas ×4","2",""],["Yesca y pedernal","0.5",""]],
     "berries": "3.000", "bultos": "8.5",
-    "bounty": "฿16.000.000",
-    "trasfondo": "Guerrero tontatta peruano que busca gloria en combate.",
-    "objetivos": "Ser reconocido como el guerrero más fuerte de los Tontatta.",
-    "notas": "Hacha: +4, 1d8+3. Ataques Múltiples al abatir. Flauta: Sobresaltado (desventaja DES, 1 asalto)."
+    "bounty": "฿8.000.000",
+    "trasfondo": "Leñador en Green Bit que se subió a un barco mercante y ahora no sabe volver a casa.",
+    "objetivos": "Volver a casa (no recuerda el nombre de la isla, solo sabrá que es su casa cuando llegue).",
+    "notas": "La flauta suena como un gato pisado. Chancho cree que toca bien."
   },
   {
     "file": "nereida", "nombre": "Nereïda", "raza": "Tritón", "clase": "Especialista (Música)", "nivel": 3,
@@ -111,9 +111,37 @@
     "talentos": ["Anfibio — Respirar bajo el agua. Mov 24 en agua","Voz del Mar — Comunicarse con criaturas marinas","Navegación — Pilotar usa Manipulación. +Manip persecución","Música — 3 insp/descanso largo. +1d6 a un aliado","Doble Personalidad — Ver notas"],
     "equipo": [["Pistola de chispa","1",""],["Daga","0.5",""],["Mochila","0",""],["Raciones de viaje ×5","2.5",""],["Vendas ×4","2",""],["Cuerda (15m)","1",""],["Yesca y pedernal","0.5",""]],
     "berries": "2.000", "bultos": "7.5",
-    "bounty": "฿9.000.000",
-    "trasfondo": "Piloto tritón con doble personalidad: dulce cantante y fría asesina.",
-    "objetivos": "Encontrar una cura para su doble personalidad — o aprender a convivir con ella.",
-    "notas": "Pistola de chispa: +2, 1d6+1. Mov 12 (tierra) / 24 (agua). 3 inspiraciones/descanso largo."
+    "bounty": "฿10.000.000",
+    "trasfondo": "Cantante en la Isla Gyojin. Siempre ha tenido dos voces en su cabeza. Huyó cuando la Sombra hizo algo imperdonable.",
+    "objetivos": "Aprender a convivir con sus dos personalidades (o elegir una).",
+    "notas": "Forma: Piernas en tierra, cola en agua. Doble Personalidad: Sombra es egoísta y agresiva pero no suicida."
+  },
+  {
+    "file": "kai", "nombre": "Kai", "raza": "Gyojin", "clase": "Luchador (Tirador)", "nivel": 3,
+    "fue": 15, "des": 18, "con": 15, "int": 8, "sab": 8, "car": 8,
+    "pv": 23, "def": 12, "atq": "+1", "ins": "+3", "pod": "—", "mov": "12/18",
+    "sk": [3,0,1,0,2,2],
+    "talentos": ["Anfibio — Respirar bajo el agua. Mov 18 en agua","Fuerza Abisal — Ventaja FUE en agua, +1 daño CaC bajo agua","Lucha con Proyectiles — +1 Atq y +1 daño a distancia","Puntería Letal — +2 Atq proyectiles si no te mueves"],
+    "equipo": [["Daga ×2","1",""],["Cantimplora ×2","2","Munición"],["Mochila","0",""],["Raciones de viaje ×7","3.5",""],["Vendas ×4","2",""],["Cuerda (15m)","1",""],["Yesca y pedernal","0.5",""]],
+    "berries": "5.050", "bultos": "10",
+    "bounty": "฿14.000.000",
+    "trasfondo": "Cazadora que protegía los arrecifes de la Isla Gyojin. Hundió barcos esclavistas.",
+    "objetivos": "Que ningún Gyojin vuelva a ser capturado.",
+    "notas": "Pez arquero. Escupe agua a presión letal (1d8+3, 80m). Cerca del mar: munición infinita. En tierra: 5 disparos/cantimplora.",
+    "poster": null
+  },
+  {
+    "file": "zanki", "nombre": "Zanki", "raza": "Oni", "clase": "Luchador (Guardián)", "nivel": 3,
+    "fue": 18, "des": 15, "con": 15, "int": 8, "sab": 9, "car": 7,
+    "pv": 29, "def": 12, "atq": "+2", "ins": "+3", "pod": "—", "mov": 9,
+    "sk": [3,2,1,0,0,2],
+    "talentos": ["Constitución Demoníaca — +2 PV/nivel, ventaja vs veneno","Cuernos — Embestida 1d8 con carga 6m+ y derribo","Lucha Defensiva — +1 Atq y +1 DEF permanente","Guardia Firme — +2 DEF si no te mueves este asalto"],
+    "equipo": [["Hacha de Batalla","2",""],["Daga ×2","1",""],["Mochila","0",""],["Raciones de viaje ×7","3.5",""],["Vendas ×4","2",""],["Cuerda (15m)","1",""],["Yesca y pedernal","0.5",""]],
+    "berries": "6.750", "bultos": "10",
+    "bounty": "—",
+    "trasfondo": "Último superviviente de un clan Oni exterminado por el Gobierno Mundial.",
+    "objetivos": "Encontrar un lugar donde los Oni puedan vivir sin ser temidos.",
+    "notas": "Muro inamovible. DEF 14 con Guardia Firme (no moverse). 29 PV. Cuernos: carga 6m → 1d8+2 + derribo.",
+    "poster": null
   }
 ]
