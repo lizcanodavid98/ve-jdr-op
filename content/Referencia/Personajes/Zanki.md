@@ -32,6 +32,8 @@ ataques:
 
 # 🏴‍☠️ Zanki
 
+![[Pictures/zanki.png]]
+
 > **Jugador:** (pendiente)
 > **Rol:** Tanque defensivo / muro inamovible
 

@@ -29,6 +29,8 @@ ataques:
 
 # 🏴‍☠️ Kai
 
+![[Pictures/kai.png]]
+
 > **Jugador:** (pendiente)
 > **Rol:** Tiradora a distancia / CaC acuático
 
