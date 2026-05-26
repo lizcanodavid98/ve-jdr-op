@@ -128,7 +128,7 @@
     "trasfondo": "Cazadora que protegía los arrecifes de la Isla Gyojin. Hundió barcos esclavistas.",
     "objetivos": "Que ningún Gyojin vuelva a ser capturado.",
     "notas": "Pez arquero. Escupe agua a presión letal (1d8+3, 80m). Cerca del mar: munición infinita. En tierra: 5 disparos/cantimplora.",
-    "poster": null
+    "poster": "wanted-poster-kai.png"
   },
   {
     "file": "zanki", "nombre": "Zanki", "raza": "Oni", "clase": "Luchador (Guardián)", "nivel": 3,
@@ -142,6 +142,6 @@
     "trasfondo": "Último superviviente de un clan Oni exterminado por el Gobierno Mundial.",
     "objetivos": "Encontrar un lugar donde los Oni puedan vivir sin ser temidos.",
     "notas": "Muro inamovible. DEF 14 con Guardia Firme (no moverse). 29 PV. Cuernos: carga 6m → 1d8+2 + derribo.",
-    "poster": null
+    "poster": "wanted-poster-zanki.png"
   }
 ]
