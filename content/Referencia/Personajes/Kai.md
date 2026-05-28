@@ -127,12 +127,7 @@ Kai comprime agua en sus branquias y la dispara como un proyectil a presión let
 | ------------------- | :----: |
 | Daga ×2             |   1    |
 | Cantimplora ×2      |   2    |
-| Mochila             |   0    |
-| Raciones de viaje ×7 |  3.5  |
-| Vendas ×4           |   2    |
-| Cuerda (15m)        |   1    |
-| Yesca y pedernal    |  0.5   |
-| 5.050 ฿             |   0    |
+| Vendas (∞)          |   0    |
 
 ## Trasfondo
 

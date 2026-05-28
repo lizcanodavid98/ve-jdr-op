@@ -131,17 +131,10 @@ ataques:
 | Equipo                        | Bultos |
 | ----------------------------- | :----: |
 | Daga                          |  0.5   |
-| Utensilios de cocina (oficio) |   2    |
-| Mochila                       |   0    |
-| Raciones de viaje ×7          |  3.5   |
-| Vendas ×4                     |   2    |
 | Botella de whisky ×2          |   1    |
 | Botella de ron ×2             |   1    |
-| Botella de sake ×2            |   1    |
-| Absenta ×1                    |  0.5   |
-| Barril pequeño de cerveza     |   2    |
-| Yesca y pedernal              |  0.5   |
-| 5.550 ฿                       |   0    |
+| Botella de sake ×1            |  0.5   |
+| Vendas (∞)                    |   0    |
 
 ## Trasfondo
 

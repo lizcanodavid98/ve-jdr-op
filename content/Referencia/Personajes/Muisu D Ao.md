@@ -129,13 +129,7 @@ ataques:
 | Equipo              | Bultos |
 | ------------------- | :----: |
 | Daga ×2             |   1    |
-| Mochila             |   0    |
-| Raciones de viaje ×7 |  3.5  |
-| Vendas ×4           |   2    |
-| Cuerda (15m)        |   1    |
-| Antorcha ×3         |  1.5   |
-| Yesca y pedernal    |  0.5   |
-| 9.247 ฿             |   0    |
+| Vendas (∞)          |   0    |
 
 ## Trasfondo
 

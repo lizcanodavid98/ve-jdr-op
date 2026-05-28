@@ -112,16 +112,10 @@ ataques:
 
 | Equipo                                  | Bultos |
 | --------------------------------------- | :----: |
-| Guitarra eléctrica (altavoz integrado)  |   1    |
+| Guitarra eléctrica (cañón sónico)       |   1    |
 | Daga ×2                                 |   1    |
-| Mochila                                 |   0    |
-| Raciones de viaje ×7                    |  3.5   |
-| Vendas ×4                               |   2    |
-| Cuerda (15m)                            |   1    |
-| Yesca y pedernal                        |  0.5   |
-| Botella de sake ×2                      |   1    |
-| Botella de ron ×1                       |  0.5   |
-| 7.650 ฿                                 |   0    |
+| Botellas de alcohol ×5                  |  2.5   |
+| Vendas (∞)                              |   0    |
 
 ## Trasfondo
 

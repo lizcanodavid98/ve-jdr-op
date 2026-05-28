@@ -155,11 +155,7 @@ Nereïda canta y elige un efecto. Mientras cante, los afectados permanecen bajo 
 | -------------------- | :----: |
 | Pistola de chispa    |   1    |
 | Daga ×2              |   1    |
-| Munición ×10         |  0.5   |
-| Mochila              |   0    |
-| Raciones de viaje ×5 |  2.5   |
-| Vendas ×2            |   1    |
-| 9.080 ฿              |   0    |
+| Vendas (∞)           |   0    |
 
 ## Trasfondo
 

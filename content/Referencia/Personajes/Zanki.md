@@ -118,12 +118,7 @@ ataques:
 | ------------------- | :----: |
 | Hacha de Batalla    |   2    |
 | Daga ×2             |   1    |
-| Mochila             |   0    |
-| Raciones de viaje ×7 |  3.5  |
-| Vendas ×4           |   2    |
-| Cuerda (15m)        |   1    |
-| Yesca y pedernal    |  0.5   |
-| 6.750 ฿             |   0    |
+| Vendas (∞)          |   0    |
 
 ## Trasfondo
 
