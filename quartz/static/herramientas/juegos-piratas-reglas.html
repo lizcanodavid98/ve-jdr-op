@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Juegos Piratas — Reglas</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+@page { size: A4; margin: 10mm; }
+
+body {
+  font-family: 'Crimson Text', serif;
+  font-size: 9.5pt;
+  color: #1a1a1a;
+  background: #f4e8c1;
+  padding: 10mm;
+  line-height: 1.35;
+}
+
+h1 {
+  font-family: 'Pirata One', cursive;
+  font-size: 22pt;
+  color: #4a2c17;
+  border-bottom: 3px double #8b5a2b;
+  padding-bottom: 2mm;
+  margin-bottom: 4mm;
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Pirata One', cursive;
+  font-size: 14pt;
+  color: #4a2c17;
+  border-bottom: 1.5px solid #8b5a2b;
+  padding-bottom: 1mm;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-family: 'Pirata One', cursive;
+  font-size: 11pt;
+  color: #5a3a1f;
+  margin: 3mm 0 1.5mm;
+  page-break-after: avoid;
+}
+
+p, li { margin-bottom: 1.5mm; }
+ul { padding-left: 5mm; }
+li { list-style: none; }
+li::before { content: "• "; color: #8b5a2b; font-weight: bold; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.5pt;
+  margin: 2mm 0 3mm;
+  page-break-inside: avoid;
+}
+th {
+  background: #8b5a2b;
+  color: #f4e8c1;
+  padding: 1.5mm 2mm;
+  text-align: left;
+  font-size: 7.5pt;
+  text-transform: uppercase;
+}
+td {
+  padding: 1.5mm 2mm;
+  border-bottom: 0.5px solid #c9a96e;
+}
+tr:nth-child(even) { background: rgba(139,90,43,0.05); }
+
+.subtitle {
+  text-align: center;
+  font-style: italic;
+  color: #5a3a1f;
+  margin-bottom: 4mm;
+  font-size: 10pt;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm;
+}
+
+.highlight {
+  background: rgba(139,90,43,0.08);
+  border: 1px solid #c9a96e;
+  border-radius: 2px;
+  padding: 2mm 3mm;
+  margin: 2mm 0;
+}
+
+.page-break { page-break-before: always; }
+
+strong { color: #4a2c17; }
+</style>
+</head>
+<body>
+
+<h1>🏴‍☠️ Juegos Piratas — Reglas</h1>
+<p class="subtitle">6v6 • Arena cerrada • Gana el equipo que gane 2 de 3 minijuegos</p>
+
+<!-- INICIATIVA -->
+<h2>⚔️ Iniciativa</h2>
+<div class="highlight">
+<ul>
+<li>Todos tiran <strong>1d20 + mod. DES</strong> al inicio de cada minijuego</li>
+<li>El equipo con la tirada individual más alta elige quién empieza</li>
+<li><strong>Activaciones alternadas 1-1</strong> (Rojo 1, Azul 1, Rojo 1...)</li>
+<li>Orden interno libre cada asalto (todos deben actuar antes del siguiente)</li>
+</ul>
+</div>
+
+<!-- RESPAWN -->
+<h2>💀 Respawn y Recuperación</h2>
+<h3>Full reset entre minijuegos</h3>
+<p>Cada minijuego empieza con PV, Pod, cargas, venenos, inspiraciones, Electro al máximo.</p>
+
+<h3>Respawn (en minijuegos con respawn)</h3>
+<ul>
+<li>Al caer a 0 PV → <strong>pierdes 1 turno</strong> (estás "viajando")</li>
+<li>El turno siguiente apareces en tu base con <strong>PV completos + todo recargado</strong></li>
+</ul>
+
+<h3>Volver andando a base (sin morir)</h3>
+<ul>
+<li>Al pisar tu base: <strong>recargas Pod, cargas, usos, inspiraciones</strong></li>
+<li>PV: tiras <strong>1 DA</strong> el primer turno en base. Cada turno adicional: +1 DA</li>
+<li>Puedes salir cuando quieras</li>
+</ul>
+
+<!-- MOVIMIENTO -->
+<h2>🏃 Movimiento (subcasillas de 2m)</h2>
+<div class="two-col">
+<div>
+<table>
+<tr><th>Sub</th><th>PJs</th></tr>
+<tr><td>8</td><td>Chancho, Golgon, Bokuto</td></tr>
+<tr><td>6</td><td>Muisu, Kai, Nereïda, Bardolo, Flora, Kajiro, Shinobu</td></tr>
+<tr><td>5</td><td>Zanki, Horu (tierra)</td></tr>
+<tr><td>6 (vuelo)</td><td>Horu</td></tr>
+<tr><td>9 (agua)</td><td>Kai</td></tr>
+<tr><td>12 (agua)</td><td>Nereïda</td></tr>
+</table>
+</div>
+<div>
+<p><strong>Acelerar (Muisu)</strong>: +3 sub al aliado. 1 Pod.</p>
+<p><strong>Correr</strong>: ×2 Mov pero no puedes atacar.</p>
+<p><strong>CaC</strong>: 8 subcasillas adyacentes (incluye diagonales).</p>
+<p><strong>8 direcciones</strong>, diagonales = 1 sub.</p>
+</div>
+</div>
+
+<!-- ALCANCES -->
+<h2>🎯 Alcances a distancia (subcasillas)</h2>
+<table>
+<tr><th>Sub</th><th>PJ</th><th>Ataque</th></tr>
+<tr><td>12</td><td>Kai</td><td>Pistola de agua</td></tr>
+<tr><td>10</td><td>Bardolo</td><td>Cañón sónico</td></tr>
+<tr><td>7</td><td>Nereïda</td><td>Pistola de chispa</td></tr>
+<tr><td>6</td><td>Bokuto</td><td>Ataques de voleibol</td></tr>
+<tr><td>5</td><td>Golgon</td><td>Chupitazo ardiente</td></tr>
+<tr><td>5</td><td>Flora</td><td>Latigazo de liana</td></tr>
+<tr><td>3</td><td>Shinobu / Chancho</td><td>Daga lanzada</td></tr>
+<tr><td>1</td><td>Resto</td><td>CaC</td></tr>
+</table>
+
+<!-- TERRENO -->
+<h2>🗺️ Reglas de terreno</h2>
+<table>
+<tr><th>Terreno</th><th>Efecto</th></tr>
+<tr><td>Calle/plaza</td><td>Movimiento normal</td></tr>
+<tr><td>Vegetación densa</td><td>½ Mov. Ventaja Subterfugio. Desventaja ataques a distancia a través</td></tr>
+<tr><td>Agua profunda (río)</td><td>Nadar: Mov acuático. Sin Mov acuático: ½ Mov, no atacar. UdF: no entrar</td></tr>
+<tr><td>Vado</td><td>½ Mov. UdF: desventaja en todo</td></tr>
+<tr><td>Canal (lanes)</td><td>Saltar sin tirada. Caer = -1 sub Mov</td></tr>
+<tr><td>Casas</td><td>Bloquean LdV. Puertas sin coste. Paredes = cobertura total</td></tr>
+<tr><td>Puestos/cajas</td><td>+2 DEF contra proyectiles</td></tr>
+<tr><td>Puentes</td><td>Mov normal. Punto de choke</td></tr>
+</table>
+
+<!-- VUELO -->
+<h2>🦅 Vuelo (Horu + Golgon transformado)</h2>
+<table>
+<tr><th>Regla</th><th>Detalle</th></tr>
+<tr><td>Coste</td><td>Subir/mantenerse = 2 sub de Mov (quedan 4 horizontales)</td></tr>
+<tr><td>Vulnerable</td><td>-2 DEF mientras vuelas</td></tr>
+<tr><td>No puedes</td><td>Recoger objetos, llevar pelota, abrir cofres, atacar CaC</td></tr>
+<tr><td>Sí puedes</td><td>Atacar a distancia, usar poderes, moverte</td></tr>
+<tr><td>Bajar</td><td>Gratis</td></tr>
+</table>
+
+<!-- CURACIÓN -->
+<h2>💚 Curación</h2>
+<table>
+<tr><th>Fuente</th><th>Regla</th></tr>
+<tr><td>Flora (Medicina)</td><td>1d6 a aliado adyacente. Gasta turno. 1 vez por aliado hasta respawn</td></tr>
+<tr><td>Vendas</td><td>Acción: 1d4 a ti mismo. Puedes moverte pero no atacar</td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- AoE -->
+<h2>💥 Áreas de efecto (subcasillas)</h2>
+<p><strong>Regla general: toda AoE afecta a todos en el área (excepto al usuario).</strong></p>
+<table>
+<tr><th>Habilidad</th><th>Tipo</th><th>Alcance</th><th>Radio/forma</th></tr>
+<tr><td>Nereïda Susurro</td><td>Alrededor</td><td>1 sub</td><td>Hasta 2 objetivos</td></tr>
+<tr><td>Nereïda Voz</td><td>Alrededor</td><td>—</td><td>2 sub radio</td></tr>
+<tr><td>Nereïda Grito (Sombra)</td><td>Alrededor</td><td>—</td><td>5 sub radio</td></tr>
+<tr><td>Flora Esporas</td><td>Lanzar</td><td>5 sub</td><td>Radio 2 sub</td></tr>
+<tr><td>Flora Crecimiento (terreno)</td><td>Lanzar</td><td>5 sub</td><td>Radio 2 sub, 3 asaltos</td></tr>
+<tr><td>Flora Crecimiento (muro)</td><td>Lanzar</td><td>5 sub</td><td>3 sub largo, 10 PV</td></tr>
+<tr><td>Golgon Aliento</td><td>Cono</td><td>Enfrente</td><td>3 sub</td></tr>
+<tr><td>Golgon Eructo</td><td>Lanzar</td><td>7 sub</td><td>Radio 3 sub</td></tr>
+<tr><td>Chancho Flauta</td><td>Alrededor</td><td>—</td><td>5 sub radio</td></tr>
+<tr><td>Bardolo AoE</td><td>Alrededor</td><td>—</td><td>3 sub radio</td></tr>
+</table>
+
+<!-- NEREÏDA -->
+<h2>🎵 Nereïda — Canto de Sirena (PvP)</h2>
+<table>
+<tr><th>Aspecto</th><th>Regla</th></tr>
+<tr><td>Iniciar</td><td>Acción. Elige efecto (Dormir/Hipnotizar/Aterrorizar/Enloquecer) + volumen</td></tr>
+<tr><td>Mantener</td><td>Puede moverse. No puede atacar ni usar otras acciones</td></tr>
+<tr><td>Salvación</td><td>SAB ≥ 15 al inicio del turno del afectado</td></tr>
+<tr><td>Se rompe</td><td>Nereïda recibe daño, deja de cantar, o afectado sale del área</td></tr>
+<tr><td>Cooldown</td><td>1 turno sin cantar tras terminar</td></tr>
+<tr><td>Coste</td><td>Gratis</td></tr>
+</table>
+
+<h3>Doble Personalidad</h3>
+<ul>
+<li>Cambiar = acción libre. <strong>Cooldown 3 turnos</strong> tras cambiar</li>
+<li><strong>Serena</strong>: inspiraciones + canto + ventaja persuadir</li>
+<li><strong>Sombra</strong>: +1 Atq, +1 daño, +2 Subterfugio, acceso a Grito. Sin inspiraciones</li>
+</ul>
+
+<!-- GOLGON -->
+<h2>🐉 Golgon — Transformación</h2>
+<ul>
+<li><strong>Forma completa</strong>: 4 Pod. Dura hasta morir/respawnear</li>
+<li>Al respawnear vuelve a forma base (puede re-transformarse gastando 4 Pod)</li>
+</ul>
+
+<!-- MANIOBRAS -->
+<h2>🤼 Maniobras de Luchador</h2>
+<p>Sustituyen el ataque (no hacen daño).</p>
+<table>
+<tr><th>Maniobra</th><th>Efecto</th></tr>
+<tr><td>Empujar</td><td>Retrocede 2 sub en dirección elegida</td></tr>
+<tr><td>Derribar</td><td>-1 DEF, distancia con desventaja. Levantarse = 2 sub Mov</td></tr>
+<tr><td>Desarmar</td><td>Sin arma (puños 1d4). Recoger = 1 sub Mov</td></tr>
+<tr><td>Agarrar</td><td>No se mueve, FUE 11+ para liberarse. Portador suelta pelota</td></tr>
+<tr><td>Provocar</td><td>Solo puede atacar al provocador, 1 asalto</td></tr>
+</table>
+
+<!-- BOKUTO -->
+<h2>🏐 Bokuto — Reacciones</h2>
+<ul>
+<li><strong>1 gratis</strong> por asalto</li>
+<li><strong>Combo (+1 Pod)</strong>: 2 reacciones mismo asalto</li>
+<li>Tirada: 1d20 + mod. DES vs ataque rival. Fallo = pelota cae</li>
+</ul>
+
+<!-- EMBOSCADA -->
+<h2>🗡️ Emboscada (Shinobu, Chancho, Muisu)</h2>
+<ul>
+<li>Tirada enfrentada: <strong>Subterfugio vs Alerta</strong></li>
+<li>Si ganas: objetivo "desprevenido" → <strong>+1d6 daño</strong></li>
+</ul>
+
+<!-- RECURSOS -->
+<h2>📦 Recursos</h2>
+<table>
+<tr><th>PJ</th><th>Recurso</th><th>Regla</th><th>Recarga</th></tr>
+<tr><td>Bardolo</td><td>Alcohol (cañón)</td><td>3 cargas. Recarga = 1 turno + botella</td><td>✅</td></tr>
+<tr><td>Golgon</td><td>Alcohol (chupitazos)</td><td>3 cargas. Recarga = 1 turno + botella</td><td>✅</td></tr>
+<tr><td>Shinobu</td><td>Venenos</td><td>4-5 dosis. Elige al inicio. No cambia mid-game</td><td>✅</td></tr>
+<tr><td>Kai</td><td>Agua</td><td>Infinita (río en el mapa)</td><td>—</td></tr>
+<tr><td>Bokuto</td><td>Pod</td><td>Se gasta normal</td><td>✅</td></tr>
+<tr><td>Nereïda / Bardolo</td><td>Inspiraciones</td><td>3 por respawn</td><td>✅</td></tr>
+<tr><td>Kajiro</td><td>Electro</td><td>2 usos</td><td>✅</td></tr>
+</table>
+
+<!-- REGLAS ESPECIALES -->
+<h2>⚡ Reglas especiales</h2>
+<ul>
+<li><strong>No hay muerte permanente</strong> — a 0 PV respawneas (en minijuegos con respawn)</li>
+<li><strong>Poderes de fruta</strong>: funcionan normal (agua = debilidad, ¡cuidado con el río!)</li>
+<li><strong>Correr</strong>: ×2 Mov pero no puedes atacar ese turno</li>
+<li><strong>CaC</strong>: 8 subcasillas adyacentes (incluye diagonales)</li>
+</ul>
+
+<div class="page-break"></div>
+
+<!-- MINIJUEGOS -->
+<h2>🎮 Minijuegos</h2>
+
+<h3>🏐 1. Balón Pirata — Primero a 3 goles</h3>
+<div class="highlight">
+<ul>
+<li>Pelota en el centro. Llévala a la portería rival</li>
+<li>Pasar: tirada DES. Fallo = cae al suelo</li>
+<li>Si te golpean con la pelota, la sueltas</li>
+<li>Portador no puede correr (×2 Mov) ni volar</li>
+<li><strong>Muerte súbita</strong>: si se alarga, se elimina el respawn</li>
+</ul>
+</div>
+
+<h3>👑 2. Rey de la Colina — Primero a 10 puntos</h3>
+<div class="highlight">
+<ul>
+<li>Cada asalto que controlas el punto sin enemigos dentro = +1 punto</li>
+<li>Controlas si tienes más aliados vivos dentro que el rival</li>
+<li>El punto se mueve cada 3 asaltos (1d6 zonas)</li>
+<li>Punto = círculo de 2 subcasillas de radio</li>
+</ul>
+</div>
+
+<h3>🎯 3. Caza del Tesoro — 10 asaltos, sin respawn</h3>
+<div class="highlight">
+<ul>
+<li>5 cofres. Abrir = 1 turno completo adyacente sin ser interrumpido</li>
+<li>Cofres 1-4: valen 1 punto. Cofre dorado (río): vale 3 puntos</li>
+<li>Equipo con más puntos al final gana</li>
+</ul>
+</div>
+
+<h3>💀 4. Caza del Capitán (backup) — Mejor de 3</h3>
+<div class="highlight">
+<ul>
+<li>Cada equipo designa un capitán en secreto</li>
+<li>Si tu capitán cae, pierdes la ronda. Sin respawn. Rondas cortas (5-6 asaltos)</li>
+</ul>
+</div>
+
+<!-- EQUIPOS -->
+<h2>🏴‍☠️ Equipos</h2>
+<div class="two-col">
+<div>
+<table>
+<tr><th colspan="2">Equipo Rojo 🔴</th></tr>
+<tr><td>Bardolo</td><td>soporte/daño</td></tr>
+<tr><td>Flora</td><td>control AoE/médica</td></tr>
+<tr><td>Chancho</td><td>DPS CaC burst</td></tr>
+<tr><td>Muisu</td><td>DPS/debuff/acelerar</td></tr>
+<tr><td>Kai</td><td>DPS distancia</td></tr>
+<tr><td>Zanki</td><td>tanque</td></tr>
+</table>
+</div>
+<div>
+<table>
+<tr><th colspan="2">Equipo Azul 🔵</th></tr>
+<tr><td>Nereïda</td><td>control/soporte</td></tr>
+<tr><td>Horu</td><td>scout aéreo/patadas</td></tr>
+<tr><td>Kajiro</td><td>DPS CaC puro</td></tr>
+<tr><td>Shinobu</td><td>DPS/veneno/infiltración</td></tr>
+<tr><td>Golgon</td><td>DPS distancia/vuelo</td></tr>
+<tr><td>Bokuto</td><td>protector</td></tr>
+</table>
+</div>
+</div>
+
+</body>
+</html>
