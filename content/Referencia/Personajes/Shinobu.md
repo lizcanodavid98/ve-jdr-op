@@ -132,11 +132,7 @@ ataques:
 | Espada Aguijón                |   1    |
 | Daga ×2                       |   1    |
 | Kit de venenos (oficio)       |   2    |
-| Mochila                       |   0    |
-| Raciones de viaje ×5          |  2.5   |
-| Vendas ×4                     |   2    |
-| Yesca y pedernal              |  0.5   |
-| 4.300 ฿                       |   0    |
+| Vendas (∞)                    |   0    |
 
 ## Trasfondo
 

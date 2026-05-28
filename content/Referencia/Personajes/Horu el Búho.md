@@ -109,14 +109,7 @@ ataques:
 
 | Equipo                       | Bultos |
 | ---------------------------- | :----: |
-| Catalejo                     |   1    |
-| Herramientas de cartografía  |   2    |
-| Mochila                      |   0    |
-| Raciones de viaje ×7         |  3.5   |
-| Vendas ×4                    |   2    |
-| Cuerda (15m)                 |   1    |
-| Farol con capuchón           |   1    |
-| 1.460 ฿                      |   0    |
+| Vendas (∞)                   |   0    |
 
 ## Trasfondo
 

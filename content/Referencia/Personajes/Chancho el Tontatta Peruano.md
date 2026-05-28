@@ -117,12 +117,7 @@ ataques:
 | Hacha de Batalla    |   2    |
 | Daga ×2             |   1    |
 | Flauta (horrible)   |  0.5   |
-| Mochila             |   0    |
-| Raciones de viaje ×7 |  3.5  |
-| Vendas ×4           |   2    |
-| Cuerda (15m)        |   1    |
-| Yesca y pedernal    |  0.5   |
-| 11.700 ฿            |   0    |
+| Vendas (∞)          |   0    |
 
 ## Trasfondo
 

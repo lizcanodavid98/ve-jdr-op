@@ -176,11 +176,7 @@ ataques:
 | Equipo              | Bultos |
 | ------------------- | :----: |
 | Daga                |  0.5   |
-| Mochila             |   0    |
-| Raciones de viaje ×7 |  3.5  |
-| Vendas ×4           |   2    |
-| Yesca y pedernal    |  0.5   |
-| 13.000 ฿            |   0    |
+| Vendas (∞)          |   0    |
 
 ## Trasfondo
 

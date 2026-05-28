@@ -123,11 +123,8 @@ ataques:
 | Equipo                                     | Bultos |
 | ------------------------------------------ | ------ |
 | Bastón de madera                           | 1      |
-| Mochila                                    | 0      |
 | Kit de herbalismo (herramientas de oficio) | 2      |
-| Raciones de viaje x4                       | 2      |
-| Yesca y pedernal                           | 0.5    |
-| 7.150 ฿                                    | 0      |
+| Vendas (∞)                                 | 0      |
 
 ## Trasfondo
 
