@@ -122,7 +122,7 @@ ataques:
 | **Congelar**        | 2 Pod |  -   | Al impactar: Ins DES 12+ o Inmovilizado. Si supera → Frenado |
 
 ### 🏴‍☠️ Notas Juegos Piratas
-- **Acelerar**: +3 sub al aliado tocado. Acción libre
+- **Acelerar**: +3 sub Mov y +1 DES al aliado tocado. Acción libre
 - **Emboscada**: Subterfugio vs Alerta → +1d6 daño si ganas
 - **Mov**: 6 sub
 

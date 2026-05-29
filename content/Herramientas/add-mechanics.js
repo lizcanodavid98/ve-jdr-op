@@ -70,6 +70,8 @@ const mechanicsPage = `
 
         <div style="font-family: 'Pirata One', cursive; font-size: 12pt; color: #4a2c17; border-bottom: 1.5px solid #8b5a2b; margin-bottom: 2mm;">Glosario</div>
         <div style="font-size: 8pt;">
+          <b>Sub</b> — Subcasilla (2m). Unidad de movimiento<br>
+          <b>Casilla</b> — Casilla grande (4m) = 2×2 sub<br>
           <b>mod.</b> — Modificador (bonus de atributo)<br>
           <b>DC</b> — Dificultad a igualar o superar<br>
           <b>XdY</b> — Tirar X dados de Y caras<br>

@@ -111,6 +111,21 @@ ataques:
 - **Cargas**: 3. Se recuperan al respawnear o volver a base. Recarga manual = 1 turno + botella
 - **Mov**: 6 sub
 
+### Alcoholes especiales (primer disparo tras recargar)
+
+| Bebida | Efecto |
+|--------|--------|
+| Sake/ron | Normal |
+| Whisky | 1d6+1 + aliado +1d4 daño próximo ataque |
+| Aguardiente | 1d6+1 + Ins CON 12+ o Quemado |
+| Hidromiel | No ataca. Cura 1d6 a 1 aliado a la vista |
+| Piña colada | 1d6+1. Todos 3 sub (aliados incl.): Aletargado 1 asalto |
+| Cerveza | +1d4 extra pero Bardolo Aturdido 1 asalto |
+| Vino tinto | 1d6+1. Objetivo: Deprimido |
+| Absenta | 1d6+1. Todos 3 sub (aliados incl.): Ins SAB 11+ o Confuso |
+| Vodka | 1d6+1 + Ins CON 11+ o Frenado |
+| Ginebra | 1d6+1 + 1 aliado: +1 DEF 2 asaltos |
+
 ### Acciones generales (cualquier PJ)
 
 | Acción | Efecto |
