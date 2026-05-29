@@ -9,7 +9,7 @@
     "berries": "—", "bultos": "3",
     "bounty": "฿15.000.000",
     "trasfondo": "Leyenda pirata de una era olvidada, mantenido vivo por su fruta.",
-    "objetivos": "Probar todos los brebajes del mundo y encontrar gente interesante con quien compartirlos.",
+    "objetivos": "Probar todos los brebajes del mundo y encontrar gente interesante con quien compartirlos",
     "notas": "Dragón gordo retirado que escupe whisky ardiendo. En forma híbrida es un dracónido rechoncho del tamaño de un niño. En forma completa, un dragón del tamaño de un humano grande."
   },
   {
@@ -21,8 +21,8 @@
     "equipo": [["Vendas (∞)","0",""]],
     "berries": "—", "bultos": "0",
     "bounty": "฿12.000.000",
-    "trasfondo": "Cartógrafo del Ejército Revolucionario. Mapeaba posiciones marines desde el aire.",
-    "objetivos": "Encontrar a los supervivientes de su célula — o confirmar que no queda nadie.",
+    "trasfondo": "Cartógrafo de reconocimiento del Ejército Revolucionario. Mapeaba posiciones marines desde el aire hasta que una misión salió mal y su célula fue desmantelada. Ahora vuela solo.",
+    "objetivos": "Encontrar a los supervivientes de su célula — o confirmar que no queda nadie",
     "notas": "Vuelo: Mov 12 (vuelo) / Mov 9 (tierra). No puede volar con alas mojadas (~1 turno para secarse)."
   },
   {
@@ -31,11 +31,11 @@
     "pv": 22, "def": 12, "atq": "+0", "ins": "+3", "pod": "—", "mov": 12,
     "sk": [2,0,1,1,3,1],
     "talentos": ["Emboscar — Ventaja Subterfugio, +1d6 a desprevenidos","Adaptable — +1 Instintos (incluido)","Lucha con Espada — +1 Atq y +1 daño con espadas","Toxicología — Venenos: 1d4+1 dosis, DC 12"],
-    "equipo": [["Espada Aguijón","1",""],["Daga ×2","1",""],["Kit de venenos","2","Oficio"],["Vendas (∞)","0",""]],
+    "equipo": [["Espada Aguijón","1",""],["Daga ×2","1",""],["Kit de venenos (oficio)","2",""],["Vendas (∞)","0",""]],
     "berries": "—", "bultos": "4",
     "bounty": "฿15.000.000",
     "trasfondo": "Asesina a sueldo que se cansó de matar por encargo.",
-    "objetivos": "Catalogar todos los venenos del mundo y crear el antídoto universal.",
+    "objetivos": "Catalogar todos los venenos del mundo y crear el antídoto universal",
     "notas": "Combo: Ocultarse → Ataque con espada envenenada → 1d6+3 + 1d6 (emboscada) + Envenenado DC 12."
   },
   {
@@ -57,11 +57,11 @@
     "pv": 19, "def": 12, "atq": "+1", "ins": "+2", "pod": "—", "mov": 12,
     "sk": [0,3,3,1,1,0],
     "talentos": ["Cuerpo Modificado — +1 DEF. Cañón sónico integrado","Dependencia de Combustible — 3 cargas, recargar con alcohol","Música — 3 insp/descanso largo. +1d6 a un aliado","Voluntad de Hierro — Ventaja vs mental/miedo"],
-    "equipo": [["Guitarra (cañón sónico)","1","Arma integrada"],["Daga ×2","1",""],["Botellas de alcohol ×5","2.5","Combustible"],["Vendas (∞)","0",""]],
+    "equipo": [["Guitarra eléctrica (cañón sónico)","1",""],["Daga ×2","1",""],["Botellas de alcohol ×5","2.5","Combustible"],["Vendas (∞)","0",""]],
     "berries": "—", "bultos": "4.5",
     "bounty": "฿10.000.000",
     "trasfondo": "Estrella del rock que decidió que si el mundo no quería escuchar, iba a subir el volumen.",
-    "objetivos": "Que todo el mundo escuche su música — especialmente los que no quieren oírla.",
+    "objetivos": "Que todo el mundo escuche su música — especialmente los que no quieren oírla",
     "notas": "Estrella del rock cyborg con altavoz integrado. Provoca al Gobierno Mundial con canciones incendiarias. Su guitarra ES su arma."
   },
   {
@@ -73,8 +73,8 @@
     "equipo": [["Daga ×2","1",""],["Vendas (∞)","0",""]],
     "berries": "—", "bultos": "1",
     "bounty": "฿32.000.000",
-    "trasfondo": "Huérfano de Sabaody que aprendió a vivir solo en las calles. Robó la fruta a un Tenryubito.",
-    "objetivos": "Ser tan rápido que nadie pueda atraparlo nunca más.",
+    "trasfondo": "Huérfano de Sabaody que aprendió a vivir solo en las calles. Robó la fruta a un Tenryubito y ahora es buscado por la marina.",
+    "objetivos": "Ser tan rápido que nadie pueda atraparlo nunca más",
     "notas": "Luchador 1 / Usuario de Fruta 2. Tiene las habilidades sociales de un perro sarnoso."
   },
   {
@@ -87,7 +87,7 @@
     "berries": "—", "bultos": "0.5",
     "bounty": "฿15.000.000",
     "trasfondo": "Ex-gladiador del Coliseo de Dressrosa que luchaba por su libertad. Huyó cuando cayó Doflamingo.",
-    "objetivos": "Encontrar y retar a los luchadores más fuertes del mundo.",
+    "objetivos": "Encontrar y retar a los luchadores más fuertes del mundo",
     "notas": "Jugador de voleibol sobrenatural. Crea pelotas de energía cinética y encadena acciones de voleibol. Velocidad Extrema: actuar primero 1/combate."
   },
   {
@@ -96,11 +96,11 @@
     "pv": 14, "def": 11, "atq": "+0", "ins": "+3", "pod": 6, "mov": 12,
     "sk": [2,3,0,2,0,1],
     "talentos": ["Voz de la Naturaleza — Ventaja Superv/Alerta en vegetación","Adaptable — +1 Instintos (incluido)","Fruta Paramecia (Shoku Shoku no Mi — Vegetación)","Medicina — Vendas curan 1d6. Curar en combate (1/aliado)"],
-    "equipo": [["Bastón","1",""],["Kit de medicina","2","Oficio"],["Vendas (∞)","0",""]],
+    "equipo": [["Bastón de madera","1",""],["Kit de herbalismo (herramientas de oficio)","2",""],["Vendas (∞)","0",""]],
     "berries": "—", "bultos": "3",
     "bounty": "฿18.000.000",
     "trasfondo": "Herbalista de una isla de primavera eterna que buscaba plantas raras cuando comió una fruta extraña.",
-    "objetivos": "Catalogar todas las especies de plantas del mundo entero.",
+    "objetivos": "Catalogar todas las especies de plantas del mundo entero",
     "notas": "Conexión Ohara: Los eruditos la contactaron por sus conocimientos sobre especies vegetales antiguas que aparecen en los Poneglyphs."
   },
   {
@@ -109,11 +109,11 @@
     "pv": 23, "def": 11, "atq": "+1", "ins": "+3", "pod": "—", "mov": 15,
     "sk": [2,1,0,0,3,2],
     "talentos": ["Tamaño Diminuto — Ventaja Subterfugio, desventaja enemiga","Fuerza Insólita — FUE normal. Ventaja FUE si sorprende","Lucha a Dos Manos — +1 Atq y +1 daño (2 manos)","Ataques Múltiples — Al abatir: ataque extra (máx=nivel)","Flauta Terrorífica — Oculto: todos 10m → Sobresaltado"],
-    "equipo": [["Hacha de Batalla","2","2 manos"],["Daga ×2","1",""],["Flauta","0.5",""],["Vendas (∞)","0",""]],
+    "equipo": [["Hacha de Batalla","2","2 manos"],["Daga ×2","1",""],["Flauta (horrible)","0.5",""],["Vendas (∞)","0",""]],
     "berries": "—", "bultos": "3.5",
     "bounty": "฿8.000.000",
     "trasfondo": "Leñador en Green Bit que se subió a un barco mercante y ahora no sabe volver a casa.",
-    "objetivos": "Volver a casa (no recuerda el nombre de la isla, solo sabrá que es su casa cuando llegue).",
+    "objetivos": "Volver a casa (no recuerda el nombre de la isla, solo sabrá que es su casa cuando llegue)",
     "notas": "La flauta suena como un gato pisado. Chancho cree que toca bien."
   },
   {
@@ -125,8 +125,8 @@
     "equipo": [["Pistola de chispa","1",""],["Daga ×2","1",""],["Vendas (∞)","0",""]],
     "berries": "—", "bultos": "2",
     "bounty": "฿10.000.000",
-    "trasfondo": "Cantante en la Isla Gyojin. Siempre ha tenido dos voces en su cabeza. Huyó cuando la Sombra hizo algo imperdonable.",
-    "objetivos": "Aprender a convivir con sus dos personalidades (o elegir una).",
+    "trasfondo": "Cantante en la Isla Gyojin. Siempre ha tenido dos voces en su cabeza — una dulce y una cruel. Huyó cuando la Sombra hizo algo imperdonable una noche.",
+    "objetivos": "Aprender a convivir con sus dos personalidades (o elegir una)",
     "notas": "Forma: Piernas en tierra, cola en agua. Doble Personalidad: Sombra es egoísta y agresiva pero no suicida."
   },
   {
@@ -139,7 +139,7 @@
     "berries": "—", "bultos": "3",
     "bounty": "฿14.000.000",
     "trasfondo": "Cazadora que protegía los arrecifes de la Isla Gyojin. Hundió barcos esclavistas.",
-    "objetivos": "Que ningún Gyojin vuelva a ser capturado.",
+    "objetivos": "Que ningún Gyojin vuelva a ser capturado",
     "notas": "Pez arquero. Escupe agua a presión letal (1d8+3, 80m). Cerca del mar: munición infinita. En tierra: 5 disparos/cantimplora."
   },
   {
@@ -152,7 +152,7 @@
     "berries": "—", "bultos": "3",
     "bounty": "฿12.000.000",
     "trasfondo": "Último superviviente de un clan Oni exterminado por el Gobierno Mundial.",
-    "objetivos": "Encontrar un lugar donde los Oni puedan vivir sin ser temidos.",
+    "objetivos": "Encontrar un lugar donde los Oni puedan vivir sin ser temidos",
     "notas": "Muro inamovible. DEF 14 con Guardia Firme (no moverse). 29 PV. Cuernos: carga 6m → 1d8+2 + derribo."
   }
 ]
