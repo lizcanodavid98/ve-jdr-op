@@ -162,6 +162,8 @@ ataques:
 | **Perfect Receive** | Recepción → Colocación → Remate | Remate hace daño **×2** (el +1d6 del Set no se suma; el ×2 lo reemplaza) |
 | **Stuff Block** | Bloqueo → Recepción → Finta del Colocador | Finta del Colocador aplica **[[Aturdido]]** (en vez de Confuso) |
 
+<!-- PAGE BREAK -->
+
 ### Ultimate
 
 | Nombre | Requisito | Coste | Efecto |
