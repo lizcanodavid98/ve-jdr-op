@@ -135,7 +135,7 @@ ataques:
 | **Atacar** | 1d20 + Bonus ≥ DEF rival → daño |
 | **Moverse** | Hasta tu Mov en sub (8 direcciones) |
 | **Vendas** | Cura 1d4 a ti mismo. Puedes moverte, no atacar |
-| **Prepararse** | Renuncias a atacar. Si enemigo entra en tu CaC → ataque gratis (1 vez). Voladores no lo activan |
+| **Prepararse** | Renuncias a atacar. Si enemigo entra en tu alcance → ataque gratis (1 vez). CaC o distancia (elegir al prepararse). Voladores solo activables con distancia |
 | **Maniobra** | Sustituye ataque: Empujar/Derribar/Desarmar/Agarrar/Provocar |
 
 ### Maniobras de Luchador (sustituyen ataque, no hacen daño)
