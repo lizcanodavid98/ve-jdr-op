@@ -103,7 +103,7 @@ ataques:
 | Nombre            | Bonus | Daño   | Usos |
 | ----------------- | :---: | :----: | :--: |
 | Pistola de chispa |  +2   | 1d6+1  |  ∞ (recargar 1 asalto)  |
-| Daga              |  +0   | 1d4-1  |  ∞   |
+| Daga              |  +2   | 1d4+1  |  ∞   |
 | Daga (lanzada)    |  +2   | 1d4+1  |  ∞   |
 
 ## Doble Personalidad
@@ -119,7 +119,7 @@ Cambiar = acción libre. **Cooldown 3 turnos** tras cambiar.
 
 | Aspecto | Detalle |
 |---------|---------|
-| **Iniciar** | Acción de su turno. Elige efecto + volumen |
+| **Iniciar** | Acción de su turno. Elige efecto (Dormir/Hipnotizar o Aterrorizar/Enloquecer si Sombra) + volumen |
 | **Mantener** | Puede moverse. No puede atacar ni usar otras acciones |
 | **Salvación** | SAB ≥ 15 al inicio del turno del afectado |
 | **Se rompe** | Nereïda recibe daño, deja de cantar, o afectado sale del área |
@@ -136,12 +136,12 @@ Cambiar = acción libre. **Cooldown 3 turnos** tras cambiar.
 
 ### Efectos
 
-| Efecto | Estado | Se rompe con daño |
+| Efecto | Estado | Restricción |
 |---|---|---|
-| Dormir | Dormido — pierde turno, -4 DEF | ✅ Sí |
-| Hipnotizar | Hipnotizado — pierde turno, -2 DEF, se acerca 2 sub | ❌ |
-| Aterrorizar | Aterrorizado — -1 Atq, debe huir | ❌ |
-| Enloquecer | Enloquecido — ataca al más cercano | ❌ |
+| Dormir | Dormido — pierde turno, -4 DEF. Se rompe con daño | — |
+| Hipnotizar | Hipnotizado — pierde turno, -2 DEF, se acerca 2 sub | — |
+| Aterrorizar | Aterrorizado — -1 Atq, debe huir | Solo Sombra |
+| Enloquecer | Enloquecido — ataca al más cercano | Solo Sombra |
 
 ### 🏴‍☠️ Notas Juegos Piratas
 - **Pistola de chispa**: alcance 7 sub

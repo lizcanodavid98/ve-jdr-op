@@ -102,7 +102,7 @@ ataques:
 | Nombre                   | Bonus | Daño  |    Usos     |
 | ------------------------ | :---: | :---: | :---------: |
 | Cañón Sónico (guitarra)  |  +2   | 1d6+1 | 2 usos/carga |
-| Daga                     |  +1   |  1d4  |      ∞      |
+| Daga                     |  +2   | 1d4+1 |      ∞      |
 | Daga (lanzada)           |  +2   | 1d4+1 |      ∞      |
 
 ### 🏴‍☠️ Notas Juegos Piratas

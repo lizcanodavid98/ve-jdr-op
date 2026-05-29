@@ -116,13 +116,13 @@ ataques:
 
 | Técnica             | Coste | Daño | Efecto |
 | ------------------- | :---: | :--: | ------ |
-| **Acelerar**        | 1 Pod |  -   | Acción libre. Tú o aliado tocado: Acelerado (+3 sub Mov, +1 DES, 1 asalto) |
+| **Acelerar**        | 1 Pod |  -   | Acción libre. Tú o aliado tocado: Acelerado (+3 sub Mov, +1 mod. DES, 1 asalto) |
 | **Golpe Acelerado** | 1 Pod | +1d6 | +1d6 daño a un ataque CaC |
 | **Freno**           | 1 Pod |  -   | Al impactar: Frenado (-1 Atq, -1 DEF, -1 dmg, ½ Mov, 1 asalto). Sin salvación |
 | **Congelar**        | 2 Pod |  -   | Al impactar: Ins DES 12+ o Inmovilizado. Si supera → Frenado |
 
 ### 🏴‍☠️ Notas Juegos Piratas
-- **Acelerar**: +3 sub Mov y +1 DES al aliado tocado. Acción libre
+- **Acelerar**: +3 sub Mov y +1 mod. DES al aliado tocado. Acción libre
 - **Emboscada**: Subterfugio vs Alerta → +1d6 daño si ganas
 - **Mov**: 6 sub
 

@@ -103,7 +103,7 @@ ataques:
 | --------------- | :---: | :----: | :--: |
 | Pistola de Agua |  +4 (+6 quieta)  | 1d8+3  | 5/cantimplora |
 | Puñetazo        |  +2   | 1d4+1  |  ∞   |
-| Daga            |  +2   | 1d4+1  |  ∞   |
+| Daga            |  +3   | 1d4+2  |  ∞   |
 | Daga (lanzada)  |  +4   | 1d4+3  |  ∞   |
 
 ## Pistola de Agua
