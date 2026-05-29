@@ -58,6 +58,13 @@ function mdToHTML(section) {
     // Skip NOTE callouts
     if (line.startsWith('> [!NOTE]') || (line.startsWith('> ') && !line.startsWith('> -') && !line.startsWith('> **'))) continue;
 
+    // Page break marker
+    if (line.trim() === '<!-- PAGE BREAK -->') {
+      if (inTable) { html += mdTableToHTML(tableLines.join('\n')); tableLines = []; inTable = false; }
+      html += '</div></div><div style="page-break-before: always; width: 210mm; height: 297mm; background: #f4e8c1; position: relative; overflow: hidden;"><div style="position: absolute; inset: 4mm; border: 2px solid #8b5a2b; border-radius: 2px; pointer-events: none; z-index: 3;"></div><div style="position: relative; z-index: 2; padding: 8mm 10mm 6mm; font-family: \'IM Fell English\', serif; font-size: 9pt; color: #1a1a1a;">';
+      continue;
+    }
+
     if (line.trim().startsWith('|')) {
       tableLines.push(line);
       inTable = true;
