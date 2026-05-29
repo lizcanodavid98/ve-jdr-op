@@ -105,6 +105,11 @@ ataques:
 | Daga               |  +3   | 1d4+2  |  ∞   |
 | Daga (lanzada)     |  +2   | 1d4+1  |  ∞   |
 
+### 🏴‍☠️ Notas Juegos Piratas
+- **Electro**: +1d4 eléctrico, 2 usos. Se recupera al respawnear
+- **Nodachi**: 1d10+3 (+4 Atq). CaC adyacente
+- **Mov**: 6 sub
+
 ## Equipo
 
 > [!NOTE] Carga

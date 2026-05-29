@@ -108,43 +108,46 @@ ataques:
 
 ## Doble Personalidad
 
-Nereïda tiene dos personalidades. El jugador elige cuál está activa y puede cambiar como acción libre (1 vez por asalto).
-
 | Personalidad | Bonus |
 |---|---|
-| **Serena** (la buena) | Puede usar Inspiraciones y Canto de Sirena. Ventaja Comunicación (persuadir/calmar) |
-| **Sombra** (la mala) | +1 Atq, +1 daño, +2 Subterfugio, ventaja Comunicación (mentir/intimidar). No puede usar Inspiraciones |
+| **Serena** (la buena) | Inspiraciones + Canto de Sirena. Ventaja Comunicación (persuadir/calmar) |
+| **Sombra** (la mala) | +1 Atq, +1 daño, +2 Subterfugio, acceso a Grito. No puede usar Inspiraciones |
 
-Ambas personalidades pueden usar el Canto de Sirena, pero solo Sombra puede cantar a volumen **Grito**.
+Cambiar = acción libre. **Cooldown 3 turnos** tras cambiar.
 
 ## Canto de Sirena
 
-Nereïda canta y elige un efecto. Mientras cante, los afectados permanecen bajo el estado. Gasta su turno cada asalto para mantenerlo.
-
 | Aspecto | Detalle |
 |---------|---------|
-| **DC** | 15 (10 + mod. CAR + nivel Especialista) |
-| **Resistir** | Ins SAB ≥ DC |
-| **Mantener** | Gasta su turno cada asalto. Puede cambiar de efecto al mantener |
-| **Se rompe** | Nereïda deja de cantar, recibe daño, o daño al afectado (solo Dormido) |
-| **Inmunes** | Sordos, Haki de Observación |
+| **Iniciar** | Acción de su turno. Elige efecto + volumen |
+| **Mantener** | Puede moverse. No puede atacar ni usar otras acciones |
+| **Salvación** | SAB ≥ 15 al inicio del turno del afectado |
+| **Se rompe** | Nereïda recibe daño, deja de cantar, o afectado sale del área |
+| **Cooldown** | 1 turno sin cantar tras terminar |
+| **Coste** | Gratis |
 
 ### Volumen
 
 | Volumen | Área | Restricción |
 |---|---|---|
-| **Susurro** | 1 objetivo adyacente (3m) | — |
-| **Voz** | Todos los enemigos a 10m | — |
-| **Grito** | Todos a 20m (**aliados incluidos**) | Solo personalidad Sombra |
+| **Susurro** | Adyacente (1 sub), hasta 2 objetivos | — |
+| **Voz** | 2 sub radio | — |
+| **Grito** | 5 sub radio (**aliados incluidos**) | Solo Sombra |
 
-### Efectos a elegir
+### Efectos
 
-| Efecto | Estado aplicado | Se rompe con daño al afectado |
+| Efecto | Estado | Se rompe con daño |
 |---|---|---|
-| Dormir | [[Dormido]] — pierde turno, -4 DEF | ✅ Sí |
-| Hipnotizar | [[Hipnotizado]] — pierde turno, -2 DEF, se acerca 3m | ❌ Solo si Nereïda para |
-| Aterrorizar | [[Aterrorizado]] — -1 Atq, debe huir | ❌ Solo si Nereïda para |
-| Enloquecer | [[Enloquecido]] — ataca al más cercano (aliado o enemigo) | ❌ Solo si Nereïda para |
+| Dormir | Dormido — pierde turno, -4 DEF | ✅ Sí |
+| Hipnotizar | Hipnotizado — pierde turno, -2 DEF, se acerca 2 sub | ❌ |
+| Aterrorizar | Aterrorizado — -1 Atq, debe huir | ❌ |
+| Enloquecer | Enloquecido — ataca al más cercano | ❌ |
+
+### 🏴‍☠️ Notas Juegos Piratas
+- **Pistola de chispa**: alcance 7 sub
+- **Inspiraciones**: 3 por respawn
+- **Mov**: 6 sub (tierra), 12 sub (agua)
+- **Inmunes al canto**: sordos, fuera del área
 
 ## Equipo
 

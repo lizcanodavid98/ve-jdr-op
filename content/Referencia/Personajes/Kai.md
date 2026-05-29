@@ -108,7 +108,7 @@ ataques:
 
 ## Pistola de Agua
 
-Kai comprime agua en sus branquias y la dispara como un proyectil a presión letal. Funciona como un rifle (1d8, 80m) pero usa agua como munición.
+Kai comprime agua en sus branquias y la dispara como un proyectil a presión letal.
 
 | Aspecto | Detalle |
 |---------|---------|
@@ -117,6 +117,12 @@ Kai comprime agua en sus branquias y la dispara como un proyectil a presión let
 | **Cerca del agua** (mar, río) | Munición infinita (beber acción libre) |
 | **Bajo el agua** | No necesita recargar — disparo libre cada asalto |
 | **En tierra seca** | Limitada a sus cantimploras (10 disparos con 2 cantimploras) |
+
+### 🏴‍☠️ Notas Juegos Piratas
+- **Pistola de agua**: alcance 12 sub. Munición infinita (río en el mapa)
+- **Puntería Letal**: +2 Atq si no te mueves (total +6 quieta)
+- **Mov**: 6 sub (tierra), 9 sub (agua)
+- **Fuerza Abisal**: ventaja FUE y +1 daño CaC bajo el agua
 
 ## Equipo
 

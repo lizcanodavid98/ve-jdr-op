@@ -105,15 +105,20 @@ ataques:
 
 ## Técnicas de Fruta (Shoku Shoku no Mi)
 
-| Técnica                 | Coste  |      Daño      | Efecto                                                                                                          |                                                                              Aclaración                                                                              |
-| ----------------------- | :----: | :------------: | --------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| **Hojas curativas**     | Gratis |       -        | Puede hacer crecer hojas enormes de sus manos que usa como vendas.                                              |                                                                                  -                                                                                   |
-| **Latigazo de Liana**   | 1 Pod  | 1d6 + mod. DES | Ataque a distancia (10m), 1d6 + mod. DES                                                                        |                                                                                  -                                                                                   |
-| **Enredadera**          | 1 Pod  |   1d4/turno    | Al impactar, aplica [[Enredado]] (no se mueve, 1d4 daño/turno, FUE 10+nivel UdF para liberarse)                 |                                                            Enemigo tiene que superar prueba de FUERZA 13+                                                            |
-| **Esporas Somníferas**  | 2 Pod  |       -        | Área 6m. Ins CON 10+nivel UdF o [[Dormido]]. Si supera: [[Aletargado]] 1 asalto salvo Ins CON 15+nivel UdF      | Enemigo tiene que superar prueba de CONSTITUCION 13+ o se queda [[Dormido]]. Si supera la tirada, tiene que superar prueba de CONSITUCION 18+ o queda [[Aletargado]] |
-| **Escudo de Corteza**   | 1 Pod  |       -        | Reacción: reduce daño a un aliado adyacente en 1d6                                                              |                                                    Es una reacción (se puede usar cuando es el turno del enemigo)                                                    |
-| **Crecimiento Salvaje** | 2 Pod  |       -        | Crea [[Terreno Difícil]] en área 6m, o muro/puente de vegetación (estructuras en general)                       |                                                                                  -                                                                                   |
-| **Enchantix**           | 3 Pod  |       -        | Acción libre. Le crecen alas de hada: volar (Mov 9), +2 DEF, +1 a todas las tiradas, +5 PV temp. Dura 3 asaltos |                                                 Todos los bonus duran hasta que acabe la transformación (3 asaltos)                                                  |
+| Técnica                 | Coste  |      Daño      | Efecto |
+| ----------------------- | :----: | :------------: | ------ |
+| **Hojas curativas**     | Gratis |       -        | Hojas enormes que usa como vendas |
+| **Latigazo de Liana**   | 1 Pod  | 1d6 + mod. DES | Alcance 5 sub |
+| **Enredadera**          | 1 Pod  |   1d4/turno    | Al impactar: Enredado (no se mueve, 1d4 dmg/turno, FUE 13+ para liberarse) |
+| **Esporas Somníferas**  | 2 Pod  |       -        | Lanzar 5 sub, radio 2 sub. Ins CON 13+ o Dormido. Si supera: Ins CON 18+ o Aletargado |
+| **Escudo de Corteza**   | 1 Pod  |       -        | Reacción: reduce daño a aliado adyacente en 1d6 |
+| **Crecimiento Salvaje** | 2 Pod  |       -        | Lanzar 5 sub. Terreno difícil radio 2 sub (3 asaltos) O muro 3 sub largo (10 PV, permanente) |
+| **Enchantix**           | 3 Pod  |       -        | Acción libre. Volar, +2 DEF, +1 a todo, +5 PV temp. Dura 3 asaltos |
+
+### 🏴‍☠️ Notas Juegos Piratas
+- **Medicina**: cura 1d6 a aliado adyacente, gasta turno. 1 vez por aliado hasta respawnear
+- **Mov**: 6 sub (tierra). Enchantix: vuelo (mismas reglas de vuelo: -2 DEF, 2 sub para mantenerse)
+- **Crecimiento (muro)**: bloquea línea de visión totalmente. 10 PV, destruible
 
 ## Equipo
 
