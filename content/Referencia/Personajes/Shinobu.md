@@ -125,8 +125,18 @@ ataques:
 ### 🏴‍☠️ Notas Juegos Piratas
 - **Emboscada**: Subterfugio vs Alerta → +1d6 daño
 - **Venenos**: 4-5 dosis, elige al inicio del minijuego. DC 12. Se recuperan al respawnear
+- **Aplicar**: acción libre, permanece en arma hasta impactar
 - **Daga lanzada**: alcance 3 sub
 - **Mov**: 6 sub
+
+### Tipos de veneno (elegir al inicio, Ins CON ≥ 12)
+
+| Veneno | Formato | Efecto si falla |
+|--------|---------|-----------------|
+| **Básico** | Contacto/Inyectado | Envenenado (1d4 dmg/turno, CON 12+ fin turno para purgar) |
+| **Somnífero** | Inhalado | Dormido (pierde turno, -4 DEF, se despierta con daño) |
+| **Debilitante** | Contacto/Inyectado | Frenado (-1 Atq, -1 DEF, -1 dmg, ½ Mov, 1 asalto) |
+| **Irritante** | Inhalado | Cegado (desventaja ataques, 2 asaltos) |
 
 ### Acciones generales (cualquier PJ)
 
