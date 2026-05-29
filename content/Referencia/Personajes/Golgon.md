@@ -126,7 +126,7 @@ ataques:
 ### 🏴‍☠️ Notas Juegos Piratas
 - **Vuelo**: -2 DEF, gasta 2 sub de Mov para despegar (solo el turno que sube). Una vez arriba, Mov completo (8 sub). No puede llevar pelota, abrir cofres ni atacar CaC
 - **Transformación**: al respawnear vuelve a forma base (debe gastar 4 Pod de nuevo)
-- **Mov**: 8 sub (tierra), 8 sub (vuelo)
+- **Mov**: 8 sub (tierra), 6 sub (vuelo)
 - **Alcohol**: 3 cargas, se recuperan al respawnear o volver a base
 
 ### Acciones generales (cualquier PJ)

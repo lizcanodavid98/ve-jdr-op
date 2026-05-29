@@ -36,6 +36,7 @@ categoría: Mecánicas
 | **[[Inconsciente]]**             | Pierde su turno, -4 DEF                | No                              |       X asaltos (fijo)       |
 | **[[Inmovilizado]]**             | Pierde su turno, -1 DEF                | DES 11+ inicio de turno         | Hasta salvación (máx fuente) |
 | **[[Quemado]]**                  | 1d4 fuego al inicio de su turno        | No                              |       1 asalto (fijo)        |
+| **[[Preparado]]**                | Ataque si enemigo entra en CaC         | No (se consume al dispararse)   |          Especial            |
 | **[[Provocado]]**                | Solo puede atacar al provocador        | No                              |       1 asalto (fijo)        |
 | **[[Sobresaltado por Chancho]]** | Desventaja DES                         | Alerta vs Subterfugio           |       1 asalto (fijo)        |
 | **[[Terreno Difícil]]**          | ½ Mov, ventaja enemiga a distancia     | No                              |          Especial            |
@@ -45,11 +46,21 @@ categoría: Mecánicas
 
 ## Notas generales
 
-- Un personaje solo puede tener **un estado** a la vez. Si recibe un nuevo estado, reemplaza al anterior
+- Los estados se clasifican en **4 categorías**. Un personaje puede tener **1 buff + 1 debuff + cualquier número de posicionales/maniobra** a la vez
+- Un nuevo buff reemplaza al buff anterior. Un nuevo debuff reemplaza al debuff anterior
 - Si un estado no indica duración, dura **hasta que se supere la salvación**
 - Las salvaciones usan **Instintos + mod. del atributo indicado** salvo que se diga lo contrario
 - La dificultad estándar es **11+**, pero la fuente del efecto puede indicar otra
 - Los estados con `maxAsaltos` se disipan automáticamente al llegar al límite aunque no se supere la salvación
+
+### Categorías de estados
+
+| Categoría | Regla de apilamiento | Estados |
+|-----------|---------------------|---------|
+| **Buff** | Máx 1. Nuevo reemplaza anterior | Acelerado, Alentado |
+| **Debuff** | Máx 1. Nuevo reemplaza anterior | Aletargado, Asustado, Aterrorizado, Aturdido, Cegado, Confuso, Deprimido, Dormido, Enloquecido, Envenenado, Frenado, Hipnotizado, Inconsciente, Inmovilizado, Quemado, Sobresaltado por Chancho |
+| **Posicional** | Sin límite. Se acumula con buff/debuff | Volando, Derribado, Desarmado, Preparado, Terreno Difícil |
+| **Maniobra** | Sin límite. Se acumula con buff/debuff | Provocado, Agarrado, Atrapado, Enredado |
 
 ### Momento de la salvación
 
