@@ -137,6 +137,10 @@ ataques:
 | **Somnífero** | Inhalado | Dormido (pierde turno, -4 DEF, se despierta con daño) |
 | **Debilitante** | Contacto/Inyectado | Frenado (-1 Atq, -1 DEF, -1 dmg, ½ Mov, 1 asalto) |
 | **Irritante** | Inhalado | Cegado (desventaja ataques, 2 asaltos) |
+| **Paralizante** | Contacto/Inyectado | Inmovilizado (pierde turno, -1 DEF, DES 12+ inicio turno, máx 2 asaltos) |
+| **Incapacitante** | Inyectado/Ingestión | Aturdido (pierde turno, CON 12+ inicio turno, máx 3 asaltos) |
+| **Neurotóxico** | Inhalado/Inyectado | Confuso (ataca al azar, SAB 12+ fin turno) |
+| **Letal** | Inyectado | Envenenado 2d4 dmg/turno (CON 12+ fin turno para purgar) |
 
 ### Acciones generales (cualquier PJ)
 

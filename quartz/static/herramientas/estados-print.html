@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Estados - Juegos Piratas</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+@page { size: A4; margin: 10mm; }
+body { font-family: 'Crimson Text', serif; font-size: 9pt; color: #1a1a1a; background: #f4e8c1; padding: 10mm; line-height: 1.3; }
+h1 { font-family: 'Pirata One', cursive; font-size: 20pt; color: #4a2c17; border-bottom: 3px double #8b5a2b; padding-bottom: 2mm; margin-bottom: 4mm; text-align: center; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.state { border: 1px solid #8b5a2b; border-radius: 2px; padding: 2mm 3mm; background: rgba(255,255,255,0.3); break-inside: avoid; }
+.state-name { font-family: 'Pirata One', cursive; font-size: 10pt; color: #4a2c17; margin-bottom: 1mm; }
+.state-effect { font-size: 8.5pt; margin: 0.5mm 0; }
+</style>
+</head>
+<body>
+<h1>🎭 Estados</h1>
+<div class="grid">
+<div class="state"><div class="state-name">⚡ Acelerado (+6 Mov, +1 DES)</div>
+<div class="state-effect">• <b>+6 Mov</b> (movimiento aumentado)</div>
+<div class="state-effect">• <b>+1 al mod. de DES</b> → +1 DEF, +1 a tiradas de ataque a distancia, +1 al daño a distancia</div>
+<div class="state-effect">• Sin salvación: dura hasta el final del siguiente turno del objetivo (1 asalto)</div>
+<div class="state-effect">• Fuente: Acelerar (Soku Soku no Mi — Muisu D Ao)</div>
+</div>
+<div class="state"><div class="state-name">🪢 Agarrado (no se mueve)</div>
+<div class="state-effect">• <b>No puede moverse</b> de su posición</div>
+<div class="state-effect">• Puede atacar con <b>desventaja</b></div>
+<div class="state-effect">• Al inicio de su turno: tira <b>FUE 11+</b> como acción libre. Éxito = se libera</div>
+</div>
+<div class="state"><div class="state-name">📣 Alentado (+2 Moral)</div>
+<div class="state-effect">• <b>+2 Moral</b> mientras la fuente del aliento siga en pie</div>
+<div class="state-effect">• Se pierde automáticamente si la fuente cae o huye</div>
+<div class="state-effect">• Sin salvación: dura mientras la condición se mantenga</div>
+</div>
+<div class="state"><div class="state-name">😴 Aletargado (-1 Atq/-1 dmg)</div>
+<div class="state-effect">• <b>-1 Atq</b> y <b>-1 daño</b> a todos sus ataques</div>
+<div class="state-effect">• Sin salvación: dura los asaltos indicados por la fuente</div>
+</div>
+<div class="state"><div class="state-name">😱 Asustado (-1 Atq, huye)</div>
+<div class="state-effect">• <b>-1 Atq</b> y <b>debe alejarse</b> de la fuente del miedo (usa su movimiento para huir)</div>
+<div class="state-effect">• No puede acercarse voluntariamente a la fuente</div>
+<div class="state-effect">• Al final de su turno: tira <b>1d20 + Ins + mod. SAB ≥ 11</b> para recuperarse</div>
+</div>
+<div class="state"><div class="state-name">😨 Aterrorizado (-1 Atq, huye)</div>
+<div class="state-effect">• <b>-1 Atq</b> y <b>debe alejarse</b> de la fuente (usa su movimiento para huir)</div>
+<div class="state-effect">• <b>Inmunes</b>: sordos, Haki de Observación</div>
+<div class="state-effect">• No puede acercarse voluntariamente a la fuente del canto</div>
+<div class="state-effect">• Sin salvación por turno — solo se rompe si la fuente <b>deja de cantar</b> o <b>recibe daño</b></div>
+</div>
+<div class="state"><div class="state-name">🪤 Atrapado (no se mueve)</div>
+<div class="state-effect">• <b>No puede moverse</b> de su posición</div>
+<div class="state-effect">• Puede atacar y actuar normalmente</div>
+<div class="state-effect">• Al inicio de su turno: tira <b>DES 12+</b> para liberarse (la fuente puede indicar otra dificultad)</div>
+</div>
+<div class="state"><div class="state-name">😵 Aturdido (pierde turno)</div>
+<div class="state-effect">• <b>Pierde su turno</b> si falla la salvación</div>
+<div class="state-effect">• Al inicio de su turno: tira <b>1d20 + Ins + mod. CON ≥ 11</b>. Éxito = actúa normal. Fallo = pierde el turno</div>
+<div class="state-effect">• Se disipa automáticamente tras <b>3 asaltos</b> aunque falle todas las salvaciones</div>
+</div>
+<div class="state"><div class="state-name">👁️ Cegado (desventaja)</div>
+<div class="state-effect">• <b>Desventaja</b> en todas sus tiradas de ataque (tira 2d20, usa el peor)</div>
+<div class="state-effect">• Sin salvación: dura los asaltos indicados por la fuente</div>
+</div>
+<div class="state"><div class="state-name">🌀 Confuso (ataca al azar)</div>
+<div class="state-effect">• Ataca a un <b>objetivo aleatorio</b> dentro de su alcance (tirar dado para determinar)</div>
+<div class="state-effect">• Al final de su turno: tira <b>1d20 + Ins + mod. SAB ≥ 11</b> para recuperarse</div>
+</div>
+<div class="state"><div class="state-name">😢 Deprimido (-1 Atq/-1 DEF)</div>
+<div class="state-effect">• <b>-1 Atq</b> y <b>-1 DEF</b></div>
+<div class="state-effect">• Al final de su turno: tira <b>1d20 + Ins + mod. CAR ≥ 11</b> para recuperarse</div>
+</div>
+<div class="state"><div class="state-name">🦶 Derribado (-1 DEF, desventaja dist.)</div>
+<div class="state-effect">• <b>-1 DEF</b> (más fácil de golpear en el suelo)</div>
+<div class="state-effect">• <b>Desventaja</b> en ataques a distancia (posición incómoda)</div>
+<div class="state-effect">• Se quita gastando <b>2 sub de Mov</b> (levantarse) al inicio de su turno</div>
+<div class="state-effect">• Fuente: Maniobra de Luchador (Derribar), embestida con cuernos (Oni), carga</div>
+</div>
+<div class="state"><div class="state-name">🤲 Desarmado (sin arma, 1d4)</div>
+<div class="state-effect">• Usa <b>puños (1d4)</b> hasta recuperar el arma</div>
+<div class="state-effect">• Se quita recogiendo el arma: <b>1 sub de Mov</b> (debe estar adyacente al arma)</div>
+<div class="state-effect">• Fuente: Maniobra de Luchador (Desarmar)</div>
+</div>
+<div class="state"><div class="state-name">💤 Dormido (-4 DEF, pierde turno)</div>
+<div class="state-effect">• <b>Pierde su turno</b> y tiene <b>-4 DEF</b></div>
+<div class="state-effect">• Se despierta inmediatamente si recibe daño o si hay ruido fuerte adyacente</div>
+<div class="state-effect">• No hay salvación por tirada: solo estímulos externos lo despiertan</div>
+</div>
+<div class="state"><div class="state-name">🦇 Enloquecido (ataca al azar)</div>
+<div class="state-effect">• <b>Inmunes</b>: sordos, Haki de Observación</div>
+<div class="state-effect">• Ataca al <b>objetivo más cercano</b> (aliado o enemigo, sin distinguir)</div>
+<div class="state-effect">• Sin salvación por turno — solo se rompe con <b>daño</b> o si la fuente <b>deja de cantar</b></div>
+</div>
+<div class="state"><div class="state-name">🌿 Enredado (no se mueve, 1d4 dmg)</div>
+<div class="state-effect">• <b>No puede moverse</b> de su posición</div>
+<div class="state-effect">• <b>1d4 daño</b> al inicio de cada turno (espinas, constricción, ácido...)</div>
+<div class="state-effect">• Puede atacar con <b>desventaja</b></div>
+<div class="state-effect">• Al inicio de su turno: tira <b>FUE</b> contra la dificultad de la fuente para liberarse</div>
+</div>
+<div class="state"><div class="state-name">☠️ Envenenado (1d4 dmg/turno)</div>
+<div class="state-effect">• <b>1d4 daño</b> al inicio de cada turno del afectado</div>
+<div class="state-effect">• Al final de su turno: tira <b>1d20 + Ins + mod. CON ≥ 11</b> para purgar el veneno</div>
+</div>
+<div class="state"><div class="state-name">🐌 Frenado (-1 Atq/-1 DEF/-1 dmg)</div>
+<div class="state-effect">• <b>-1 Atq</b>, <b>-1 DEF</b>, <b>-1 daño</b> y <b>½ Mov</b></div>
+<div class="state-effect">• Sin salvación: se disipa al acabar el siguiente turno del objetivo</div>
+</div>
+<div class="state"><div class="state-name">🎵 Hipnotizado (pierde turno, -2 DEF)</div>
+<div class="state-effect">• <b>Pierde su turno</b> (no puede atacar ni moverse libremente)</div>
+<div class="state-effect">• <b>-2 DEF</b> (distraído pero no inconsciente)</div>
+<div class="state-effect">• <b>Inmunes</b>: sordos, Haki de Observación</div>
+<div class="state-effect">• Se acerca <b>3m/turno</b> hacia la fuente del canto</div>
+</div>
+<div class="state"><div class="state-name">💫 Inconsciente (pierde turno)</div>
+<div class="state-effect">• <b>Pierde su turno</b> y tiene <b>-4 DEF</b></div>
+<div class="state-effect">• <b>No</b> se despierta con daño — dura los asaltos indicados por la fuente</div>
+<div class="state-effect">• Sin salvación por tirada: duración fija</div>
+</div>
+<div class="state"><div class="state-name">🧊 Inmovilizado (pierde turno)</div>
+<div class="state-effect">• <b>Pierde su turno</b> (no puede moverse ni atacar)</div>
+<div class="state-effect">• <b>-1 DEF</b> (no puede esquivar)</div>
+<div class="state-effect">• Al inicio de su turno: tira <b>DES</b> contra la dificultad de la fuente para liberarse</div>
+<div class="state-effect">• Se disipa automáticamente tras los asaltos máximos indicados por la fuente</div>
+</div>
+<div class="state"><div class="state-name">⚔️ Preparado (ataque si enemigo entra en CaC)</div>
+<div class="state-effect">• Si un enemigo <b>entra o pasa por su alcance CaC</b>, le hace un ataque (tirada normal)</div>
+<div class="state-effect">• Se consume tras dispararse (<b>1 vez</b>)</div>
+<div class="state-effect">• Puede moverse antes de prepararse</div>
+<div class="state-effect">• Los enemigos que <b>vuelen por encima</b> no lo activan</div>
+</div>
+<div class="state"><div class="state-name">😤 Provocado (solo ataca al provocador)</div>
+<div class="state-effect">• <b>Solo puede atacar</b> al personaje que lo provocó</div>
+<div class="state-effect">• Dura <b>1 asalto</b></div>
+<div class="state-effect">• Fuente: Maniobra de Luchador (Provocar)</div>
+</div>
+<div class="state"><div class="state-name">🔥 Quemado (1d4 fuego)</div>
+<div class="state-effect">• <b>1d4 daño de fuego</b> al inicio de su turno</div>
+<div class="state-effect">• Sin salvación: se apaga automáticamente tras <b>1 asalto</b></div>
+<div class="state-effect">• Fuentes: Chupitazo ardiente, Aliento mañanero, Eructo infernal (Golgon)</div>
+</div>
+<div class="state"><div class="state-name">😱🎵 Sobresaltado (desventaja DES)</div>
+<div class="state-effect">• <b>Desventaja en pruebas de DES</b> durante 1 asalto (incluye ataques a distancia y esquivas)</div>
+<div class="state-effect">• <b>Inmunes</b>: criaturas que no pueden ser sorprendidas (Haki de Observación, Mantra, etc.)</div>
+<div class="state-effect">• Suelta la primera palabra que se le pase por la cabeza (efecto narrativo)</div>
+<div class="state-effect">• Sin salvación: automático para todo el que no supere Alerta vs Subterfugio de Chancho</div>
+</div>
+<div class="state"><div class="state-name">🌿 Terreno Difícil (½ Mov, ventaja dist.)</div>
+<div class="state-effect">• <b>½ Mov</b> (movimiento reducido a la mitad)</div>
+<div class="state-effect">• Los ataques <b>a distancia</b> contra el objetivo tienen <b>ventaja</b> (DJ aplica manualmente)</div>
+<div class="state-effect">• Sin salvación: se quita al abandonar el área afectada</div>
+</div>
+<div class="state"><div class="state-name">🕊️ Volando (-2 DEF, sin CaC)</div>
+<div class="state-effect">• <b>-2 DEF</b> (expuesto, sin cobertura)</div>
+<div class="state-effect">• <b>No puede</b> atacar CaC, recoger objetos, llevar la pelota, abrir cofres</div>
+<div class="state-effect">• <b>Sí puede</b> atacar a distancia, usar poderes, moverse</div>
+<div class="state-effect">• <b>Despegar</b> cuesta 2 sub de Mov (solo el turno que subes). Una vez en el aire, Mov completo</div>
+</div>
+</div>
+</body>
+</html>
