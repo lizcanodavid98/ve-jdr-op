@@ -19,7 +19,7 @@ function equipRows(items, total) {
 function generate(c) {
   let html = template;
   // Title
-  html = html.replace('Ficha de Personaje — Golgon', `Ficha de Personaje — ${c.nombre}`);
+  html = html.replace('Ficha de Personaje - Golgon', `Ficha de Personaje - ${c.nombre}`);
   // Bounty value
   html = html.replace(/<div class="bounty-value">.*?<\/div>/s, `<div class="bounty-value">${c.bounty}</div>`);
   // Identity fields
