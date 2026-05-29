@@ -120,6 +120,16 @@ ataques:
 - **Mov**: 6 sub (tierra). Enchantix: vuelo (mismas reglas de vuelo: -2 DEF, 2 sub para mantenerse)
 - **Crecimiento (muro)**: bloquea línea de visión totalmente. 10 PV, destruible
 
+### Acciones generales (cualquier PJ)
+
+| Acción | Efecto |
+|--------|--------|
+| **Atacar** | 1d20 + Bonus ≥ DEF rival → daño |
+| **Moverse** | Hasta tu Mov en sub (8 direcciones) |
+| **Vendas** | Cura 1d4 a ti mismo. Puedes moverte, no atacar |
+| **Prepararse** | Renuncias a atacar. Si enemigo entra en tu CaC → ataque gratis (1 vez). Voladores no lo activan |
+
+
 ## Equipo
 
 > [!NOTE] Carga

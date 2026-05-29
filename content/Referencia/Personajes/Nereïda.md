@@ -149,6 +149,16 @@ Cambiar = acción libre. **Cooldown 3 turnos** tras cambiar.
 - **Mov**: 6 sub (tierra), 12 sub (agua)
 - **Inmunes al canto**: sordos, fuera del área
 
+### Acciones generales (cualquier PJ)
+
+| Acción | Efecto |
+|--------|--------|
+| **Atacar** | 1d20 + Bonus ≥ DEF rival → daño |
+| **Moverse** | Hasta tu Mov en sub (8 direcciones) |
+| **Vendas** | Cura 1d4 a ti mismo. Puedes moverte, no atacar |
+| **Prepararse** | Renuncias a atacar. Si enemigo entra en tu CaC → ataque gratis (1 vez). Voladores no lo activan |
+
+
 ## Equipo
 
 > [!NOTE] Carga

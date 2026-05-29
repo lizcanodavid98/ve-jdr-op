@@ -129,6 +129,16 @@ ataques:
 - **Mov**: 8 sub (tierra), 8 sub (vuelo)
 - **Alcohol**: 3 cargas, se recuperan al respawnear o volver a base
 
+### Acciones generales (cualquier PJ)
+
+| Acción | Efecto |
+|--------|--------|
+| **Atacar** | 1d20 + Bonus ≥ DEF rival → daño |
+| **Moverse** | Hasta tu Mov en sub (8 direcciones) |
+| **Vendas** | Cura 1d4 a ti mismo. Puedes moverte, no atacar |
+| **Prepararse** | Renuncias a atacar. Si enemigo entra en tu CaC → ataque gratis (1 vez). Voladores no lo activan |
+
+
 ## Equipo
 
 > [!NOTE] Carga
