@@ -108,7 +108,7 @@ ataques:
 | Técnica                 | Coste  |      Daño      | Efecto |
 | ----------------------- | :----: | :------------: | ------ |
 | **Hojas curativas**     | Gratis |       -        | Hojas enormes que usa como vendas |
-| **Latigazo de Liana**   | 1 Pod  | 1d6 + mod. DES | Alcance 5 sub |
+| **Latigazo de Liana**   | 1 Pod  | 1d6+1 | Alcance 5 sub |
 | **Enredadera**          | 1 Pod  |   1d4/turno    | Al impactar: Enredado (no se mueve, 1d4 dmg/turno, FUE 13+ para liberarse) |
 | **Esporas Somníferas**  | 2 Pod  |       -        | Lanzar 5 sub, radio 2 sub. Ins CON 13+ o Dormido. Si supera: Ins CON 18+ o Aletargado |
 | **Escudo de Corteza**   | 1 Pod  |       -        | Reacción: reduce daño a aliado adyacente en 1d6 |

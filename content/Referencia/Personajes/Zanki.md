@@ -107,7 +107,7 @@ ataques:
 | Hacha de Batalla    |  +4   | 1d8+2  |  ∞   |
 | Embestida (cuernos) |  +4   | 1d8+2  |  ∞ (1d8 solo con carga 6m+)  |
 | Daga                |  +4   | 1d4+2  |  ∞   |
-| Daga (lanzada)      |  +2   | 1d4+1  |  ∞   |
+| Daga (lanzada)      |  +3   | 1d4+1  |  ∞   |
 
 ### 🏴‍☠️ Notas Juegos Piratas
 - **Guardia Firme**: +2 DEF si no te mueves (DEF 14 total)

@@ -108,7 +108,7 @@ ataques:
 | Remate        |  +2   | 1d8+Momentum | ∞ (requiere rally) |
 | Tip           |  +2   | 1d4  | ∞ (requiere rally) |
 | Setter Dump   |  +2   | 1d4  | ∞ (requiere rally) |
-| Daga          |  +0   | 1d4  | ∞ |
+| Daga          |  +2   | 1d4+2  | ∞ |
 
 ## Técnicas de Fruta (Bōru Bōru no Mi)
 
