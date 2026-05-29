@@ -133,6 +133,11 @@ ataques:
 | **Derribar** | -1 DEF, desventaja distancia. Levantarse = 2 sub Mov |
 | **Desarmar** | Sin arma (puños 1d4). Recoger = 1 sub Mov |
 | **Agarrar** | No se mueve. FUE 11+ inicio turno para liberarse. Portador suelta pelota |
+
+### Tras acertar un ataque (además del daño)
+
+| Efecto | Resultado |
+|--------|-----------|
 | **Provocar** | Ins SAB 11+ o solo puede atacar al provocador (1 asalto) |
 | **Intimidar** | Ins SAB 11+ o -1 Atq y debe alejarse (1 asalto) |
 
