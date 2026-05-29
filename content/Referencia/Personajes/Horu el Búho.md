@@ -103,7 +103,7 @@ ataques:
 | Picotazo        |  +2   | 1d4+2  |  ∞   |
 
 ### 🏴‍☠️ Notas Juegos Piratas
-- **Vuelo**: -2 DEF, gasta 2 sub de Mov para mantenerse (quedan 4 horizontales). No puede llevar pelota, abrir cofres ni atacar CaC
+- **Vuelo**: -2 DEF, gasta 2 sub de Mov para despegar (solo el turno que sube). Una vez arriba, Mov completo. No puede llevar pelota, abrir cofres ni atacar CaC
 - **Electro**: +1d4 eléctrico, 2 usos. Se recupera al respawnear
 - **Mov**: 5 sub (tierra), 6 sub (vuelo)
 - **Patada en picado**: 1d8+2, solo al aterrizar
