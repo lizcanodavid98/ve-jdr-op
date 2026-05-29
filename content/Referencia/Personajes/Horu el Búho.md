@@ -108,6 +108,28 @@ ataques:
 - **Mov**: 5 sub (tierra), 6 sub (vuelo)
 - **Patada en picado**: 1d8+2, solo al aterrizar
 
+### Acciones generales (cualquier PJ)
+
+| Acción | Efecto |
+|--------|--------|
+| **Atacar** | 1d20 + Bonus ≥ DEF rival → daño |
+| **Moverse** | Hasta tu Mov en sub (8 direcciones) |
+| **Vendas** | Cura 1d4 a ti mismo. Puedes moverte, no atacar |
+| **Prepararse** | Renuncias a atacar. Si enemigo entra en tu CaC → ataque gratis (1 vez). Voladores no lo activan |
+| **Maniobra** | Sustituye ataque: Empujar/Derribar/Desarmar/Agarrar/Provocar |
+
+### Maniobras de Luchador (sustituyen ataque, no hacen daño)
+
+| Maniobra | Efecto |
+|----------|--------|
+| **Empujar** | Retrocede 2 sub en dirección elegida |
+| **Derribar** | -1 DEF, desventaja distancia. Levantarse = 2 sub Mov |
+| **Desarmar** | Sin arma (puños 1d4). Recoger = 1 sub Mov |
+| **Agarrar** | No se mueve. FUE 11+ inicio turno para liberarse. Portador suelta pelota |
+| **Provocar** | Ins SAB 11+ o solo puede atacar al provocador (1 asalto) |
+| **Intimidar** | Ins SAB 11+ o -1 Atq y debe alejarse (1 asalto) |
+
+
 ## Equipo
 
 > [!NOTE] Carga
