@@ -25,6 +25,8 @@ categoría: Mecánicas
 | **[[Cegado]]**                   | Desventaja en ataques                  | No                              |       X asaltos (fijo)       |
 | **[[Confuso]]**                  | Ataca a un objetivo aleatorio          | SAB 11+ fin de turno            |       Hasta salvación        |
 | **[[Deprimido]]**                | -1 Atq, -1 DEF                         | CAR 11+ fin de turno            |       Hasta salvación        |
+| **[[Derribado]]**                | -1 DEF, desventaja ataques a distancia | No (2 sub de Mov para levantarse) |          Especial            |
+| **[[Desarmado]]**                | Sin arma (puños 1d4)                   | No (1 sub de Mov para recoger)  |          Especial            |
 | **[[Dormido]]**                  | Pierde su turno, -4 DEF                | Se despierta con daño o ruido   |      Hasta despertarse       |
 | **[[Enredado]]**                 | No se mueve, desventaja, 1d4 dmg/turno | FUE (DC fuente) inicio de turno |       Hasta liberarse        |
 | **[[Enloquecido]]**              | Ataca al más cercano (aliado o enemigo)| No (daño o fin de canto)        |          Especial            |
@@ -34,8 +36,10 @@ categoría: Mecánicas
 | **[[Inconsciente]]**             | Pierde su turno, -4 DEF                | No                              |       X asaltos (fijo)       |
 | **[[Inmovilizado]]**             | Pierde su turno, -1 DEF                | DES 11+ inicio de turno         | Hasta salvación (máx fuente) |
 | **[[Quemado]]**                  | 1d4 fuego al inicio de su turno        | No                              |       1 asalto (fijo)        |
+| **[[Provocado]]**                | Solo puede atacar al provocador        | No                              |       1 asalto (fijo)        |
 | **[[Sobresaltado por Chancho]]** | Desventaja DES                         | Alerta vs Subterfugio           |       1 asalto (fijo)        |
 | **[[Terreno Difícil]]**          | ½ Mov, ventaja enemiga a distancia     | No                              |          Especial            |
+| **[[Volando]]**                  | -2 DEF, no puede atacar CaC           | No (aterrizar)                  |          Especial            |
 
 ---
 
