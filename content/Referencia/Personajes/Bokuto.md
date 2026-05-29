@@ -168,6 +168,12 @@ ataques:
 |--------|-----------|:-----:|--------|
 | **Total Defense to Full Offense** | Momentum 5 + Funnel Blocking exitoso ese asalto | +1 Pod (One Man Army) | Colocación + Remate. Daño = **(1d8 + 1d6 + Momentum) × 3**. Ignora defensas. Resetea Momentum a 0 |
 
+### 🏴‍☠️ Notas Juegos Piratas
+- **Ataques de voleibol**: alcance 6 sub
+- **Reacciones**: 1 gratis/asalto. Combo (+1 Pod): 2 reacciones. Tirada: DES vs Atq rival
+- **Mov**: 8 sub. Velocidad Extrema: actuar primero 1/minijuego
+- **Diving Save**: se mueve 1 sub al esquivar
+
 ## Equipo
 
 > [!NOTE] Carga

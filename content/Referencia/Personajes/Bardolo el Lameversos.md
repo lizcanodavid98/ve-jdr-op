@@ -105,6 +105,12 @@ ataques:
 | Daga                     |  +1   |  1d4  |      ∞      |
 | Daga (lanzada)           |  +2   | 1d4+1 |      ∞      |
 
+### 🏴‍☠️ Notas Juegos Piratas
+- **Cañón sónico**: alcance 10 sub. AoE (alcoholes especiales): radio 3 sub
+- **Inspiraciones**: 3 por respawn. Acción libre: aliado +1d6 a una tirada
+- **Cargas**: 3. Se recuperan al respawnear o volver a base. Recarga manual = 1 turno + botella
+- **Mov**: 6 sub
+
 ## Equipo
 
 > [!NOTE] Carga

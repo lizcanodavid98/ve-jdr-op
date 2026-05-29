@@ -106,22 +106,28 @@ ataques:
 | Chupitazo Ardiente         |  +0   |  1d4   | Gratis (requiere alcohol)  |
 | Garras (forma híbrida)     |  +2   | 1d6+3  | ∞ (solo transformado)      |
 | Mordisco (forma completa)  |  +3   | 1d8+3  | ∞ (solo transformado)      |
-| Carga (forma completa)     |  +3   | 1d6+3  | ∞ (empuja 3m, solo transf) |
+| Carga (forma completa)     |  +3   | 1d6+3  | ∞ (empuja 2 sub, solo transf) |
 | Daga                       |  +1   | 1d4+1  | ∞                          |
 
 ## Técnicas de Fruta (Ryu Ryu no Mi — Modelo Fafnir)
 
-| Técnica                | Coste  |   Daño    | Efecto                                                                                                                                                |                                                                                 Aclaración                                                                                 |
-| ---------------------- | :----: | :-------: | ----------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| **Forma híbrida**      | 2 Pod  |     -     | +2 FUE<br>+1 DEF<br>+5 PV temp<br>Nuevo ataque: garras (1d6+1 + mod. FUE)<br>Sin vuelo. <br>Dura todo el combate                                      |                             Mod. FUE pasa de +1 a +2<br>DEF pasa de 10 a 11<br>Ganas 5 Puntos de Vida temporales (hasta que acabe el combate)                              |
-| **Forma completa**     | 4 Pod  |     -     | +4 FUE<br>+2 DEF<br>+10 PV temp<br>Nuevo ataque: mordisco (1d8+3)<br>Nuevo ataque: carga (1d6+3, empuja 3m)<br>Vuelo Mov 12. <br>Dura todo el combate |                             Mod. FUE pasa de +1 a +3<br>DEF pasa de 10 a 12<br>Ganas 10 Puntos de Vida temporales (hasta que acabe el combate)                             |
-| **Chupitazo ardiente** | Gratis | 1d4 fuego | Proyectil (10m). Requiere alcohol. Ins CON 12+ o [[Quemado]]                                                                                          |                            Enemigo tiene que superar prueba de CONSTITUCIÓN 12+ o queda [[Quemado]] (1d4 fuego al inicio de su turno, 1 asalto)                            |
-| **Escamas ardientes**  | 1 Pod  | 1d4 fuego | Reacción: quien le ataque CaC recibe 1d4 fuego. Dura 1 asalto. Solo transformado                                                                      |                              Es una reacción (se puede usar cuando te atacan Cuerpo a Cuerpo). Solo se puede usar en Forma Híbrida o Completa                              |
-| **Aliento mañanero**   | 2 Pod  | 2d6 fuego | Cono 6m. Ins DES 12+ para mitad. Luego Ins CON 12+ o [[Quemado]]                                                                                      |                         Enemigos tienen que superar prueba de DESTREZA 12+ (mitad daño si superan). Luego prueba de CONSTITUCIÓN 12+ o [[Quemado]]                         |
-| **Eructo infernal**    | 3 Pod  | 3d6 fuego | Bola 15m, área 6m. Ins DES 15+ para mitad. Luego Ins CON 12+ o [[Quemado]]. Solo transformado                                                         | Enemigos tienen que superar prueba de DESTREZA 15+ (mitad daño si superan). Luego prueba de CONSTITUCIÓN 12+ o [[Quemado]]. Solo se puede usar en forma híbrida o completa |
+| Técnica                | Coste  |   Daño    | Efecto |
+| ---------------------- | :----: | :-------: | ------ |
+| **Forma híbrida**      | 2 Pod  |     -     | +2 FUE, +1 DEF, +5 PV temp. Garras 1d6+3. Sin vuelo. Dura hasta morir |
+| **Forma completa**     | 4 Pod  |     -     | +4 FUE, +2 DEF, +10 PV temp. Mordisco 1d8+3. Carga 1d6+3 (empuja 2 sub). Vuelo. Dura hasta morir |
+| **Chupitazo ardiente** | Gratis | 1d4 fuego | Alcance 5 sub. Requiere alcohol. Ins CON 12+ o Quemado |
+| **Escamas ardientes**  | 1 Pod  | 1d4 fuego | Reacción: quien ataque CaC recibe 1d4 fuego. 1 asalto. Solo transformado |
+| **Aliento mañanero**   | 2 Pod  | 2d6 fuego | Cono 3 sub (1+3+5=9 casillas). Ins DES 12+ mitad. Ins CON 12+ o Quemado |
+| **Eructo infernal**    | 3 Pod  | 3d6 fuego | Lanzar 7 sub, radio 3 sub (7×7=49 casillas). Ins DES 15+ mitad. Ins CON 12+ o Quemado. Solo transformado |
+
 ### Pasivos
 - **Inmune al fuego** (propio y ajeno)
-- **Longevidad**: la fruta lo mantiene vivo indefinidamente
+
+### 🏴‍☠️ Notas Juegos Piratas
+- **Vuelo**: -2 DEF, gasta 2 sub de Mov para mantenerse (quedan 4 horizontales). No puede llevar pelota, abrir cofres ni atacar CaC
+- **Transformación**: al respawnear vuelve a forma base (debe gastar 4 Pod de nuevo)
+- **Mov**: 8 sub (tierra), 6 sub (vuelo horizontal neto)
+- **Alcohol**: 3 cargas, se recuperan al respawnear o volver a base
 
 ## Equipo
 

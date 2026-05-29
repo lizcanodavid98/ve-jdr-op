@@ -109,6 +109,12 @@ ataques:
 | Daga                |  +4   | 1d4+2  |  ∞   |
 | Daga (lanzada)      |  +2   | 1d4+1  |  ∞   |
 
+### 🏴‍☠️ Notas Juegos Piratas
+- **Guardia Firme**: +2 DEF si no te mueves (DEF 14 total)
+- **Embestida (cuernos)**: necesita 3 sub en línea recta → 1d8+2 + derribo (FUE 11+)
+- **Mov**: 5 sub. Con Acelerar de Muisu: 8 sub
+- **Tanque**: 29 PV, el más resistente del evento
+
 ## Equipo
 
 > [!NOTE] Carga

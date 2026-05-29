@@ -122,6 +122,12 @@ ataques:
 | **Preparar** | Descanso corto + Supervivencia 11+ → 1d4+1 dosis |
 | **Aplicar** | Acción libre. Permanece en el arma hasta impactar |
 
+### 🏴‍☠️ Notas Juegos Piratas
+- **Emboscada**: Subterfugio vs Alerta → +1d6 daño
+- **Venenos**: 4-5 dosis, elige al inicio del minijuego. DC 12. Se recuperan al respawnear
+- **Daga lanzada**: alcance 3 sub
+- **Mov**: 6 sub
+
 ## Equipo
 
 > [!NOTE] Carga

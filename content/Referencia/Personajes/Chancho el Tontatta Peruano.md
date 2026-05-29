@@ -107,6 +107,12 @@ ataques:
 | Daga                     |  +3   | 1d4+2  |  ∞   |
 | Daga (lanzada)           |  +2   | 1d4+1  |  ∞   |
 
+### 🏴‍☠️ Notas Juegos Piratas
+- **Flauta Terrorífica**: oculto + flauta → todos en 5 sub radio: Alerta vs Subterfugio o Sobresaltado (desventaja DES, 1 asalto). Aliados incluidos
+- **Emboscada**: Subterfugio vs Alerta → +1d6 daño
+- **Mov**: 8 sub
+- **Ataques Múltiples**: al abatir, ataque extra inmediato
+
 ## Equipo
 
 > [!NOTE] Carga
